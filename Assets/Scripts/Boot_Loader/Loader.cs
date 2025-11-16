@@ -1,0 +1,154 @@
+using System.Threading.Tasks;
+using TMPro;
+using UnityEngine;
+using UnityEngine.AddressableAssets;
+using UnityEngine.ResourceManagement.AsyncOperations;
+using UnityEngine.ResourceManagement.ResourceProviders;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+public class Loader : MonoBehaviour
+{
+    [Header("Scene Addresses")]
+    [SerializeField] private string mainMenuAddress = "MainMenu";
+    [SerializeField] private string gameplayAddress = "Gameplay";
+
+    private AsyncOperationHandle<SceneInstance> mainMenuHandle;
+    private AsyncOperationHandle<SceneInstance> gameplayHandle;
+
+    [Header("Loading UI")]
+    [SerializeField] private GameObject loadingPanel;  // Panel to fade in/out
+    [SerializeField] private Slider progressSlider;
+    [SerializeField] private TMP_Text progressText;    // Optional
+    [SerializeField] private float minLoadingTime = 1.5f;      // Minimum loading screen time
+    [SerializeField] private float progressSmoothSpeed = 3f;   // Speed of smooth fill
+    [SerializeField] private float fadeDuration = 0.5f;        // Fade-in/out duration
+
+    public static Loader Instance { get; private set; }
+
+    private CanvasGroup panelCanvasGroup;
+
+    void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+
+        if (loadingPanel != null)
+        {
+            panelCanvasGroup = loadingPanel.GetComponent<CanvasGroup>();
+            if (panelCanvasGroup == null)
+                panelCanvasGroup = loadingPanel.AddComponent<CanvasGroup>();
+            panelCanvasGroup.alpha = 0f;
+            loadingPanel.SetActive(false);
+        }
+    }
+
+    async void Start()
+    {
+        await LoadSceneWithProgress(mainMenuAddress, true);
+    }
+
+    public async Task SwitchToGameplay()
+    {
+        if (mainMenuHandle.IsValid())
+            await Addressables.UnloadSceneAsync(mainMenuHandle).Task;
+
+        await LoadSceneWithProgress(gameplayAddress, true);
+    }
+
+    public async Task SwitchBackToMainMenu()
+    {
+        if (gameplayHandle.IsValid())
+            await Addressables.UnloadSceneAsync(gameplayHandle).Task;
+
+        await LoadSceneWithProgress(mainMenuAddress, true);
+    }
+
+    private async Task LoadSceneWithProgress(string sceneAddress, bool useProgressUI)
+    {
+        // Show loading panel
+        if (useProgressUI && loadingPanel != null)
+        {
+            loadingPanel.SetActive(true);
+            panelCanvasGroup.alpha = 1f;
+            progressSlider.value = 0f;
+            if (progressText != null) progressText.text = "Loading... 0%";
+        }
+
+        // Start loading scene but do not activate
+        var handle = Addressables.LoadSceneAsync(sceneAddress, LoadSceneMode.Additive, activateOnLoad: false);
+
+        float elapsedTime = 0f;
+        float displayedProgress = 0f;
+
+        while (!handle.IsDone || elapsedTime < minLoadingTime || displayedProgress < 1f)
+        {
+            elapsedTime += Time.deltaTime;
+
+            if (useProgressUI)
+            {
+                float targetProgress = Mathf.Max(handle.PercentComplete, elapsedTime / minLoadingTime);
+                displayedProgress = Mathf.Lerp(displayedProgress, targetProgress, Time.deltaTime * progressSmoothSpeed);
+
+                if (progressSlider != null) progressSlider.value = displayedProgress;
+                if (progressText != null) progressText.text = $"Loading... {(int)(displayedProgress * 100)}%";
+            }
+
+            await Task.Yield();
+        }
+
+        // Ensure full progress visually
+        if (useProgressUI)
+        {
+            progressSlider.value = 1f;
+            if (progressText != null) progressText.text = "Loading... 100%";
+        }
+
+        var asyncOp = handle.Result.ActivateAsync();
+        await WaitForAsyncOperation(asyncOp);
+
+
+        // Fade out panel smoothly
+        if (useProgressUI && loadingPanel != null)
+        {
+            await FadeOutPanel();
+            loadingPanel.SetActive(false);
+        }
+
+     
+
+        // Assign handle
+        if (sceneAddress == mainMenuAddress) mainMenuHandle = handle;
+        else if (sceneAddress == gameplayAddress) gameplayHandle = handle;
+    }
+
+    private async Task FadeOutPanel()
+    {
+        if (panelCanvasGroup == null) return;
+
+        float elapsed = 0f;
+        float startAlpha = panelCanvasGroup.alpha;
+
+        while (elapsed < fadeDuration)
+        {
+            elapsed += Time.deltaTime;
+            panelCanvasGroup.alpha = Mathf.Lerp(startAlpha, 0f, elapsed / fadeDuration);
+            await Task.Yield();
+        }
+
+        panelCanvasGroup.alpha = 0f;
+    }
+
+    // Helper to await Unity AsyncOperation
+    private Task WaitForAsyncOperation(AsyncOperation op)
+    {
+        var tcs = new TaskCompletionSource<bool>();
+        op.completed += _ => tcs.SetResult(true);
+        return tcs.Task;
+    }
+}
