@@ -1,0 +1,57 @@
+using UnityEngine;
+using UnityEngine.UI;
+
+public class MainMenuManager : MonoBehaviour
+{
+    [SerializeField] private Button playButton;
+    [SerializeField] private Button optionsButton;
+    [SerializeField] private Button exitButton;
+    [SerializeField] private Button backToMainMenuFromOptionsButton;
+    [SerializeField] private Button backToMainMenuFromCreditsButton;
+    [SerializeField] private GameObject mainMenuPanel;
+    [SerializeField] private GameObject optionsPanel;
+    [SerializeField] private GameObject creditsPanel;
+
+    private void OnEnable()
+    {
+        playButton.onClick.AddListener(OnPlayClicked);
+        optionsButton.onClick.AddListener(OnOptionsClicked);
+        exitButton.onClick.AddListener(OnExitClicked);
+        backToMainMenuFromOptionsButton.onClick.AddListener(OnMainMenuClicked);
+        backToMainMenuFromCreditsButton.onClick.AddListener(OnMainMenuClicked);
+
+        //reset active panels
+        OnMainMenuClicked();
+    }
+
+    private void OnDisable()
+    {
+        playButton.onClick.RemoveListener(OnPlayClicked);
+        optionsButton.onClick.RemoveListener(OnOptionsClicked);
+        exitButton.onClick.RemoveListener(OnExitClicked);
+        backToMainMenuFromOptionsButton.onClick.RemoveListener(OnMainMenuClicked);
+        backToMainMenuFromCreditsButton.onClick.RemoveListener(OnMainMenuClicked);
+    }
+
+    private async void OnPlayClicked()
+    {
+        if (Loader.Instance != null)
+            await Loader.Instance.SwitchToGameplay();
+    }
+    private void OnOptionsClicked()
+    {
+        mainMenuPanel.SetActive(false);
+        optionsPanel.SetActive(true);
+    }
+    private void OnMainMenuClicked()
+    {
+        mainMenuPanel.SetActive(true);
+        optionsPanel.SetActive(false);
+        creditsPanel.SetActive(false);
+    }
+
+    private void OnExitClicked()
+    {
+        Application.Quit();
+    }
+}

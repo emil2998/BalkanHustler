@@ -15,7 +15,7 @@ MonoBehaviour:
   m_DefaultGroup: 3ad49fe4f4c2c7446ae2931cdddcb97f
   m_currentHash:
     serializedVersion: 2
-    Hash: 05de4c5e0cbe0d8adf8b291bc03c6da1
+    Hash: 9d266a222e89cf4f2fcb0c4db6f234f5
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 0
   m_CatalogRequestsTimeout: 0
@@ -102,7 +102,10 @@ MonoBehaviour:
     - default
     - gameplay
     - loader
-    - mainmenu
+    - mainmenu_mobile
+    - mainmenu_pc
+    - ingameui_mobile
+    - ingameui_pc
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 18812e445084e1f4f8ad2bc4c1a18afb, type: 2}

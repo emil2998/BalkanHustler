@@ -9,9 +9,11 @@ using UnityEngine.UI;
 
 public class Loader : MonoBehaviour
 {
-    [Header("Scene Addresses")]
-    [SerializeField] private string mainMenuAddress = "MainMenu";
-    [SerializeField] private string gameplayAddress = "Gameplay";
+
+    private string gameplay_Scene_Address = "Gameplay";
+    private string mainMenu_UI_Scene_Address;
+    private const string MAINMENU_UI_MOBILE_ADDRESS = "MainMenu_Mobile";
+    private const string MAINMENU_UI_PC_ADDRESS = "MainMenu_Pc";
 
     private AsyncOperationHandle<SceneInstance> mainMenuHandle;
     private AsyncOperationHandle<SceneInstance> gameplayHandle;
@@ -38,6 +40,21 @@ public class Loader : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
+        if (Application.platform == RuntimePlatform.Android)
+        {
+            mainMenu_UI_Scene_Address = MAINMENU_UI_MOBILE_ADDRESS;
+        }
+        else if (Application.platform == RuntimePlatform.WindowsPlayer ||
+                 Application.platform == RuntimePlatform.WindowsEditor)
+        {
+            mainMenu_UI_Scene_Address = MAINMENU_UI_PC_ADDRESS;
+        }
+        else
+        {
+            mainMenu_UI_Scene_Address = MAINMENU_UI_PC_ADDRESS; // fallback
+        }
+
+
         if (loadingPanel != null)
         {
             panelCanvasGroup = loadingPanel.GetComponent<CanvasGroup>();
@@ -50,7 +67,7 @@ public class Loader : MonoBehaviour
 
     async void Start()
     {
-        await LoadSceneWithProgress(mainMenuAddress, true);
+        await LoadSceneWithProgress(mainMenu_UI_Scene_Address, true);
     }
 
     public async Task SwitchToGameplay()
@@ -58,7 +75,7 @@ public class Loader : MonoBehaviour
         if (mainMenuHandle.IsValid())
             await Addressables.UnloadSceneAsync(mainMenuHandle).Task;
 
-        await LoadSceneWithProgress(gameplayAddress, true);
+        await LoadSceneWithProgress(gameplay_Scene_Address, true);
     }
 
     public async Task SwitchBackToMainMenu()
@@ -66,7 +83,7 @@ public class Loader : MonoBehaviour
         if (gameplayHandle.IsValid())
             await Addressables.UnloadSceneAsync(gameplayHandle).Task;
 
-        await LoadSceneWithProgress(mainMenuAddress, true);
+        await LoadSceneWithProgress(mainMenu_UI_Scene_Address, true);
     }
 
     private async Task LoadSceneWithProgress(string sceneAddress, bool useProgressUI)
@@ -123,8 +140,8 @@ public class Loader : MonoBehaviour
      
 
         // Assign handle
-        if (sceneAddress == mainMenuAddress) mainMenuHandle = handle;
-        else if (sceneAddress == gameplayAddress) gameplayHandle = handle;
+        if (sceneAddress == mainMenu_UI_Scene_Address) mainMenuHandle = handle;
+        else if (sceneAddress == gameplay_Scene_Address) gameplayHandle = handle;
     }
 
     private async Task FadeOutPanel()
