@@ -13,7 +13,8 @@ public class Loader : MonoBehaviour
     private string gameplay_Scene_Address = "Gameplay";
     private string mainMenu_UI_Scene_Address;
     private const string MAINMENU_UI_MOBILE_ADDRESS = "MainMenu_Mobile";
-    private const string MAINMENU_UI_PC_ADDRESS = "MainMenu_Pc";
+    // private const string MAINMENU_UI_PC_ADDRESS = "MainMenu_PC";
+    private const string MAINMENU_UI_PC_ADDRESS = "MainMenu_Mobile";
 
     private AsyncOperationHandle<SceneInstance> mainMenuHandle;
     private AsyncOperationHandle<SceneInstance> gameplayHandle;
@@ -25,6 +26,7 @@ public class Loader : MonoBehaviour
     [SerializeField] private float minLoadingTime = 1.5f;      // Minimum loading screen time
     [SerializeField] private float progressSmoothSpeed = 3f;   // Speed of smooth fill
     [SerializeField] private float fadeDuration = 0.5f;        // Fade-in/out duration
+    [SerializeField] private GameObject mainCanvasBackgroundImage;
 
     public static Loader Instance { get; private set; }
 
@@ -38,7 +40,7 @@ public class Loader : MonoBehaviour
             return;
         }
         Instance = this;
-        DontDestroyOnLoad(gameObject);
+       // DontDestroyOnLoad(gameObject);
 
         if (Application.platform == RuntimePlatform.Android)
         {
@@ -92,6 +94,7 @@ public class Loader : MonoBehaviour
         if (useProgressUI && loadingPanel != null)
         {
             loadingPanel.SetActive(true);
+            mainCanvasBackgroundImage.SetActive(true);
             panelCanvasGroup.alpha = 1f;
             progressSlider.value = 0f;
             if (progressText != null) progressText.text = "Loading... 0%";
@@ -135,6 +138,10 @@ public class Loader : MonoBehaviour
         {
             await FadeOutPanel();
             loadingPanel.SetActive(false);
+            if(sceneAddress != mainMenu_UI_Scene_Address)
+            {
+                mainCanvasBackgroundImage.SetActive(false);
+            }      
         }
 
      
