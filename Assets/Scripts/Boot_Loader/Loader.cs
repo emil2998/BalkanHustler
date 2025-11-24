@@ -1,5 +1,6 @@
 using System.Threading.Tasks;
 using TMPro;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
 using UnityEngine.ResourceManagement.AsyncOperations;
@@ -13,8 +14,7 @@ public class Loader : MonoBehaviour
     private string gameplay_Scene_Address = "Gameplay";
     private string mainMenu_UI_Scene_Address;
     private const string MAINMENU_UI_MOBILE_ADDRESS = "MainMenu_Mobile";
-    // private const string MAINMENU_UI_PC_ADDRESS = "MainMenu_PC";
-    private const string MAINMENU_UI_PC_ADDRESS = "MainMenu_Mobile";
+    private const string MAINMENU_UI_PC_ADDRESS = "MainMenu_PC";
 
     private AsyncOperationHandle<SceneInstance> mainMenuHandle;
     private AsyncOperationHandle<SceneInstance> gameplayHandle;
@@ -34,28 +34,53 @@ public class Loader : MonoBehaviour
 
     void Awake()
     {
+
+
         if (Instance != null && Instance != this)
         {
             Destroy(gameObject);
             return;
         }
         Instance = this;
-       // DontDestroyOnLoad(gameObject);
+        // DontDestroyOnLoad(gameObject);
 
-        if (Application.platform == RuntimePlatform.Android)
+
+#if UNITY_EDITOR
+        if (EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android)
         {
             mainMenu_UI_Scene_Address = MAINMENU_UI_MOBILE_ADDRESS;
         }
-        else if (Application.platform == RuntimePlatform.WindowsPlayer ||
-                 Application.platform == RuntimePlatform.WindowsEditor)
+        else
         {
             mainMenu_UI_Scene_Address = MAINMENU_UI_PC_ADDRESS;
         }
+
+#else
+        if (Application.platform == RuntimePlatform.Android)
+        {
+            mainMenu_UI_Scene_Address = MAINMENU_UI_MOBILE_ADDRESS;
+        }           
         else
         {
-            mainMenu_UI_Scene_Address = MAINMENU_UI_PC_ADDRESS; // fallback
-        }
+            mainMenu_UI_Scene_Address = MAINMENU_UI_PC_ADDRESS;
+        }          
+#endif
 
+        /*
+         if (Application.platform == RuntimePlatform.Android)
+         {
+             mainMenu_UI_Scene_Address = MAINMENU_UI_MOBILE_ADDRESS;
+         }
+         else if (Application.platform == RuntimePlatform.WindowsPlayer ||
+                  Application.platform == RuntimePlatform.WindowsEditor)
+         {
+             mainMenu_UI_Scene_Address = MAINMENU_UI_PC_ADDRESS;
+         }
+         else
+         {
+             mainMenu_UI_Scene_Address = MAINMENU_UI_PC_ADDRESS; // fallback
+         }
+         */
 
         if (loadingPanel != null)
         {
@@ -138,13 +163,13 @@ public class Loader : MonoBehaviour
         {
             await FadeOutPanel();
             loadingPanel.SetActive(false);
-            if(sceneAddress != mainMenu_UI_Scene_Address)
+            if (sceneAddress != mainMenu_UI_Scene_Address)
             {
                 mainCanvasBackgroundImage.SetActive(false);
-            }      
+            }
         }
 
-     
+
 
         // Assign handle
         if (sceneAddress == mainMenu_UI_Scene_Address) mainMenuHandle = handle;
