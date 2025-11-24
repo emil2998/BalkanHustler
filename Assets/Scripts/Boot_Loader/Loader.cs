@@ -42,7 +42,7 @@ public class Loader : MonoBehaviour
             return;
         }
         Instance = this;
-        // DontDestroyOnLoad(gameObject);
+        DontDestroyOnLoad(gameObject);
 
 
 #if UNITY_EDITOR
