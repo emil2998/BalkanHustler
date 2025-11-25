@@ -15,7 +15,7 @@ MonoBehaviour:
   m_DefaultGroup: 3ad49fe4f4c2c7446ae2931cdddcb97f
   m_currentHash:
     serializedVersion: 2
-    Hash: 9d266a222e89cf4f2fcb0c4db6f234f5
+    Hash: ea06d83daa0a84bc11859a30b47d3e9c
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 0
   m_CatalogRequestsTimeout: 0
@@ -115,7 +115,7 @@ MonoBehaviour:
   m_CertificateHandlerType:
     m_AssemblyName: 
     m_ClassName: 
-  m_ActivePlayerDataBuilderIndex: 2
+  m_ActivePlayerDataBuilderIndex: 3
   m_DataBuilders:
   - {fileID: 11400000, guid: af8ca73021abba241ae76b771de1a801, type: 2}
   - {fileID: 11400000, guid: 0785cf8985c4bb54da05dc09f228fb48, type: 2}

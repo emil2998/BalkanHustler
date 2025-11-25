@@ -15,6 +15,11 @@ MonoBehaviour:
   m_GroupName: Default Local Group
   m_GUID: 3ad49fe4f4c2c7446ae2931cdddcb97f
   m_SerializeEntries:
+  - m_GUID: 052faaac586de48259a63d0c4782560b
+    m_Address: InputSystemActions
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2ab55203b7bfb194798caa6d03e1be59
     m_Address: MainMenu_Mobile
     m_ReadOnly: 0
@@ -27,6 +32,26 @@ MonoBehaviour:
     m_SerializedLabels:
     - loader
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 340efb7aede204447b4be5293306807e
+    m_Address: InputPlayerControls
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3e4af032c1af48646b77ed9d8df0c04f
+    m_Address: AnimClipPlayerIdle
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 43b4ca888affdc8469331e2669cde6e0
+    m_Address: AnimControllerPlayer
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48b2f64138296e74890a47c772c06445
+    m_Address: PlayerControllerPrefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 76d187ae0cea2ac428797d14d4655500
     m_Address: MainMenu_PC
     m_ReadOnly: 0
@@ -38,6 +63,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels:
     - gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0bab7b2021989e4d8aa095828a4d1a1
+    m_Address: AnimClipPlayerWalk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 0dcf62798ac407a43b6fa684578b2d51, type: 2}
