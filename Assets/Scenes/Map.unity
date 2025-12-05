@@ -15303,7 +15303,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!108 &171759201
 Light:
   m_ObjectHideFlags: 0
@@ -176326,7 +176326,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: da2c75d1eb537d343a12a9d832f28807, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 119.32
+      value: 226.04
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: da2c75d1eb537d343a12a9d832f28807, type: 3}
       propertyPath: m_LocalPosition.y
@@ -176334,7 +176334,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: da2c75d1eb537d343a12a9d832f28807, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -227.71
+      value: -57.88
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: da2c75d1eb537d343a12a9d832f28807, type: 3}
       propertyPath: m_LocalRotation.w
