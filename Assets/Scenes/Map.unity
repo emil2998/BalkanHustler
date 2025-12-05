@@ -57665,6 +57665,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 588839904}
     m_Modifications:
+    - target: {fileID: 41920853658804853, guid: 7efa53d0861ff3c46aec338a3d49b9da, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5204456299578620036, guid: 7efa53d0861ff3c46aec338a3d49b9da, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7730053791719490761, guid: 7efa53d0861ff3c46aec338a3d49b9da, type: 3}
       propertyPath: m_Name
       value: Big Top
@@ -130471,6 +130479,30 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1129629516711165907, guid: 5cd1942296a1d1d4790203583a697ffa, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2562714223820911349, guid: 5cd1942296a1d1d4790203583a697ffa, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3260514526382767648, guid: 5cd1942296a1d1d4790203583a697ffa, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3420208226017925801, guid: 5cd1942296a1d1d4790203583a697ffa, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4263127363409736282, guid: 5cd1942296a1d1d4790203583a697ffa, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7919641768441095945, guid: 5cd1942296a1d1d4790203583a697ffa, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8760209284294962166, guid: 5cd1942296a1d1d4790203583a697ffa, type: 3}
+      propertyPath: m_Shadows.m_Type
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
