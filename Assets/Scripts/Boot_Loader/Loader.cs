@@ -37,7 +37,6 @@ public class Loader : MonoBehaviour
     private SceneState gameplayState = SceneState.None;
     private bool isSwitchingScene = false;
 
-
     void Awake()
     {
 
@@ -146,8 +145,11 @@ public class Loader : MonoBehaviour
             panelCanvasGroup.alpha = 1f;
             progressSlider.value = 0f;
             if (progressText != null) progressText.text = "Loading... 0%";
+
+    
         }
 
+        await Task.Yield();
         // Start loading scene but do not activate
         var handle = Addressables.LoadSceneAsync(sceneAddress, LoadSceneMode.Additive, activateOnLoad: false);
 
@@ -176,11 +178,10 @@ public class Loader : MonoBehaviour
             progressSlider.value = 1f;
             if (progressText != null) progressText.text = "Loading... 100%";
         }
-
         var asyncOp = handle.Result.ActivateAsync();
         await WaitForAsyncOperation(asyncOp);
 
-
+        await Task.Yield();
         // Fade out panel smoothly
         if (useProgressUI && loadingPanel != null)
         {
@@ -193,12 +194,16 @@ public class Loader : MonoBehaviour
         }
 
 
-
+        
         // Assign handle
         if (sceneAddress == mainMenu_UI_Scene_Address)
         {
             mainMenuHandle = handle;
             mainMenuState = SceneState.Loaded;
+
+            var menuManager = FindFirstObjectByType<MainMenuManager>();
+            if (menuManager != null)
+                menuManager.SetAllButtonsInteractable(true);
         }
         else if (sceneAddress == gameplay_Scene_Address) 
         {
@@ -206,6 +211,7 @@ public class Loader : MonoBehaviour
             gameplayState = SceneState.Loaded;
         } 
     }
+
 
     private async Task FadeOutPanel()
     {

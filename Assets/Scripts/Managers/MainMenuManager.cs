@@ -22,6 +22,8 @@ public class MainMenuManager : MonoBehaviour
 
         //reset active panels
         OnMainMenuClicked();
+
+        SetAllButtonsInteractable(false);
     }
 
     private void OnDisable()
@@ -56,7 +58,7 @@ public class MainMenuManager : MonoBehaviour
         Application.Quit();
     }
 
-    private void SetAllButtonsInteractable(bool value)
+    public void SetAllButtonsInteractable(bool value)
     {
         if (playButton != null) playButton.interactable = value;
         if (optionsButton != null) optionsButton.interactable = value;

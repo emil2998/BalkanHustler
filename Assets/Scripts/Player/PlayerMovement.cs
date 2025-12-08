@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,8 +12,9 @@ public class PlayerMovement : MonoBehaviour
 
 
     private float currentMovementSpeed;
-    private bool isRunning;
-    private bool isWalking;
+    public bool IsRunning { get; private set; }
+
+    public Action OnRunningToogled;
     private bool isMoving;
     private Vector2 moveInput;
     private Vector2 lookInput;
@@ -34,7 +36,8 @@ public class PlayerMovement : MonoBehaviour
     private void Start()
     {
         currentMovementSpeed = walkSpeed;
-        isRunning = false;
+        IsRunning = false;
+        OnRunningToogled?.Invoke();
     }
     private void Update()
     {
@@ -89,8 +92,9 @@ public class PlayerMovement : MonoBehaviour
     {
         if (context.performed && isMoving)
         {
-            isRunning = !isRunning;
-            if (isRunning)
+            IsRunning = !IsRunning;
+            OnRunningToogled?.Invoke();
+            if (IsRunning)
             {
                 currentMovementSpeed = runSpeed;
             }
@@ -103,9 +107,10 @@ public class PlayerMovement : MonoBehaviour
     }
     public void OnRunButtonPushed()
     {
-     
-            isRunning = !isRunning;
-            if (isRunning)
+
+        IsRunning = !IsRunning;
+        OnRunningToogled?.Invoke();
+        if (IsRunning)
             {
                 currentMovementSpeed = runSpeed;
             }
@@ -125,7 +130,7 @@ public class PlayerMovement : MonoBehaviour
             animations.UpdateRunning(false);
             return;
         }
-        if (isRunning)
+        if (IsRunning)
         {
             animations.UpdateWalking(false);
             animations.UpdateRunning(true);
@@ -146,7 +151,8 @@ public class PlayerMovement : MonoBehaviour
         if (moveInput == Vector2.zero)
         {
             isMoving = false;
-            isRunning = false;
+            IsRunning = false;
+            OnRunningToogled?.Invoke();
             currentMovementSpeed = walkSpeed;
         }
         else 

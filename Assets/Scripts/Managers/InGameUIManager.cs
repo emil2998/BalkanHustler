@@ -1,11 +1,18 @@
+using UnityEditor;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class InGameUIManager : MonoBehaviour
 {
     [SerializeField] private GameObject mobileCanvas;
+   // [SerializeField] private GameObject PC_Canvas;
+    [SerializeField] private Image runButton;
+
+    [SerializeField] private PlayerMovement playerMovement;
     private void Awake()
     {
-        if (Application.platform == RuntimePlatform.Android)
+#if UNITY_EDITOR
+        if (EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android)
         {
             mobileCanvas.SetActive(true);
         }
@@ -13,5 +20,42 @@ public class InGameUIManager : MonoBehaviour
         {
             mobileCanvas.SetActive(false);
         }
-    }    
+
+#else
+        if (Application.platform == RuntimePlatform.Android)
+        {
+            mobileCanvas.SetActive(true);
+        }           
+        else
+        {
+            mobileCanvas.SetActive(false);
+        }          
+#endif
+    }
+
+    private void OnEnable()
+    {
+        playerMovement.OnRunningToogled += RunBtnToggle;
+    }
+
+    private void OnDisable()
+    {
+        playerMovement.OnRunningToogled -= RunBtnToggle;
+    }
+
+    private void RunBtnToggle()
+    {
+        Color currentColor = runButton.color;
+
+        if (playerMovement.IsRunning)
+        {      
+            currentColor.a = 0.3f;
+            
+        }
+        else
+        {
+            currentColor.a = 1f;
+        }
+        runButton.color = currentColor;
+    }
 }
