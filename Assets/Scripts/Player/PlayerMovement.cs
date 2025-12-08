@@ -1,20 +1,26 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-
 public class PlayerMovement : MonoBehaviour
 {
-    private Vector2 moveInput;
-    private Vector2 lookInput;
-
-    private Vector3 moveDirection;
-    private Vector3 velocity;
-
-    private CharacterController characterController;
-    [SerializeField] private float currentMovementSpeed = 5;
+    [Header("Movement settings")]
+    [SerializeField] private float walkSpeed = 2.5f;
+    [SerializeField] private float runSpeed = 5;
     [SerializeField] private float gravity = -9.81f;
     [SerializeField] private float rotationSpeed = 2f;
 
+
+    private float currentMovementSpeed;
+    private bool isRunning;
+    private bool isWalking;
+    private bool isMoving;
+    private Vector2 moveInput;
+    private Vector2 lookInput;
+    private Vector3 moveDirection;
+    private Vector3 velocity;
+
+
+    private CharacterController characterController;
     private PlayerAnimation animations;
     private Camera mainCamera;
 
@@ -23,6 +29,17 @@ public class PlayerMovement : MonoBehaviour
         animations = GetComponent<PlayerAnimation>();
         characterController = GetComponent<CharacterController>();
         mainCamera = Camera.main;
+    }
+
+    private void Start()
+    {
+        currentMovementSpeed = walkSpeed;
+        isRunning = false;
+    }
+    private void Update()
+    {
+        PlayerMove();
+        PlayerRotate();
     }
 
     private void PlayerMove()
@@ -34,17 +51,16 @@ public class PlayerMovement : MonoBehaviour
             velocity.y = 0f;
         }
         velocity.y += gravity * Time.deltaTime;
-        Vector3 finalmove = currentMovementSpeed * moveDirection + velocity;
+        Vector3 finalmove = (currentMovementSpeed * moveDirection) + velocity;
         characterController.Move(finalmove * Time.deltaTime);
     }
 
     private void PlayerRotate()
     {
-        // --- Mouse rotation (if lookInput is large, assume mouse position) ---
-        if (lookInput.magnitude > 2f) // mouse screen coordinates are large
+        if (lookInput.magnitude > 2f)
         {
             Ray ray = mainCamera.ScreenPointToRay(lookInput);
-            Plane ground = new Plane(Vector3.up, Vector3.zero);
+            Plane ground = new(Vector3.up, Vector3.zero);
 
             if (ground.Raycast(ray, out float distance))
             {
@@ -63,34 +79,85 @@ public class PlayerMovement : MonoBehaviour
 
         if (lookInput.sqrMagnitude > 0.01f)
         {
-            Vector3 lookDir = new Vector3(lookInput.x, 0, lookInput.y);
+            Vector3 lookDir = new(lookInput.x, 0, lookInput.y);
             Quaternion targetRot = Quaternion.LookRotation(lookDir);
             transform.rotation = Quaternion.Slerp(transform.rotation, targetRot, rotationSpeed * Time.deltaTime);
         }
     }
 
-    private void Update()
+    public void RunPlayerInput(InputAction.CallbackContext context)
     {
-        PlayerMove();
-        PlayerRotate();
+        if (context.performed && isMoving)
+        {
+            isRunning = !isRunning;
+            if (isRunning)
+            {
+                currentMovementSpeed = runSpeed;
+            }
+            else
+            {
+                currentMovementSpeed = walkSpeed;
+            }
+            UpdateMoveAnimation();
+        }
     }
+    public void OnRunButtonPushed()
+    {
+     
+            isRunning = !isRunning;
+            if (isRunning)
+            {
+                currentMovementSpeed = runSpeed;
+            }
+            else
+            {
+                currentMovementSpeed = walkSpeed;
+            }
+            UpdateMoveAnimation();
+        
+    }
+
+    private void UpdateMoveAnimation()
+    {
+        if(!isMoving)
+        {
+            animations.UpdateWalking(false);
+            animations.UpdateRunning(false);
+            return;
+        }
+        if (isRunning)
+        {
+            animations.UpdateWalking(false);
+            animations.UpdateRunning(true);
+        }
+        else
+        {
+            animations.UpdateWalking(true);
+            animations.UpdateRunning(false);
+        }
+     
+    }
+
 
     public void MovePlayerInput(InputAction.CallbackContext context)
     {
         moveInput = context.ReadValue<Vector2>();
 
-        if (moveInput != Vector2.zero)
+        if (moveInput == Vector2.zero)
         {
-            animations.UpdateWalking(true);
+            isMoving = false;
+            isRunning = false;
+            currentMovementSpeed = walkSpeed;
         }
-        else
+        else 
         {
-            animations.UpdateWalking(false);
+            isMoving = true;
         }
+        UpdateMoveAnimation();
     }
 
     public void LookPlayerInput(InputAction.CallbackContext context)
     {
-        lookInput = context.ReadValue<Vector2>();     
+        lookInput = context.ReadValue<Vector2>();
     }
 }

@@ -35,6 +35,7 @@ public class MainMenuManager : MonoBehaviour
 
     private async void OnPlayClicked()
     {
+        SetAllButtonsInteractable(false);
         if (Loader.Instance != null)
             await Loader.Instance.SwitchToGameplay();
     }
@@ -53,5 +54,12 @@ public class MainMenuManager : MonoBehaviour
     private void OnExitClicked()
     {
         Application.Quit();
+    }
+
+    private void SetAllButtonsInteractable(bool value)
+    {
+        if (playButton != null) playButton.interactable = value;
+        if (optionsButton != null) optionsButton.interactable = value;
+        if (exitButton != null) exitButton.interactable = value;
     }
 }

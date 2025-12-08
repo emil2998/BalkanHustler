@@ -1,42 +1,47 @@
+using System;
 using UnityEngine;
-using UnityEngine.UI;
 
-public class PlayerHealth : MonoBehaviour
+public class PlayerHealth : MonoBehaviour, IHealth
 {
 
     [SerializeField] private float maxHealth = 100f;
-    private float currentHealth;
-    //[SerializeField] private Image healthFill;
+
+    public float MaxHealth { get; private set; }
+    public float CurrentHealth { get; private set; }
+
+    public Action OnHealthChanged;
+    public Action OnDeath;
 
     void Start()
     {
-        currentHealth = maxHealth;
-        UpdateUI();
+        InitializeValues();
     }
-    
-    private void UpdateUI()
+
+    private void InitializeValues()
     {
-       // healthFill.fillAmount = currentHealth / maxHealth;
+        MaxHealth = maxHealth;
+        CurrentHealth = MaxHealth;
+        OnHealthChanged?.Invoke();
     }
 
     public void TakeDamage(float damage)
     {
-        currentHealth -= damage;
-        if(currentHealth <= 0)
+        CurrentHealth = Mathf.Clamp(CurrentHealth - damage, 0, MaxHealth);
+        OnHealthChanged?.Invoke();
+        if (CurrentHealth <= 0)
         {
-            currentHealth = 0;
+            Die();
         }
-        UpdateUI();
     }
 
     public void Heal(float healAmount)
     {
-        currentHealth += healAmount;
-        if (currentHealth >= maxHealth)
-        {
-            currentHealth = maxHealth;
-        }
-        UpdateUI();
+        CurrentHealth = Mathf.Clamp(CurrentHealth + healAmount, 0, MaxHealth);
+        OnHealthChanged?.Invoke();
     }
 
+    public void Die()
+    {
+        OnDeath?.Invoke();
+    }
 }

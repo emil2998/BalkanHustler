@@ -80,6 +80,10 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 370c0cfb-0b1f-45da-8133-fabb0776d81e
     m_ActionName: 'Gameplay/Move[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: bef08b15-2ddc-4657-b797-990cc2067b50
+    m_ActionName: 'Player/Look[/Mouse/position]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -187,6 +191,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   currentMovementSpeed: 3.5
   gravity: -9.81
+  rotationSpeed: 2
 --- !u!114 &6465226634330507086
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -200,7 +205,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   maxHealth: 100
-  healthFill: {fileID: 0}
 --- !u!1001 &8277029801615524019
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -259,6 +263,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 377e77f841294e247b54e3897324ea14, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8057522707603631341, guid: 377e77f841294e247b54e3897324ea14, type: 3}
+      propertyPath: m_LocalPosition.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -7600048512992766817, guid: 377e77f841294e247b54e3897324ea14, type: 3}

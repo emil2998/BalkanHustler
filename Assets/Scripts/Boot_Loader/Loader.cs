@@ -32,6 +32,12 @@ public class Loader : MonoBehaviour
 
     private CanvasGroup panelCanvasGroup;
 
+    private enum SceneState { None, Loading, Loaded, Unloading }
+    private SceneState mainMenuState = SceneState.None;
+    private SceneState gameplayState = SceneState.None;
+    private bool isSwitchingScene = false;
+
+
     void Awake()
     {
 
@@ -66,21 +72,6 @@ public class Loader : MonoBehaviour
         }          
 #endif
 
-        /*
-         if (Application.platform == RuntimePlatform.Android)
-         {
-             mainMenu_UI_Scene_Address = MAINMENU_UI_MOBILE_ADDRESS;
-         }
-         else if (Application.platform == RuntimePlatform.WindowsPlayer ||
-                  Application.platform == RuntimePlatform.WindowsEditor)
-         {
-             mainMenu_UI_Scene_Address = MAINMENU_UI_PC_ADDRESS;
-         }
-         else
-         {
-             mainMenu_UI_Scene_Address = MAINMENU_UI_PC_ADDRESS; // fallback
-         }
-         */
 
         if (loadingPanel != null)
         {
@@ -99,18 +90,50 @@ public class Loader : MonoBehaviour
 
     public async Task SwitchToGameplay()
     {
-        if (mainMenuHandle.IsValid())
-            await Addressables.UnloadSceneAsync(mainMenuHandle).Task;
+        // Prevent switching if already switching OR main menu not fully loaded
+        if (isSwitchingScene || mainMenuState != SceneState.Loaded) return;
 
-        await LoadSceneWithProgress(gameplay_Scene_Address, true);
+        isSwitchingScene = true;
+        try
+        {
+            if (mainMenuHandle.IsValid())
+            {
+                mainMenuState = SceneState.Unloading;
+                await Addressables.UnloadSceneAsync(mainMenuHandle).Task;
+                mainMenuHandle = default;
+                mainMenuState = SceneState.None;
+            }             
+            await LoadSceneWithProgress(gameplay_Scene_Address, true);
+        }
+        finally
+        {
+            isSwitchingScene = false;
+        }
+
     }
 
     public async Task SwitchBackToMainMenu()
     {
-        if (gameplayHandle.IsValid())
-            await Addressables.UnloadSceneAsync(gameplayHandle).Task;
+        // Prevent switching if already switching OR gameplay scene not fully loaded
+        if (isSwitchingScene || gameplayState != SceneState.Loaded) return;
 
-        await LoadSceneWithProgress(mainMenu_UI_Scene_Address, true);
+        isSwitchingScene = true;
+
+        try
+        {
+            if (gameplayHandle.IsValid())
+            {
+                gameplayState = SceneState.Unloading;
+                await Addressables.UnloadSceneAsync(gameplayHandle).Task;
+                gameplayHandle = default;
+                gameplayState = SceneState.None;
+            }              
+            await LoadSceneWithProgress(mainMenu_UI_Scene_Address, true);
+        }
+        finally
+        {
+            isSwitchingScene = false;
+        }
     }
 
     private async Task LoadSceneWithProgress(string sceneAddress, bool useProgressUI)
@@ -172,8 +195,16 @@ public class Loader : MonoBehaviour
 
 
         // Assign handle
-        if (sceneAddress == mainMenu_UI_Scene_Address) mainMenuHandle = handle;
-        else if (sceneAddress == gameplay_Scene_Address) gameplayHandle = handle;
+        if (sceneAddress == mainMenu_UI_Scene_Address)
+        {
+            mainMenuHandle = handle;
+            mainMenuState = SceneState.Loaded;
+        }
+        else if (sceneAddress == gameplay_Scene_Address) 
+        {
+            gameplayHandle = handle;
+            gameplayState = SceneState.Loaded;
+        } 
     }
 
     private async Task FadeOutPanel()
