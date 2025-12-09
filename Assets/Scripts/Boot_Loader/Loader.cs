@@ -38,6 +38,8 @@ public class Loader : MonoBehaviour
     private SceneState gameplayState = SceneState.None;
     private bool isSwitchingScene = false;
 
+    [SerializeField] private TMP_Text fpsCounter;
+    float deltaTimeCounter = 0.0f;
     void Awake()
     {
 
@@ -265,5 +267,16 @@ public class Loader : MonoBehaviour
         var tcs = new TaskCompletionSource<bool>();
         op.completed += _ => tcs.SetResult(true);
         return tcs.Task;
+    }
+
+    private void Update()
+    {
+        deltaTimeCounter += (Time.unscaledDeltaTime - deltaTimeCounter) * 0.1f;
+        ShowFPS();
+    }
+    private void ShowFPS()
+    {
+        float fps = 1.0f / deltaTimeCounter;
+        fpsCounter.text = string.Format("{0:0.} FPS", fps);
     }
 }
