@@ -1,3 +1,4 @@
+using System;
 using System.Threading.Tasks;
 using TMPro;
 using UnityEditor;
@@ -81,8 +82,8 @@ public class Loader : MonoBehaviour
             loadingPanel.SetActive(false);
         }
     }
-
-    async void Start()
+    void Start() => _ = StartAsync();
+    private async Task StartAsync()
     {
         await LoadSceneWithProgress(mainMenu_UI_Scene_Address, true);
     }
@@ -95,14 +96,19 @@ public class Loader : MonoBehaviour
         isSwitchingScene = true;
         try
         {
-            if (mainMenuHandle.IsValid())
+            if (mainMenuHandle.IsValid() && mainMenuState == SceneState.Loaded)
             {
                 mainMenuState = SceneState.Unloading;
+                loadingPanel.SetActive(true);
                 await Addressables.UnloadSceneAsync(mainMenuHandle).Task;
                 mainMenuHandle = default;
                 mainMenuState = SceneState.None;
             }             
             await LoadSceneWithProgress(gameplay_Scene_Address, true);
+        }
+        catch (Exception e)
+        {
+            Debug.LogError("Scene switch failed: " + e);
         }
         finally
         {
@@ -120,9 +126,10 @@ public class Loader : MonoBehaviour
 
         try
         {
-            if (gameplayHandle.IsValid())
+            if (gameplayHandle.IsValid() && gameplayState == SceneState.Loaded)
             {
                 gameplayState = SceneState.Unloading;
+                loadingPanel.SetActive(true);
                 await Addressables.UnloadSceneAsync(gameplayHandle).Task;
                 gameplayHandle = default;
                 gameplayState = SceneState.None;
@@ -153,34 +160,56 @@ public class Loader : MonoBehaviour
         // Start loading scene but do not activate
         var handle = Addressables.LoadSceneAsync(sceneAddress, LoadSceneMode.Additive, activateOnLoad: false);
 
+        if (handle.Status == AsyncOperationStatus.Failed)
+        {
+            throw new Exception($"Addressables could not start loading scene '{sceneAddress}'");
+        }
+
         float elapsedTime = 0f;
         float displayedProgress = 0f;
 
-        while (!handle.IsDone || elapsedTime < minLoadingTime || displayedProgress < 1f)
+        while (!handle.IsDone || elapsedTime < minLoadingTime || displayedProgress < 0.989f)
         {
             elapsedTime += Time.deltaTime;
 
             if (useProgressUI)
             {
-                float targetProgress = Mathf.Max(handle.PercentComplete, elapsedTime / minLoadingTime);
-                displayedProgress = Mathf.Lerp(displayedProgress, targetProgress, Time.deltaTime * progressSmoothSpeed);
+                 float targetProgress = Mathf.Min(elapsedTime / minLoadingTime, 0.99f);
+                 displayedProgress = Mathf.Lerp(displayedProgress, targetProgress, Time.deltaTime * progressSmoothSpeed);
 
-                if (progressSlider != null) progressSlider.value = displayedProgress;
-                if (progressText != null) progressText.text = $"Loading... {(int)(displayedProgress * 100)}%";
+               
+
+                if (progressSlider != null)
+                {
+                    progressSlider.value = displayedProgress;
+                }
+                if (progressText != null)
+                {
+                    progressText.text = $"Loading... {(int)(displayedProgress * 100)}%";
+                }
             }
 
             await Task.Yield();
+
+            if (handle.Status == AsyncOperationStatus.Failed)
+            {
+                throw new Exception($"Failed to load scene '{sceneAddress}'");
+            }
         }
 
+        Debug.Log("stavi loading na 100%");
         // Ensure full progress visually
         if (useProgressUI)
         {
             progressSlider.value = 1f;
-            if (progressText != null) progressText.text = "Loading... 100%";
+            if (progressText != null)
+            {
+                progressText.text = "Loading... 100%";
+            } 
         }
         var asyncOp = handle.Result.ActivateAsync();
         await WaitForAsyncOperation(asyncOp);
-
+      
         await Task.Yield();
         // Fade out panel smoothly
         if (useProgressUI && loadingPanel != null)
