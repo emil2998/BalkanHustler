@@ -14,4 +14,9 @@ public class PlayerAnimation : MonoBehaviour
         animatorPlayer.SetBool("IsRunning", isRunning);
     }
 
+    public void UpdateLook(float lookAround)
+    {
+        animatorPlayer.SetFloat("Body_Horizontal_f", lookAround);
+    }
+
 }

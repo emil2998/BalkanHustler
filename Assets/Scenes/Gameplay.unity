@@ -423,7 +423,7 @@ PrefabInstance:
     - target: {fileID: 9500000, guid: c2a7d1e33078b94448f5c853a1b8da65, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: 43b4ca888affdc8469331e2669cde6e0, type: 2}
+      objectReference: {fileID: 9100000, guid: f291a4bd9e6293e4fb7c1f153b03f249, type: 2}
     - target: {fileID: 9500000, guid: c2a7d1e33078b94448f5c853a1b8da65, type: 3}
       propertyPath: m_ApplyRootMotion
       value: 0
@@ -2697,6 +2697,7 @@ GameObject:
   - component: {fileID: 8944398793555870847}
   - component: {fileID: 7448968826243079672}
   - component: {fileID: 6465226635514036575}
+  - component: {fileID: 8944398793555870848}
   m_Layer: 7
   m_Name: PlayerController
   m_TagString: Player
@@ -2835,7 +2836,7 @@ MonoBehaviour:
   walkSpeed: 10
   runSpeed: 25
   gravity: -9.81
-  rotationSpeed: 2
+  rotationSpeed: 10
 --- !u!54 &7838854249480221274
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -2876,6 +2877,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
   animatorPlayer: {fileID: 301575792}
+--- !u!114 &8944398793555870848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4675816271740919561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cd06ad3ead847b4796519f550782c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TestSHooting
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

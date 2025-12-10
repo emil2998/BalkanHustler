@@ -199,7 +199,6 @@ public class Loader : MonoBehaviour
             }
         }
 
-        Debug.Log("stavi loading na 100%");
         // Ensure full progress visually
         if (useProgressUI)
         {

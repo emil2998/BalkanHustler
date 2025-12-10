@@ -26,6 +26,9 @@ public class PlayerMovement : MonoBehaviour
     private PlayerAnimation animations;
     private Camera mainCamera;
 
+    public event Action<bool> OnAimLimitReached;
+    // true = limit reached, false = free to aim
+
     private void Awake()
     {
         animations = GetComponent<PlayerAnimation>();
@@ -42,7 +45,9 @@ public class PlayerMovement : MonoBehaviour
     private void Update()
     {
         PlayerMove();
-        PlayerRotate();
+        //PlayerRotate();
+        PlayerRotateByMovement();
+        UpdateLook();
     }
 
     private void PlayerMove()
@@ -57,7 +62,83 @@ public class PlayerMovement : MonoBehaviour
         Vector3 finalmove = (currentMovementSpeed * moveDirection) + velocity;
         characterController.Move(finalmove * Time.deltaTime);
     }
+    private void PlayerRotateByMovement()
+    {
+        // Only rotate if the player is moving
+        if (moveDirection.sqrMagnitude > 0.01f)
+        {
+            Quaternion targetRot = Quaternion.LookRotation(moveDirection);
+            transform.rotation = Quaternion.Slerp(transform.rotation, targetRot, rotationSpeed * Time.deltaTime);
+        }
+    }
 
+    private void UpdateLook()
+    {
+        if (lookInput.sqrMagnitude < 0.01f)
+        {
+            animations.UpdateLook(0f); // No input neutral
+            //OnAimLimitReached?.Invoke(false);
+            return;
+        }
+
+        Vector3 forward = moveDirection.sqrMagnitude > 0.01f ? moveDirection : transform.forward;
+        Vector3 toMouse;
+
+        // Determine if using mouse or right stick
+        bool isMouse = lookInput.magnitude > 1f; // Mouse input is usually in screen pixels (>1)
+
+        if (isMouse)
+        {
+            // Mouse: convert screen position to world
+            Ray ray = mainCamera.ScreenPointToRay(lookInput);
+            Plane groundPlane = new(Vector3.up, Vector3.zero);
+
+            if (groundPlane.Raycast(ray, out float distance))
+            {
+                Vector3 mouseWorldPos = ray.GetPoint(distance);
+                toMouse = mouseWorldPos - transform.position;
+                toMouse.y = 0;
+            }
+            else
+            {
+               // OnAimLimitReached?.Invoke(false);
+                return; // Mouse raycast failed
+            }
+        }
+        else
+        {
+            // Right stick: directly use vector
+            toMouse = new Vector3(lookInput.x, 0, lookInput.y);
+            if (toMouse.sqrMagnitude < 0.01f)
+            {
+               // OnAimLimitReached?.Invoke(false);
+                return; // Stick is neutral
+            }
+                
+              
+        }
+
+        // Angle between forward and target direction
+        float angle = Vector3.SignedAngle(forward, toMouse, Vector3.up);
+
+        // Normalize angle to -1…1
+        float turnValue = Mathf.Clamp(angle / 90f, -1f, 1f);
+
+        animations.UpdateLook(turnValue);
+
+        if(turnValue >=1f || turnValue <= -1f)
+        {
+            OnAimLimitReached?.Invoke(true);
+        }
+        else
+        {
+            OnAimLimitReached?.Invoke(false);
+        }
+    }
+
+
+
+    /*
     private void PlayerRotate()
     {
         if (lookInput.magnitude > 2f)
@@ -86,7 +167,7 @@ public class PlayerMovement : MonoBehaviour
             Quaternion targetRot = Quaternion.LookRotation(lookDir);
             transform.rotation = Quaternion.Slerp(transform.rotation, targetRot, rotationSpeed * Time.deltaTime);
         }
-    }
+    }*/
 
     public void RunPlayerInput(InputAction.CallbackContext context)
     {
