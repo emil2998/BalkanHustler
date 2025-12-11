@@ -1,4 +1,4 @@
-using System;
+ using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -77,7 +77,6 @@ public class PlayerMovement : MonoBehaviour
         if (lookInput.sqrMagnitude < 0.01f)
         {
             animations.UpdateLook(0f); // No input neutral
-            //OnAimLimitReached?.Invoke(false);
             return;
         }
 
@@ -85,7 +84,7 @@ public class PlayerMovement : MonoBehaviour
         Vector3 toMouse;
 
         // Determine if using mouse or right stick
-        bool isMouse = lookInput.magnitude > 1f; // Mouse input is usually in screen pixels (>1)
+        bool isMouse = lookInput.magnitude > 2f; // Mouse input is usually in screen pixels (>1)
 
         if (isMouse)
         {
@@ -101,7 +100,6 @@ public class PlayerMovement : MonoBehaviour
             }
             else
             {
-               // OnAimLimitReached?.Invoke(false);
                 return; // Mouse raycast failed
             }
         }
@@ -111,7 +109,6 @@ public class PlayerMovement : MonoBehaviour
             toMouse = new Vector3(lookInput.x, 0, lookInput.y);
             if (toMouse.sqrMagnitude < 0.01f)
             {
-               // OnAimLimitReached?.Invoke(false);
                 return; // Stick is neutral
             }
                 
@@ -199,8 +196,7 @@ public class PlayerMovement : MonoBehaviour
             {
                 currentMovementSpeed = walkSpeed;
             }
-            UpdateMoveAnimation();
-        
+            UpdateMoveAnimation();     
     }
 
     private void UpdateMoveAnimation()
@@ -247,4 +243,5 @@ public class PlayerMovement : MonoBehaviour
     {
         lookInput = context.ReadValue<Vector2>();
     }
+
 }

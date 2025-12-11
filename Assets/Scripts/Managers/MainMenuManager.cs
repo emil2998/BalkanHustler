@@ -8,6 +8,7 @@ public class MainMenuManager : MonoBehaviour
     [SerializeField] private Button exitButton;
     [SerializeField] private Button backToMainMenuFromOptionsButton;
     [SerializeField] private Button backToMainMenuFromCreditsButton;
+    [SerializeField] private Toggle targetFramerateToggle;
     [SerializeField] private GameObject mainMenuPanel;
     [SerializeField] private GameObject optionsPanel;
     [SerializeField] private GameObject creditsPanel;
@@ -19,11 +20,14 @@ public class MainMenuManager : MonoBehaviour
         exitButton.onClick.AddListener(OnExitClicked);
         backToMainMenuFromOptionsButton.onClick.AddListener(OnMainMenuClicked);
         backToMainMenuFromCreditsButton.onClick.AddListener(OnMainMenuClicked);
-
+        targetFramerateToggle.onValueChanged.AddListener(OnFramerateToggleChanged);
         //reset active panels
         OnMainMenuClicked();
 
         SetAllButtonsInteractable(false);
+
+        MobileFrameRateManager.ApplyFrameRate();
+        targetFramerateToggle.isOn = MobileFrameRateManager.UseMaxRefreshRate;
     }
 
     private void OnDisable()
@@ -33,6 +37,7 @@ public class MainMenuManager : MonoBehaviour
         exitButton.onClick.RemoveListener(OnExitClicked);
         backToMainMenuFromOptionsButton.onClick.RemoveListener(OnMainMenuClicked);
         backToMainMenuFromCreditsButton.onClick.RemoveListener(OnMainMenuClicked);
+        targetFramerateToggle.onValueChanged.RemoveListener(OnFramerateToggleChanged);
     }
 
     private async void OnPlayClicked()
@@ -51,6 +56,16 @@ public class MainMenuManager : MonoBehaviour
         mainMenuPanel.SetActive(true);
         optionsPanel.SetActive(false);
         creditsPanel.SetActive(false);
+    }
+
+    private void OnFramerateToggleChanged(bool useMax)
+    {
+        MobileFrameRateManager.UseMaxRefreshRate = useMax;
+    }
+
+    private void Update()
+    {
+        Debug.Log(Application.targetFrameRate);
     }
 
     private void OnExitClicked()

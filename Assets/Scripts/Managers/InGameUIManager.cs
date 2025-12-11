@@ -1,3 +1,4 @@
+using System;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
@@ -7,8 +8,11 @@ public class InGameUIManager : MonoBehaviour
     [SerializeField] private GameObject mobileCanvas;
    // [SerializeField] private GameObject PC_Canvas;
     [SerializeField] private Image runButton;
+    [SerializeField] private Image settingsButton;
 
     [SerializeField] private PlayerMovement playerMovement;
+
+    public Action OnMenuClicked;
     private void Awake()
     {
 #if UNITY_EDITOR
@@ -58,4 +62,18 @@ public class InGameUIManager : MonoBehaviour
         }
         runButton.color = currentColor;
     }
+
+    public async void OnPlayerBackToMenu()
+    {
+
+        Color currentColor = settingsButton.color;
+        currentColor.a = 0.3f;
+        currentColor.a = 1f;
+
+        settingsButton.color = currentColor;
+
+        if (Loader.Instance != null)
+            await Loader.Instance.SwitchBackToMainMenu();
+    }
+
 }
