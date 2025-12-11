@@ -3389,6 +3389,7 @@ MonoBehaviour:
   runSpeed: 25
   gravity: -9.81
   rotationSpeed: 10
+  lookSmoothSpeed: 6
 --- !u!54 &7838854249480221274
 Rigidbody:
   m_ObjectHideFlags: 0
