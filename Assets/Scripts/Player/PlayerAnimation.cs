@@ -19,4 +19,14 @@ public class PlayerAnimation : MonoBehaviour
         animatorPlayer.SetFloat("Body_Horizontal_f", lookAround);
     }
 
+    public void UpdateShooting(bool isShooting)
+    {
+        animatorPlayer.SetBool("Shoot_b", isShooting);     
+    }
+
+    public void UpdateAutomaticFire(bool isAutomatic)
+    {
+        animatorPlayer.SetBool("FullAuto_b", isAutomatic);
+    }
+
 }
