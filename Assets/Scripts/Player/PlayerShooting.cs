@@ -2,7 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class TestShooting : MonoBehaviour
+public class PlayerShooting : MonoBehaviour
 {
     private PlayerMovement playerMovement;
     private PlayerAnimation animations;
@@ -72,7 +72,6 @@ public class TestShooting : MonoBehaviour
             animations.UpdateShooting(true);
             cooldownActive = true;
             StartCoroutine(Cooldown(singleShootCooldown));
-            Debug.Log("single shot");
         }
 
         if(!cooldownActive && automaticShooting)
@@ -81,7 +80,6 @@ public class TestShooting : MonoBehaviour
             animations.UpdateShooting(true);
             cooldownActive = true;
             StartCoroutine(Cooldown(autoShootCooldown));
-            Debug.Log("automatic shooting");
             if (!isGunFXActive)
             {
                 isGunFXActive = true;

@@ -71,6 +71,8 @@ public class PlayerMovement : MonoBehaviour
             transform.rotation = Quaternion.Slerp(transform.rotation, targetRot, rotationSpeed * Time.deltaTime);
         }
     }
+    private float smoothedLookValue = 0f;
+    [SerializeField] private float lookSmoothSpeed = 6f; // adjust to taste (lower = slower)
 
     private void UpdateLook()
     {
@@ -121,7 +123,10 @@ public class PlayerMovement : MonoBehaviour
         // Normalize angle to -1…1
         float turnValue = Mathf.Clamp(angle / 90f, -1f, 1f);
 
-        animations.UpdateLook(turnValue);
+
+        smoothedLookValue = Mathf.Lerp(smoothedLookValue, turnValue, lookSmoothSpeed * Time.deltaTime);
+        animations.UpdateLook(smoothedLookValue);
+        //animations.UpdateLook(turnValue);
 
         if(turnValue >=1f || turnValue <= -1f)
         {

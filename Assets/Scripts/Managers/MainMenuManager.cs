@@ -63,11 +63,6 @@ public class MainMenuManager : MonoBehaviour
         MobileFrameRateManager.UseMaxRefreshRate = useMax;
     }
 
-    private void Update()
-    {
-        Debug.Log(Application.targetFrameRate);
-    }
-
     private void OnExitClicked()
     {
         Application.Quit();
