@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3895367314951075331}
   - component: {fileID: 6690244432162281647}
   - component: {fileID: 1850915491428850573}
+  - component: {fileID: 2957908824010067936}
   m_Layer: 0
   m_Name: Carpark
   m_TagString: Untagged
@@ -88,4 +89,26 @@ MeshRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &2957908824010067936
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2420983192575114365}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 34.4986, y: 0.19479674, z: 29.999962}
+  m_Center: {x: 0, y: 0, z: 0}

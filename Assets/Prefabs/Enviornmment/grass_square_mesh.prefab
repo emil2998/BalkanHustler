@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 577349511504664844}
   - component: {fileID: 2649344318598684985}
   - component: {fileID: 7212170019837116572}
+  - component: {fileID: 8248791940238447588}
   m_Layer: 0
   m_Name: grass_square_mesh
   m_TagString: Untagged
@@ -88,4 +89,26 @@ MeshRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &8248791940238447588
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3904140043694051845}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 5, y: 3.4733284e-13, z: 5.0000005}
+  m_Center: {x: -2.5, y: -1.7366642e-13, z: -2.5000002}
