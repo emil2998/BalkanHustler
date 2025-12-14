@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8421333744845582376}
     m_Modifications:
+    - target: {fileID: -5187846571058997179, guid: 3c0f19f3e1304f143973ded0b4244a25, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3791135570654247435, guid: 3c0f19f3e1304f143973ded0b4244a25, type: 3}
       propertyPath: m_Name
       value: SM_Veh_Carnival_Train_01_Carriage_01 (1)
@@ -74,6 +78,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -1085090050101083324, guid: 0bd3d11c8b712b74ca0dbc739dd52d66, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4698329506319905615, guid: 0bd3d11c8b712b74ca0dbc739dd52d66, type: 3}
       propertyPath: m_Name
       value: SM_Veh_Carnival_Train_01 Variant
@@ -149,6 +157,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8421333744845582376}
     m_Modifications:
+    - target: {fileID: -5187846571058997179, guid: 3c0f19f3e1304f143973ded0b4244a25, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3430667349653330910, guid: 3c0f19f3e1304f143973ded0b4244a25, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -219,6 +231,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8421333744845582376}
     m_Modifications:
+    - target: {fileID: -5187846571058997179, guid: 3c0f19f3e1304f143973ded0b4244a25, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3430667349653330910, guid: 3c0f19f3e1304f143973ded0b4244a25, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

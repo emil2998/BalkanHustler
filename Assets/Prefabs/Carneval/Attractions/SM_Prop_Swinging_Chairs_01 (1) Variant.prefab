@@ -8,10 +8,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3600177202196238318, guid: 3ee32983bd84a1f4b9b0b9041de355d4, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3889450621598245286, guid: 3ee32983bd84a1f4b9b0b9041de355d4, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 27acecacf3d4c934daa911322825f138, type: 2}
+    - target: {fileID: 4679297288509312421, guid: 3ee32983bd84a1f4b9b0b9041de355d4, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6127635934458071168, guid: 3ee32983bd84a1f4b9b0b9041de355d4, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Swinging_Chairs_01 (1) Variant

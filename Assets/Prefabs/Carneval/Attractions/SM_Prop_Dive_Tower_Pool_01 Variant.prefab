@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -6601125010772329954, guid: 114e1abdcc0adb745a60be0238282492, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7237170466586498172, guid: 114e1abdcc0adb745a60be0238282492, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Dive_Tower_Pool_01 Variant

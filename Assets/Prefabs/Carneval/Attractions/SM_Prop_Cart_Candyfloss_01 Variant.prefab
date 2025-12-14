@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -8086286705099420385, guid: 8818072f6793b854da6380d04f305e00, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1376590291489774182, guid: 8818072f6793b854da6380d04f305e00, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Cart_Candyfloss_01 Variant

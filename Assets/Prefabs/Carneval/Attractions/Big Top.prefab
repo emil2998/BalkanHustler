@@ -41,14 +41,14 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1605500871756581920}
   m_Enabled: 1
-  serializedVersion: 11
+  serializedVersion: 12
   m_Type: 2
   m_Color: {r: 0.9056604, g: 0.48785633, b: 0.11534355, a: 1}
   m_Intensity: 1.95
   m_Range: 3.5952206
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
-  m_CookieSize: 10
+  m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 1
     m_Resolution: -1
@@ -259,14 +259,14 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9182311799585428984}
   m_Enabled: 1
-  serializedVersion: 11
+  serializedVersion: 12
   m_Type: 2
   m_Color: {r: 0.9056604, g: 0.48785633, b: 0.11534355, a: 1}
   m_Intensity: 1.95
   m_Range: 3.5952206
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
-  m_CookieSize: 10
+  m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 1
     m_Resolution: -1
@@ -3955,6 +3955,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8126015663209462336}
     m_Modifications:
+    - target: {fileID: 4610802495515980900, guid: 56007705bb0841843b7c13249a6b2c62, type: 3}
+      propertyPath: m_Convex
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5449464873928769697, guid: 56007705bb0841843b7c13249a6b2c62, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.224

@@ -134,6 +134,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 689255c0b966e184dba298285e133293, type: 2}
+    - target: {fileID: 8265264145627984723, guid: 7bae5b8d0e0bfd94292a3003194b7d8b, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8886850018819318146, guid: 7bae5b8d0e0bfd94292a3003194b7d8b, type: 3}
       propertyPath: m_LocalRotation.w
       value: 0.7089464

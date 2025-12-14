@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 156136228109256916, guid: c81583c6e82c86a4696e073283cf9c56, type: 3}
+      propertyPath: m_Convex
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1532960077885939557, guid: c81583c6e82c86a4696e073283cf9c56, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Carnival_Entrance_01 Variant

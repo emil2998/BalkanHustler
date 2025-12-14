@@ -36,6 +36,10 @@ PrefabInstance:
       propertyPath: m_LocalRotation.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1066366287836123694, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2591419852328998514, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
       propertyPath: m_RootOrder
       value: 1062
@@ -68,9 +72,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.y
       value: 235.57599
       objectReference: {fileID: 0}
+    - target: {fileID: 2591750379070244866, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2651297370519837261, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
       propertyPath: m_Name
       value: SM_Prop_Teacup_Ride_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2691047547915477652, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
+      propertyPath: m_Convex
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3422907540482244855, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
       propertyPath: m_RootOrder
@@ -116,6 +128,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3884650801322389358, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4001230264085449157, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7108607846761499822, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
       propertyPath: m_RootOrder
       value: 2
@@ -135,6 +155,14 @@ PrefabInstance:
     - target: {fileID: 7108607846761499822, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
       propertyPath: m_LocalRotation.x
       value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8258145167059611659, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8376117307491941364, guid: 68bc1c28f5558be47b6c6a03509cfb31, type: 3}
+      propertyPath: m_Convex
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

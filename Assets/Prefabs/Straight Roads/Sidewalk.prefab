@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6056668743166424097}
   - component: {fileID: 3711371250591068561}
   - component: {fileID: 2686268012234204787}
-  - component: {fileID: 8674418878892038578}
+  - component: {fileID: 4326067004275446173}
   m_Layer: 0
   m_Name: Sidewalk
   m_TagString: Untagged
@@ -91,7 +91,7 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &8674418878892038578
+--- !u!65 &4326067004275446173
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

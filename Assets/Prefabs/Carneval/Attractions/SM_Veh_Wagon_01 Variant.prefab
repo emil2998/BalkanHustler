@@ -74,6 +74,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -4197433366786034648, guid: edf47628c15c3494fbe4442a8eaf2d6f, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2158418061048957316, guid: edf47628c15c3494fbe4442a8eaf2d6f, type: 3}
       propertyPath: m_LocalRotation.w
       value: 1
@@ -226,43 +230,13 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8854054645121899399, guid: edf47628c15c3494fbe4442a8eaf2d6f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8799132699116605519}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8184231729474765117, guid: edf47628c15c3494fbe4442a8eaf2d6f, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 5693902092288573263}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: edf47628c15c3494fbe4442a8eaf2d6f, type: 3}
 --- !u!4 &7140649579745063309 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8854054645121899399, guid: edf47628c15c3494fbe4442a8eaf2d6f, type: 3}
   m_PrefabInstance: {fileID: 1857529496293108234}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &7517491125214473015 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8184231729474765117, guid: edf47628c15c3494fbe4442a8eaf2d6f, type: 3}
-  m_PrefabInstance: {fileID: 1857529496293108234}
-  m_PrefabAsset: {fileID: 0}
---- !u!64 &5693902092288573263
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7517491125214473015}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -3082396383777293916, guid: 81fe8f6f848b9a74c8bf3032251651fc, type: 3}
 --- !u!1001 &1990677829972372663
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -637,6 +611,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7140649579745063309}
     m_Modifications:
+    - target: {fileID: -1847920124118601416, guid: 6794d7680732c524d897f6e817cd3d27, type: 3}
+      propertyPath: m_Convex
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5064850097928040388, guid: 6794d7680732c524d897f6e817cd3d27, type: 3}
       propertyPath: m_RootOrder
       value: 7
