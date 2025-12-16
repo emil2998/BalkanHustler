@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -25,6 +26,8 @@ public class PlayerShooting : MonoBehaviour
     [SerializeField] private GameObject bulletPrefab;
     [SerializeField] private float fixedBulletHeight = 1.5f;
 
+    public Action OnShootingPressed;
+    public Action OnShootingReleased;
     private void Awake()
     {
         playerMovement = GetComponent<PlayerMovement>();
@@ -57,6 +60,18 @@ public class PlayerShooting : MonoBehaviour
         {
             wantToShoot = false;
         }
+    }
+
+    public void OnShootButtonInputDown()
+    {
+        wantToShoot = true;
+        OnShootingPressed?.Invoke();
+    }
+
+    public void OnShootButtonInputUp()
+    {
+        wantToShoot = false;
+        OnShootingReleased?.Invoke();
     }
 
     private void Update()

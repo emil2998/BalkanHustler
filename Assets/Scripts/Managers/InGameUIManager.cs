@@ -8,9 +8,11 @@ public class InGameUIManager : MonoBehaviour
     [SerializeField] private GameObject mobileCanvas;
    // [SerializeField] private GameObject PC_Canvas;
     [SerializeField] private Image runButton;
+    [SerializeField] private Image shootButton;
     [SerializeField] private Image settingsButton;
 
     [SerializeField] private PlayerMovement playerMovement;
+    [SerializeField] private PlayerShooting playerShooting;
 
     public Action OnMenuClicked;
     private void Awake()
@@ -40,13 +42,29 @@ public class InGameUIManager : MonoBehaviour
     private void OnEnable()
     {
         playerMovement.OnRunningToogled += RunBtnToggle;
+        playerShooting.OnShootingPressed += ShootBtnPressed;
+        playerShooting.OnShootingReleased += ShootBtnReleased;
     }
 
     private void OnDisable()
     {
         playerMovement.OnRunningToogled -= RunBtnToggle;
+        playerShooting.OnShootingPressed -= ShootBtnPressed;
+        playerShooting.OnShootingReleased -= ShootBtnReleased;
     }
 
+    private void ShootBtnPressed()
+    {
+        Color currentColor = shootButton.color;
+        currentColor.a = 0.3f;
+        shootButton.color = currentColor;
+    }
+    private void ShootBtnReleased()
+    {
+        Color currentColor = shootButton.color;
+        currentColor.a = 1f;
+        shootButton.color = currentColor;
+    }
     private void RunBtnToggle()
     {
         Color currentColor = runButton.color;
