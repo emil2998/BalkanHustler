@@ -17,7 +17,6 @@ public class PedestrianAI : MonoBehaviour
     }
     void Start()
     {
-        // First node: go there but don't skip
         if (currentNode != null)
         {
             agent.SetDestination(currentNode.transform.position);
@@ -69,7 +68,11 @@ public class PedestrianAI : MonoBehaviour
         }
 
         if (currentNode.connections.Count == 0)
+        {
+            Destroy(gameObject);
             return;
+        }
+            
 
         PedestriansNode nextNode = currentNode.connections[
             Random.Range(0, currentNode.connections.Count)

@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class EnemyHealth : MonoBehaviour, IHealth
+public class PedestrianHealth : MonoBehaviour, IHealth
 {
     [SerializeField] private float maxHealth = 100f;
     [SerializeField] private Image healthImage;
@@ -46,6 +46,9 @@ public class EnemyHealth : MonoBehaviour, IHealth
     public void Die()
     {
         OnDeath?.Invoke();
+        //TO DO WHEN DEAD
+        //temp destroy
+        Destroy(gameObject);
     }
 
     private void RefreshHealthUI()
