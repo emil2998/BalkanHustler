@@ -12,16 +12,23 @@ public class PlayerShooting : MonoBehaviour
     private bool cooldownActive;
     private bool automaticShooting;
     private bool isGunFXActive;
+    [Header("Weapon cooldowns")]
     [SerializeField] private float singleShootCooldown = 1f;
     [SerializeField] private float autoShootCooldown = 0.1f;
     [SerializeField] private float gunShootFXCooldown = 0.5f;
+
+    [Header("VFX")]
     [SerializeField] private GameObject gunFlashFX;
+
+    [Header("Bullet")]
+    [SerializeField] private Transform muzzleTransform;
+    [SerializeField] private GameObject bulletPrefab;
+    [SerializeField] private float fixedBulletHeight = 1.5f;
+
     private void Awake()
     {
-       
         playerMovement = GetComponent<PlayerMovement>();
         animations = GetComponent<PlayerAnimation>();
-
     }
 
     private void OnEnable()
@@ -54,7 +61,7 @@ public class PlayerShooting : MonoBehaviour
 
     private void Update()
     {
-        if (canShoot && wantToShoot && !isShooting)
+        if (canShoot && wantToShoot && !isShooting && !playerMovement.IsRunning)
         {
             ShootWeapon();
         }
@@ -62,21 +69,22 @@ public class PlayerShooting : MonoBehaviour
         {
             animations.UpdateShooting(false);
         }
-
     }
     private void ShootWeapon()
     {
         if (!cooldownActive && !automaticShooting)
         {
             isShooting = true;
+            SpawnBullet();
             animations.UpdateShooting(true);
             cooldownActive = true;
             StartCoroutine(Cooldown(singleShootCooldown));
         }
 
-        if(!cooldownActive && automaticShooting)
+        if (!cooldownActive && automaticShooting)
         {
             isShooting = true;
+            SpawnBullet();
             animations.UpdateShooting(true);
             cooldownActive = true;
             StartCoroutine(Cooldown(autoShootCooldown));
@@ -84,21 +92,31 @@ public class PlayerShooting : MonoBehaviour
             {
                 isGunFXActive = true;
                 StartCoroutine(CooldownGunFX(gunShootFXCooldown));
-            }    
+            }
         }
-       
     }
     private IEnumerator CooldownGunFX(float delay)
     {
-        gunFlashFX.SetActive(true);      
+        gunFlashFX.SetActive(true);
         yield return new WaitForSeconds(delay);
         gunFlashFX.SetActive(false);
         isGunFXActive = false;
     }
     private IEnumerator Cooldown(float delay)
-    {         
+    {
         yield return new WaitForSeconds(delay);
         cooldownActive = false;
         isShooting = false;
+    }
+
+    private void SpawnBullet()
+    {
+        Vector3 spawnPos = muzzleTransform.position;
+        Vector3 forwardFlat = muzzleTransform.forward;
+        forwardFlat.y = 0;
+        forwardFlat.Normalize();
+        Quaternion flatRotation = Quaternion.LookRotation(forwardFlat);
+        spawnPos.y = fixedBulletHeight;
+        Instantiate(bulletPrefab, spawnPos, flatRotation);
     }
 }

@@ -20,6 +20,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 lookInput;
     private Vector3 moveDirection;
     private Vector3 velocity;
+    private Vector3 lookDirection;
 
 
     private CharacterController characterController;
@@ -64,12 +65,35 @@ public class PlayerMovement : MonoBehaviour
     }
     private void PlayerRotateByMovement()
     {
+        Vector3 targetDirection = Vector3.zero;
+
+        if (moveDirection.sqrMagnitude > 0.01f)
+        {
+            // Moving - rotate by movement direction
+            targetDirection = moveDirection;
+        }
+        else if (lookDirection.sqrMagnitude > 0.01f)
+        {
+            // Idle - rotate by look direction
+            targetDirection = lookDirection;
+        }
+
+        if (targetDirection.sqrMagnitude > 0.01f)
+        {
+            Quaternion targetRot = Quaternion.LookRotation(targetDirection);
+            transform.rotation = Quaternion.Slerp(
+                transform.rotation,
+                targetRot,
+                rotationSpeed * Time.deltaTime
+            );
+        }
+        /*
         // Only rotate if the player is moving
         if (moveDirection.sqrMagnitude > 0.01f)
         {
             Quaternion targetRot = Quaternion.LookRotation(moveDirection);
             transform.rotation = Quaternion.Slerp(transform.rotation, targetRot, rotationSpeed * Time.deltaTime);
-        }
+        }*/
     }
     private float smoothedLookValue = 0f;
     [SerializeField] private float lookSmoothSpeed = 6f; // adjust to taste (lower = slower)
@@ -116,6 +140,7 @@ public class PlayerMovement : MonoBehaviour
                 
               
         }
+        lookDirection = toMouse.normalized;
 
         // Angle between forward and target direction
         float angle = Vector3.SignedAngle(forward, toMouse, Vector3.up);
