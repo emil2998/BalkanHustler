@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[ExecuteAlways]
+//[ExecuteAlways]
 [RequireComponent(typeof(RectTransform))]
 public class SafeArea : MonoBehaviour
 {
@@ -8,9 +8,22 @@ public class SafeArea : MonoBehaviour
     private Rect lastSafeArea = Rect.zero;
     private ScreenOrientation lastOrientation;
 
+    // Original values (EDITOR SAFE)
+    private Vector2 originalAnchorMin;
+    private Vector2 originalAnchorMax;
+    private Vector2 originalOffsetMin;
+    private Vector2 originalOffsetMax;
+
     void Awake()
     {
         rectTransform = GetComponent<RectTransform>();
+
+        // Cache original values
+        originalAnchorMin = rectTransform.anchorMin;
+        originalAnchorMax = rectTransform.anchorMax;
+        originalOffsetMin = rectTransform.offsetMin;
+        originalOffsetMax = rectTransform.offsetMax;
+
         ApplySafeArea();
     }
 
@@ -21,6 +34,27 @@ public class SafeArea : MonoBehaviour
         {
             ApplySafeArea();
         }
+    }
+
+    void OnDisable()
+    {
+        // Restore when exiting Play Mode
+        RestoreOriginal();
+    }
+
+    void OnDestroy()
+    {
+        RestoreOriginal();
+    }
+
+    void RestoreOriginal()
+    {
+        if (!rectTransform) return;
+
+        rectTransform.anchorMin = originalAnchorMin;
+        rectTransform.anchorMax = originalAnchorMax;
+        rectTransform.offsetMin = originalOffsetMin;
+        rectTransform.offsetMax = originalOffsetMax;
     }
 
     void ApplySafeArea()
