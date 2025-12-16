@@ -61,7 +61,7 @@ public class PlayerShooting : MonoBehaviour
 
     private void Update()
     {
-        if (canShoot && wantToShoot && !isShooting)
+        if (canShoot && wantToShoot && !isShooting && !playerMovement.IsRunning)
         {
             ShootWeapon();
         }
