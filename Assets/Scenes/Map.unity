@@ -1181,7 +1181,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 45
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -2049,7 +2050,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1259324298, guid: 07eecee9d2e01b34685f7caf5bc11440, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -4281,7 +4283,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 40
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -6984,7 +6987,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -7170,7 +7174,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 190
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -8011,7 +8016,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -14071,7 +14077,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_06
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2131979330, guid: 97c7edb567932324e9d0389898bc3269, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -21315,7 +21322,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_05
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 232813111, guid: a685ee31d5400bb43a549a2c8dbe1b31, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -24983,7 +24991,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -28552,7 +28561,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1300092382, guid: 0ae7aae7674ce584a930c3b540e2c46e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -30052,7 +30062,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_05 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 232813111, guid: a685ee31d5400bb43a549a2c8dbe1b31, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -30939,7 +30950,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_06
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2131979330, guid: 97c7edb567932324e9d0389898bc3269, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -41384,7 +41396,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -47343,7 +47356,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_06
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2131979330, guid: 97c7edb567932324e9d0389898bc3269, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -49021,7 +49035,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 150
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -49463,7 +49478,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1392975516, guid: e99cf64ad928e59468e3e72ca79afdb6, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -50333,7 +50349,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_06
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2131979330, guid: 97c7edb567932324e9d0389898bc3269, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -51061,7 +51078,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 150
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -51849,7 +51867,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 30
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -51911,7 +51930,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 170
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -52819,7 +52839,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 821869017, guid: 06db7cd9d05091f4e928369e239203c7, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -54053,7 +54074,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -56238,7 +56260,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -24.108
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -57884,7 +57907,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -58280,7 +58304,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 298699963, guid: 229edbe01e1f7eb44babbb7b19ef6a4b, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -58342,7 +58367,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 698498552, guid: 92f6af4de2c13eb449e4c843742b4acb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -60588,7 +60614,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 698498552, guid: 92f6af4de2c13eb449e4c843742b4acb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -62237,7 +62264,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -64806,7 +64834,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -65246,7 +65275,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 60
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -65971,7 +66001,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_05
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 232813111, guid: a685ee31d5400bb43a549a2c8dbe1b31, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -66559,7 +66590,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 210
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -67676,7 +67708,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_CasinoSculpture_02
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 220238993, guid: ff8d284f1ccdeb64ea57e70c6311b164, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -68151,7 +68184,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Fortune_Wheel_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 683522668, guid: 96ebc59ca3546484b8fbf5f3a66b1552, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -73726,7 +73760,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Lights_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 27714591, guid: 3ef4599a0eef4334892fbf1c15485ec0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -80122,7 +80157,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 45
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -81825,7 +81861,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -82638,7 +82675,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 17.371
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 364214583, guid: 40b2d84ff1eef0249b6ab04b0d4c651f, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -84276,7 +84314,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -20
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -88485,7 +88524,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Stack_05 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1201983441, guid: eda6ff48ad696a84ab6a88ddd74c6be8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -89952,7 +89992,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Sign_Decor_06 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 148653086, guid: ec17be204cc973345bddfee3aad01d7f, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -90792,7 +90833,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 653489131, guid: ade9ae9fa36ac8543b5ad6406b37b38d, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -91441,7 +91483,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 25.103
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -91596,7 +91639,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Dice_Sign_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1276573324, guid: ef027a72f245ad546a7c2aba88a90acf, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -92859,7 +92903,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 60
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -94429,7 +94474,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 604143892, guid: 7e062045ff3cb904ba07cba05d025672, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -102407,7 +102453,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 45
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -102961,7 +103008,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 40
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -103677,7 +103725,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -104589,7 +104638,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Lights_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 27714591, guid: 3ef4599a0eef4334892fbf1c15485ec0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -106348,7 +106398,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 821869017, guid: 06db7cd9d05091f4e928369e239203c7, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -109453,16 +109504,46 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bld_Background_10 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: -5359106791522734986, guid: 834ee5691840b6e44b875f4ba11ee82c, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7511537823560726401, guid: 834ee5691840b6e44b875f4ba11ee82c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 425453342}
   m_SourcePrefab: {fileID: 100100000, guid: 834ee5691840b6e44b875f4ba11ee82c, type: 3}
 --- !u!4 &425453340 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7166783326404947259, guid: 834ee5691840b6e44b875f4ba11ee82c, type: 3}
   m_PrefabInstance: {fileID: 425453339}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &425453341 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7511537823560726401, guid: 834ee5691840b6e44b875f4ba11ee82c, type: 3}
+  m_PrefabInstance: {fileID: 425453339}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &425453342
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 425453341}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 66.459435, y: 29.461704, z: 23.760433}
+  m_Center: {x: 0, y: 14.730852, z: -0.0000004768374}
 --- !u!1001 &425476937
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -110588,7 +110669,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 110
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -111589,7 +111671,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1392975516, guid: e99cf64ad928e59468e3e72ca79afdb6, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -114313,7 +114396,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1300092382, guid: 0ae7aae7674ce584a930c3b540e2c46e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -114499,7 +114583,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Bathroom_Mirror_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 482244547, guid: 75a7ab10381b74646ac59a39a50f31ee, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -117665,7 +117750,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Bathroom_Mirror_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 482244547, guid: 75a7ab10381b74646ac59a39a50f31ee, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -119037,7 +119123,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_CasinoSculpture_02 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 220238993, guid: ff8d284f1ccdeb64ea57e70c6311b164, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -121583,7 +121670,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (3)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -121645,7 +121733,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1259324298, guid: 07eecee9d2e01b34685f7caf5bc11440, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -123462,7 +123551,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_12
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 439109244, guid: 9aa042fa744ed164e94f4bbd18f4cd28, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -124077,7 +124167,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_CasinoSculpture_02
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 220238993, guid: ff8d284f1ccdeb64ea57e70c6311b164, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -125067,7 +125158,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 76.797
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -127021,7 +127113,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Slot_Machine_03_Cylinder_Insert_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1943288805, guid: 6d0076418d67f8143ba19be0bd566762, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -129318,7 +129411,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_06 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2131979330, guid: 97c7edb567932324e9d0389898bc3269, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -132906,7 +133000,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Bathroom_Mirror_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 482244547, guid: 75a7ab10381b74646ac59a39a50f31ee, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -135171,7 +135266,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 76.797
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -137416,7 +137512,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -24.108
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -139817,7 +139914,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 30
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -143184,7 +143282,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1149053598, guid: 440f876d0fd73c94380459cbc1dadd32, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -145870,7 +145969,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 20
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -148769,7 +148869,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -149149,7 +149250,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1259324298, guid: 07eecee9d2e01b34685f7caf5bc11440, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -149638,7 +149740,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -155.722
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 342502529, guid: afb2f89dd486e534a884d52fb4924622, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -154731,7 +154834,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Popcorn_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 147346362, guid: 0ef39abbb2b8a214e927e5f73bb9f009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -157931,7 +158035,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Bathroom_Mirror_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 482244547, guid: 75a7ab10381b74646ac59a39a50f31ee, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -158889,7 +158994,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1259324298, guid: 07eecee9d2e01b34685f7caf5bc11440, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -164953,7 +165059,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Fortune_Wheel_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 683522668, guid: 96ebc59ca3546484b8fbf5f3a66b1552, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -165139,7 +165246,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -165275,7 +165383,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Bathroom_Mirror_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 482244547, guid: 75a7ab10381b74646ac59a39a50f31ee, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -165955,7 +166064,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Bathroom_Mirror_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 482244547, guid: 75a7ab10381b74646ac59a39a50f31ee, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -169193,7 +169303,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 821869017, guid: 06db7cd9d05091f4e928369e239203c7, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -172366,7 +172477,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -172742,7 +172854,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 130
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -173737,7 +173850,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 170
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -179616,7 +179730,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Slot_Machine_03_Cylinder_Insert_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1943288805, guid: 6d0076418d67f8143ba19be0bd566762, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -182924,7 +183039,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -193.474
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1300092382, guid: 0ae7aae7674ce584a930c3b540e2c46e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -183250,7 +183366,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 60
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -185229,7 +185346,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Dice_Sign_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1276573324, guid: ef027a72f245ad546a7c2aba88a90acf, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -191590,7 +191708,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -192932,7 +193051,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 653489131, guid: ade9ae9fa36ac8543b5ad6406b37b38d, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -194706,7 +194826,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -195049,7 +195170,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 821869017, guid: 06db7cd9d05091f4e928369e239203c7, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -203383,7 +203505,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 698498552, guid: 92f6af4de2c13eb449e4c843742b4acb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -206199,7 +206322,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1259324298, guid: 07eecee9d2e01b34685f7caf5bc11440, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -206608,7 +206732,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 40
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -208335,7 +208460,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -20
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -208674,7 +208800,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -209838,7 +209965,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 170
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -212134,7 +212262,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -212992,7 +213121,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -214507,7 +214637,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 653489131, guid: ade9ae9fa36ac8543b5ad6406b37b38d, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -214953,7 +215084,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1149053598, guid: 440f876d0fd73c94380459cbc1dadd32, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -215015,7 +215147,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 16.934
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -215529,7 +215662,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 150
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -216207,7 +216341,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -223677,7 +223812,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -1.979
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 407314582, guid: 640136a3575ca494c9665fecd7e5afaa, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -224870,7 +225006,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Stack_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 173275685, guid: d2fcc4ea945969f41a73c3f0c4d14692, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -226625,7 +226762,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Popcorn_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 147346362, guid: 0ef39abbb2b8a214e927e5f73bb9f009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -228633,7 +228771,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Sign_02
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 782789213, guid: 922216c7fdbe65049b77d37340e35560, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -228913,7 +229052,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -229128,7 +229268,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_CasinoSculpture_02
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 220238993, guid: ff8d284f1ccdeb64ea57e70c6311b164, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -236812,7 +236953,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1392975516, guid: e99cf64ad928e59468e3e72ca79afdb6, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -241239,7 +241381,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Popcorn_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 147346362, guid: 0ef39abbb2b8a214e927e5f73bb9f009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -242081,7 +242224,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1149053598, guid: 440f876d0fd73c94380459cbc1dadd32, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -242844,7 +242988,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -193.474
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1300092382, guid: 0ae7aae7674ce584a930c3b540e2c46e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -246776,7 +246921,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 75
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -247946,7 +248092,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -250579,7 +250726,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 130
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -251807,7 +251955,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 617734728, guid: 5e1d4f5465bba5e4a9cd52114c5da2ed, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -252042,7 +252191,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -252178,7 +252328,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Popcorn_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 147346362, guid: 0ef39abbb2b8a214e927e5f73bb9f009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -253509,7 +253660,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -256692,7 +256844,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -257372,7 +257525,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1300092382, guid: 0ae7aae7674ce584a930c3b540e2c46e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -261068,7 +261222,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 604143892, guid: 7e062045ff3cb904ba07cba05d025672, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -268844,7 +268999,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Bathroom_Mirror_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 482244547, guid: 75a7ab10381b74646ac59a39a50f31ee, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -270228,16 +270384,46 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1964810451, guid: df24cd1402938ee4ea922649ef689bef, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6034335981400657184, guid: df24cd1402938ee4ea922649ef689bef, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1036370063}
   m_SourcePrefab: {fileID: 100100000, guid: df24cd1402938ee4ea922649ef689bef, type: 3}
 --- !u!4 &1036370061 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6410192604416104346, guid: df24cd1402938ee4ea922649ef689bef, type: 3}
   m_PrefabInstance: {fileID: 1036370060}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1036370062 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6034335981400657184, guid: df24cd1402938ee4ea922649ef689bef, type: 3}
+  m_PrefabInstance: {fileID: 1036370060}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1036370063
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1036370062}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.966903, y: 1.3737055, z: 0.056284633}
+  m_Center: {x: -0.000015348196, y: -0.0000005066395, z: -0.000015258789}
 --- !u!1001 &1036400065
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -283987,7 +284173,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Stack_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 173275685, guid: d2fcc4ea945969f41a73c3f0c4d14692, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -285669,7 +285856,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 76.797
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -288879,7 +289067,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_05 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 232813111, guid: a685ee31d5400bb43a549a2c8dbe1b31, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -289297,7 +289486,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Slot_Machine_03_Cylinder_Insert_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1943288805, guid: 6d0076418d67f8143ba19be0bd566762, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -290376,7 +290566,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (4)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -290995,7 +291186,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_12
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 439109244, guid: 9aa042fa744ed164e94f4bbd18f4cd28, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -295132,7 +295324,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Sign_Decor_06 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 148653086, guid: ec17be204cc973345bddfee3aad01d7f, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -297903,7 +298096,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 25.103
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -298570,7 +298764,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 210
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -299983,7 +300178,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_12 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 439109244, guid: 9aa042fa744ed164e94f4bbd18f4cd28, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -300243,7 +300439,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -306237,7 +306434,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Dice_Sign_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1276573324, guid: ef027a72f245ad546a7c2aba88a90acf, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -307997,7 +308195,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -308834,7 +309033,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -309173,7 +309373,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_CasinoSculpture_02 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 220238993, guid: ff8d284f1ccdeb64ea57e70c6311b164, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -310879,7 +311080,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 75
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -313992,7 +314194,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -319472,7 +319675,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Lights_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 27714591, guid: 3ef4599a0eef4334892fbf1c15485ec0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -320227,7 +320431,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -1.979
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 407314582, guid: 640136a3575ca494c9665fecd7e5afaa, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -320394,7 +320599,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_12 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 439109244, guid: 9aa042fa744ed164e94f4bbd18f4cd28, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -321894,7 +322100,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 231279202, guid: 655ca23e94c02b44681e955c78fe0e60, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -323691,7 +323898,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 17.371
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 364214583, guid: 40b2d84ff1eef0249b6ab04b0d4c651f, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -325803,7 +326011,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Popcorn_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 147346362, guid: 0ef39abbb2b8a214e927e5f73bb9f009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -328597,7 +328806,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1392975516, guid: e99cf64ad928e59468e3e72ca79afdb6, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -329252,7 +329462,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -329975,7 +330186,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -330099,7 +330311,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -331489,7 +331702,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -332426,7 +332640,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Popcorn_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 147346362, guid: 0ef39abbb2b8a214e927e5f73bb9f009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -332798,7 +333013,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 210
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -337876,7 +338092,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 130
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -339586,7 +339803,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Popcorn_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 147346362, guid: 0ef39abbb2b8a214e927e5f73bb9f009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -339772,7 +339990,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 75
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -341418,7 +341637,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (4)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -342689,7 +342909,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -94.221
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -344566,7 +344787,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -345320,7 +345542,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Sign_Decor_06
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 148653086, guid: ec17be204cc973345bddfee3aad01d7f, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -357883,7 +358106,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -358197,7 +358421,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Dice_Sign_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1276573324, guid: ef027a72f245ad546a7c2aba88a90acf, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -361799,7 +362024,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Popcorn_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 147346362, guid: 0ef39abbb2b8a214e927e5f73bb9f009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -363413,7 +363639,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Bathroom_Mirror_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 482244547, guid: 75a7ab10381b74646ac59a39a50f31ee, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -367447,7 +367674,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_12 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 439109244, guid: 9aa042fa744ed164e94f4bbd18f4cd28, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -370268,7 +370496,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -370528,7 +370757,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Stack_05
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1201983441, guid: eda6ff48ad696a84ab6a88ddd74c6be8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -371677,7 +371907,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 25.103
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -371949,7 +372180,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1300092382, guid: 0ae7aae7674ce584a930c3b540e2c46e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -375926,7 +376158,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_06 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2131979330, guid: 97c7edb567932324e9d0389898bc3269, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -377693,7 +377926,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Bathroom_Mirror_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 482244547, guid: 75a7ab10381b74646ac59a39a50f31ee, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -377767,7 +378001,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Stack_05
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1201983441, guid: eda6ff48ad696a84ab6a88ddd74c6be8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -379391,7 +379626,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -20
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -379784,7 +380020,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 298699963, guid: 229edbe01e1f7eb44babbb7b19ef6a4b, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -380044,7 +380281,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Acoustic_Guitar_Statue_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1974388747, guid: c4daa4230ae69b94bbdaef94d924d8f8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -381156,7 +381394,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Billboard_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: -1980461584594300469, guid: 432761b6fa8330645a5b9e8db1703c4f, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -386297,7 +386536,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 110
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -388806,7 +389046,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 821869017, guid: 06db7cd9d05091f4e928369e239203c7, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -389378,7 +389619,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -389655,7 +389897,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1149053598, guid: 440f876d0fd73c94380459cbc1dadd32, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -390858,7 +391101,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 617734728, guid: 5e1d4f5465bba5e4a9cd52114c5da2ed, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -393099,7 +393343,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -393173,7 +393418,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Stack_05 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1201983441, guid: eda6ff48ad696a84ab6a88ddd74c6be8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -393796,7 +394042,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 30
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -393858,7 +394105,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1149053598, guid: 440f876d0fd73c94380459cbc1dadd32, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -397418,7 +397666,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -402482,7 +402731,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (3)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -402800,7 +403050,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -94.221
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -405676,7 +405927,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Fortune_Wheel_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 683522668, guid: 96ebc59ca3546484b8fbf5f3a66b1552, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -405812,7 +406064,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 190
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -407470,7 +407723,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_06
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2131979330, guid: 97c7edb567932324e9d0389898bc3269, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -410865,7 +411119,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 298699963, guid: 229edbe01e1f7eb44babbb7b19ef6a4b, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -413050,7 +413305,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 190
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -413816,7 +414072,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 604143892, guid: 7e062045ff3cb904ba07cba05d025672, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -419566,7 +419823,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -420082,7 +420340,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Dice_Sign_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1276573324, guid: ef027a72f245ad546a7c2aba88a90acf, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -420495,7 +420754,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -94.221
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -421395,7 +421655,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 110
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -421721,7 +421982,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Stack_05
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1201983441, guid: eda6ff48ad696a84ab6a88ddd74c6be8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -422073,7 +422335,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 20
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -430432,7 +430695,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Acoustic_Guitar_Statue_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1974388747, guid: c4daa4230ae69b94bbdaef94d924d8f8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -430568,7 +430832,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -431356,7 +431621,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -436007,7 +436273,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -437323,7 +437590,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 821869017, guid: 06db7cd9d05091f4e928369e239203c7, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -437870,7 +438138,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1392975516, guid: e99cf64ad928e59468e3e72ca79afdb6, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -440404,7 +440673,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 17.371
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 364214583, guid: 40b2d84ff1eef0249b6ab04b0d4c651f, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -440703,7 +440973,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Sign_Decor_06
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 148653086, guid: ec17be204cc973345bddfee3aad01d7f, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -441066,7 +441337,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 60
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -441326,7 +441598,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -444294,7 +444567,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1259324298, guid: 07eecee9d2e01b34685f7caf5bc11440, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -444356,7 +444630,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1149053598, guid: 440f876d0fd73c94380459cbc1dadd32, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -444628,7 +444903,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_06 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2131979330, guid: 97c7edb567932324e9d0389898bc3269, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -446713,7 +446989,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 617734728, guid: 5e1d4f5465bba5e4a9cd52114c5da2ed, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -447705,7 +447982,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -449539,7 +449817,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1392975516, guid: e99cf64ad928e59468e3e72ca79afdb6, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -451961,7 +452240,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_05 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 232813111, guid: a685ee31d5400bb43a549a2c8dbe1b31, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -459009,7 +459289,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1300092382, guid: 0ae7aae7674ce584a930c3b540e2c46e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -459616,7 +459897,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1300092382, guid: 0ae7aae7674ce584a930c3b540e2c46e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -460309,7 +460591,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 20
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -460557,7 +460840,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -155.722
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 342502529, guid: afb2f89dd486e534a884d52fb4924622, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -473217,7 +473501,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -193.474
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1300092382, guid: 0ae7aae7674ce584a930c3b540e2c46e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -474972,7 +475257,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 231279202, guid: 655ca23e94c02b44681e955c78fe0e60, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -478643,7 +478929,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -155.722
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 342502529, guid: afb2f89dd486e534a884d52fb4924622, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -482298,7 +482585,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 60
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -487357,7 +487645,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 231279202, guid: 655ca23e94c02b44681e955c78fe0e60, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -488579,7 +488868,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -491446,7 +491736,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 16.934
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -491706,7 +491997,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -1.979
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 407314582, guid: 640136a3575ca494c9665fecd7e5afaa, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -492492,7 +492784,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 604143892, guid: 7e062045ff3cb904ba07cba05d025672, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -494617,7 +494910,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (4)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -502816,7 +503110,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -510094,7 +510389,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Sign_02
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 782789213, guid: 922216c7fdbe65049b77d37340e35560, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -512254,7 +512550,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_CasinoSculpture_02 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 220238993, guid: ff8d284f1ccdeb64ea57e70c6311b164, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -513436,7 +513733,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -517829,7 +518127,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -518404,7 +518703,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Stack_05 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1201983441, guid: eda6ff48ad696a84ab6a88ddd74c6be8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -519089,7 +519389,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 60
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -519776,7 +520077,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Sign_02
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 782789213, guid: 922216c7fdbe65049b77d37340e35560, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -522782,7 +523084,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Popcorn_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 147346362, guid: 0ef39abbb2b8a214e927e5f73bb9f009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -533536,7 +533839,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -536692,7 +536996,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -24.108
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -537224,7 +537529,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -539518,7 +539824,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -541712,7 +542019,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_08 (3)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 786618060, guid: 04bd1263d3c15084b9c755c94ab37a50, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -545430,7 +545738,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Stack_04
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 173275685, guid: d2fcc4ea945969f41a73c3f0c4d14692, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -546922,7 +547231,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 15
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 355738426, guid: df8164b62c774f741bc52b9d0c35f603, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -548177,7 +548487,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_12
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 439109244, guid: 9aa042fa744ed164e94f4bbd18f4cd28, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -549162,7 +549473,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_05
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 232813111, guid: a685ee31d5400bb43a549a2c8dbe1b31, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -552888,7 +553200,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 16.934
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -554156,7 +554469,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Dice_Sign_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1276573324, guid: ef027a72f245ad546a7c2aba88a90acf, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -554948,7 +555262,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Money_Note_01 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1104683677, guid: 0f3c142ddd80ed5458ccc4869a94de95, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -556566,7 +556881,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Prop_Casino_Neon_06
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2131979330, guid: 97c7edb567932324e9d0389898bc3269, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -558447,7 +558763,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1496553328, guid: e250fedc5395d6d4aa33db286ac743b0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
