@@ -11,7 +11,12 @@ public class PedestrianHealth : MonoBehaviour, IHealth
 
     public Action OnHealthChanged;
     public Action OnDeath;
+    private PedestrianAI pedestrianAI;
 
+    private void Awake()
+    {
+        pedestrianAI = GetComponent<PedestrianAI>();
+    }
     void Start()
     {
         InitializeValues();
@@ -29,6 +34,7 @@ public class PedestrianHealth : MonoBehaviour, IHealth
     {
         CurrentHealth = Mathf.Clamp(CurrentHealth - damage, 0, MaxHealth);
         OnHealthChanged?.Invoke();
+        pedestrianAI.OnAttacked();
         RefreshHealthUI();
         if (CurrentHealth <= 0)
         {

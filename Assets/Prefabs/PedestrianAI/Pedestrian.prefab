@@ -185,6 +185,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestrianAI
   currentNode: {fileID: 0}
+  normalSpeed: 2
+  panicSpeed: 5.5
+  panicDistance: 15
+  safeDistance: 35
+  repathInterval: 0.5
+  panicCooldown: 1
+  panicCheckInterval: 0.3
+  fleeSamples: 16
+  playerAttacker: {fileID: 0}
 --- !u!1 &5341993130222273595
 GameObject:
   m_ObjectHideFlags: 0

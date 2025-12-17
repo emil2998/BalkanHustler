@@ -6,6 +6,7 @@ public class PedestrianSpawnManager : MonoBehaviour
 
     [SerializeField] private GameObject pedestrianAI_prefab;
     [SerializeField] private GameObject spawnsParent;
+    [SerializeField] private Transform player;
 
     private List<PedestrianSpawn> pedestrianSpawns = new();
     private PedestriansNode[] allNodes;
@@ -75,5 +76,6 @@ public class PedestrianSpawnManager : MonoBehaviour
         PedestrianAI spawnedPedestrianAI = spawnedPedestrian.GetComponent<PedestrianAI>();
         PedestriansNode closestNode = GetClosestNode(spawnedPedestrian.transform.position);
         spawnedPedestrianAI.currentNode = closestNode;
+        spawnedPedestrianAI.SetPlayer(player);
     }
 }
