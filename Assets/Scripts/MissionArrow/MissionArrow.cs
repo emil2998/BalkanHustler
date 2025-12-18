@@ -3,7 +3,8 @@ using UnityEngine;
 public class MissionArrow : MonoBehaviour
 {
     [Header("Target")]
-    public Transform target;
+    public Transform arrowTarget;
+    public Transform playerTarget;
 
     [Header("UI")]
     public RectTransform arrowUI;
@@ -14,20 +15,19 @@ public class MissionArrow : MonoBehaviour
     public float hideDistance = 5f;
 
     Camera cam;
-    RectTransform canvasRect;
+    [SerializeField] private RectTransform canvasRect;
 
     void Start()
     {
         cam = Camera.main;
-        canvasRect = arrowUI.root.GetComponent<RectTransform>();
     }
 
     void Update()
     {
-        if (!target || !arrowUI || !cam)
+        if (!arrowTarget || !arrowUI || !cam)
             return;
 
-        float dist = Vector3.Distance(transform.position, target.position);
+        float dist = Vector3.Distance(playerTarget.position, arrowTarget.position);
 
         if (hideWhenClose && dist < hideDistance)
         {
@@ -38,7 +38,7 @@ public class MissionArrow : MonoBehaviour
         arrowUI.gameObject.SetActive(true);
 
         // Convert world position to viewport space (0–1)
-        Vector3 viewportPos = cam.WorldToViewportPoint(target.position);
+        Vector3 viewportPos = cam.WorldToViewportPoint(arrowTarget.position);
 
         // If target is behind camera, flip direction
         if (viewportPos.z < 0)

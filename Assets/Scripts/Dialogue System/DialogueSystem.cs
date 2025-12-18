@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class DialogueSystem : MonoBehaviour
 {
@@ -8,10 +9,9 @@ public class DialogueSystem : MonoBehaviour
     [SerializeField] private TextMeshProUGUI dialogueText;
     [SerializeField] private TextMeshProUGUI playerNameText;
     [SerializeField] private TextMeshProUGUI ContinueText;
-    public bool canContinue;
 
     [Header("Dialogue Lines")]
-    [TextArea(3,10)]
+    [TextArea(3, 10)]
     [SerializeField] private string[] dialogueLines;
     [SerializeField] private string[] speakerNames;
 
@@ -23,8 +23,17 @@ public class DialogueSystem : MonoBehaviour
     private int currentDialogueLine = 0;
     private int currentNameLine = 0;
 
+
+    private bool canStartDialogue;
+    private bool wantToInteract;
+    private bool isDialogueInProgress;
+    private bool hasStartedNextLine;
     void Start()
     {
+        canStartDialogue = false;
+        wantToInteract = false;
+        isDialogueInProgress = false;
+        hasStartedNextLine = false;
         dialoguePanel.SetActive(false);
     }
 
@@ -32,16 +41,70 @@ public class DialogueSystem : MonoBehaviour
     {
         if (other.TryGetComponent(out PlayerHealth player))
         {
-            StartDialogue();
+            canStartDialogue = true;
         }
     }
 
+    void OnTriggerExit(Collider other)
+    {
+        if (other.TryGetComponent(out PlayerHealth player))
+        {
+            canStartDialogue = false;
+        }
+    }
+
+    public void InteractInput(InputAction.CallbackContext context)
+    {
+        if (context.started)
+        {
+            wantToInteract = true;
+        }
+        else if (context.canceled)
+        {
+            wantToInteract = false;
+        }
+    }
+
+    public void OnInteractButtonInputDown()
+    {
+        wantToInteract = true;
+    }
+
+    public void OnInteractButtonInputUp()
+    {
+        wantToInteract = false;
+    }
+
+    private void Update()
+    {
+        if (wantToInteract && canStartDialogue && !isDialogueInProgress)
+        {
+            StartDialogue();
+        }
+        else if (!wantToInteract || !canStartDialogue)
+        {
+            StopDialogue();
+        }
+
+        if(wantToInteract && isDialogueInProgress && !isTyping && !hasStartedNextLine)
+        {
+            hasStartedNextLine = true;
+            NextLine();
+        }
+    }
     void StartDialogue()
     {
+        isDialogueInProgress = true;
         currentDialogueLine = 0;
         currentNameLine = 0;
         dialoguePanel.SetActive(true);
         ShowLine();
+    }
+
+    private void StopDialogue()
+    {
+        isDialogueInProgress = false;
+        dialoguePanel.SetActive(false);
     }
 
     void ShowLine()
@@ -82,7 +145,7 @@ public class DialogueSystem : MonoBehaviour
             dialogueText.text += c;
             yield return new WaitForSeconds(typingSpeed);
         }
-
         isTyping = false;
+        hasStartedNextLine = false;
     }
 }
