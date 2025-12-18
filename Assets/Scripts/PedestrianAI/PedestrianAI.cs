@@ -10,8 +10,8 @@ public class PedestrianAI : MonoBehaviour
     [Header("Movement")]
     private NavMeshAgent agent;
     private bool waiting = false;
-    public float normalSpeed = 2f;
-    public float panicSpeed = 5.5f;
+    public float normalSpeed = 7f;
+    public float panicSpeed = 18f;
 
     [Header("Panic Settings")]
     public float panicDistance = 15f;       // How far to flee
@@ -22,8 +22,6 @@ public class PedestrianAI : MonoBehaviour
     public int fleeSamples = 8;             // Number of random directions to try for escaping obstacles
 
     private float lastPanicTime = -999f;
-    private float repathTimer = 0f;
-    private float panicCheckTimer = 0f;
 
     [Header("Threat")]
     private Transform threat; // The player attacking
@@ -186,8 +184,6 @@ public class PedestrianAI : MonoBehaviour
         currentFleeTarget = CalculateFleeTarget();
         agent.SetDestination(currentFleeTarget);
 
-        repathTimer = 0f;
-        panicCheckTimer = 0f;
     }
 
     void HandlePanic()
