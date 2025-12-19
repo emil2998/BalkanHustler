@@ -46,6 +46,7 @@ public class PedestrianAI : MonoBehaviour
 
     public event Action<PedestrianState> OnStateChanged;
 
+    private PedestriansNode nextNode;
     public enum PedestrianState
     {
         Normal,
@@ -192,7 +193,6 @@ public class PedestrianAI : MonoBehaviour
         MoveToNextNode();
     }
 
-    private PedestriansNode nextNode;
 
     void MoveToNextNode()
     {

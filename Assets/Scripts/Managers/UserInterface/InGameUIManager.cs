@@ -6,7 +6,7 @@ using UnityEngine.UI;
 public class InGameUIManager : MonoBehaviour
 {
     [SerializeField] private GameObject mobileCanvas;
-   // [SerializeField] private GameObject PC_Canvas;
+    [SerializeField] private GameObject PC_Canvas;
     [SerializeField] private Image runButton;
     [SerializeField] private Image shootButton;
     [SerializeField] private Image settingsButton;
@@ -17,24 +17,29 @@ public class InGameUIManager : MonoBehaviour
     public Action OnMenuClicked;
     private void Awake()
     {
+
 #if UNITY_EDITOR
         if (EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android)
         {
             mobileCanvas.SetActive(true);
+            PC_Canvas.SetActive(false);
         }
         else
         {
             mobileCanvas.SetActive(false);
+            PC_Canvas.SetActive(true);
         }
 
 #else
         if (Application.platform == RuntimePlatform.Android)
         {
             mobileCanvas.SetActive(true);
+            PC_Canvas.SetActive(false);
         }           
         else
         {
             mobileCanvas.SetActive(false);
+            PC_Canvas.SetActive(true);
         }          
 #endif
     }

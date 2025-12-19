@@ -1,3 +1,4 @@
+using UnityEditor;
 using UnityEngine;
 
 public class MissionArrow : MonoBehaviour
@@ -7,7 +8,9 @@ public class MissionArrow : MonoBehaviour
     public Transform playerTarget;
 
     [Header("UI")]
-    public RectTransform arrowUI;
+    [SerializeField] private RectTransform arrowMobile;
+    [SerializeField] private RectTransform arrowPC;
+    private RectTransform arrowUI;
     public float edgeOffset = 80f;
 
     [Header("Hide Settings")]
@@ -15,10 +18,38 @@ public class MissionArrow : MonoBehaviour
     public float hideDistance = 5f;
 
     Camera cam;
-    [SerializeField] private RectTransform canvasRect;
+    [SerializeField] private RectTransform mobileCanvas;
+    [SerializeField] private RectTransform PC_Canvas;
+
+    private RectTransform canvasRect;
 
     void Start()
     {
+
+#if UNITY_EDITOR
+        if (EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android)
+        {
+            canvasRect = mobileCanvas;
+            arrowUI = arrowMobile;
+        }
+        else
+        {
+            canvasRect = PC_Canvas;
+            arrowUI = arrowPC;
+        }
+
+#else
+        if (Application.platform == RuntimePlatform.Android)
+        {
+            canvasRect = mobileCanvas;
+            arrowUI = arrowMobile;
+        }           
+        else
+        {
+            canvasRect = PC_Canvas;
+            arrowUI = arrowPC;
+        }          
+#endif
         cam = Camera.main;
     }
 

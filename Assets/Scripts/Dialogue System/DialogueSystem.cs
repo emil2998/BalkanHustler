@@ -1,3 +1,4 @@
+using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -14,10 +15,9 @@ public class DialogueSystem : MonoBehaviour
     [TextArea(3, 10)]
     [SerializeField] private string[] dialogueLines;
     [SerializeField] private string[] speakerNames;
-
+    [SerializeField] private int questID = 1;
     [Header("Typewriter Effect")]
-    private float typingSpeed = 0.05f;
-    private int currentLine = 0;
+    [SerializeField] private float typingDelay= 0.05f;
     private bool isTyping = false;
 
     private int currentDialogueLine = 0;
@@ -25,16 +25,50 @@ public class DialogueSystem : MonoBehaviour
 
 
     private bool canStartDialogue;
-    private bool wantToInteract;
+
     private bool isDialogueInProgress;
     private bool hasStartedNextLine;
+    private bool questCompleted;
+    public Action<int> OnQuestCompleted;
+
+    [SerializeField] private PlayerInput playerInput; // Your PlayerInput component
+    [SerializeField] private string dialogueInteractActionName = "Interact"; // The button to allow
+
+
     void Start()
     {
+        questCompleted = false;
         canStartDialogue = false;
-        wantToInteract = false;
         isDialogueInProgress = false;
         hasStartedNextLine = false;
         dialoguePanel.SetActive(false);
+    }
+    public void EnableDialogueInput()
+    {
+        // Disable all action maps except Interact
+        foreach (var map in playerInput.actions.actionMaps)
+        {
+            map.Disable();
+        }
+
+        // Enable only the interact action
+        playerInput.actions[dialogueInteractActionName].Enable();
+    }
+
+    public void DisableDialogueInput()
+    {
+        // Re-enable all player action maps
+        foreach (var map in playerInput.actions.actionMaps)
+        {
+            map.Enable();
+        }
+    }
+
+
+
+    public void UpdateQuestStatus(int questCompleted)
+    {
+        OnQuestCompleted?.Invoke(questCompleted);
     }
 
     void OnTriggerEnter(Collider other)
@@ -53,58 +87,38 @@ public class DialogueSystem : MonoBehaviour
         }
     }
 
-    public void InteractInput(InputAction.CallbackContext context)
-    {
-        if (context.started)
-        {
-            wantToInteract = true;
-        }
-        else if (context.canceled)
-        {
-            wantToInteract = false;
-        }
-    }
-
-    public void OnInteractButtonInputDown()
-    {
-        wantToInteract = true;
-    }
-
-    public void OnInteractButtonInputUp()
-    {
-        wantToInteract = false;
-    }
 
     private void Update()
     {
-        if (wantToInteract && canStartDialogue && !isDialogueInProgress)
+
+
+        if (questCompleted)
         {
-            StartDialogue();
-        }
-        else if (!wantToInteract || !canStartDialogue)
-        {
-            StopDialogue();
+            
+            return;
         }
 
-        if(wantToInteract && isDialogueInProgress && !isTyping && !hasStartedNextLine)
+        if (QuestManager.Instance.WantToInteract && canStartDialogue && !isDialogueInProgress && QuestManager.Instance.CurrentActiveQuestID == questID)
+        {
+
+            StartDialogue();
+        }
+ 
+        if(QuestManager.Instance.WantToInteract && isDialogueInProgress && !isTyping && !hasStartedNextLine)
         {
             hasStartedNextLine = true;
             NextLine();
         }
+        
     }
     void StartDialogue()
     {
+        EnableDialogueInput();
         isDialogueInProgress = true;
         currentDialogueLine = 0;
         currentNameLine = 0;
         dialoguePanel.SetActive(true);
         ShowLine();
-    }
-
-    private void StopDialogue()
-    {
-        isDialogueInProgress = false;
-        dialoguePanel.SetActive(false);
     }
 
     void ShowLine()
@@ -115,7 +129,7 @@ public class DialogueSystem : MonoBehaviour
             playerNameText.text = speakerNames[currentNameLine];
 
             StopAllCoroutines();
-            StartCoroutine(TypeLine(dialogueLines[currentLine]));
+            StartCoroutine(TypeLine(dialogueLines[currentDialogueLine]));
         }
         else
         {
@@ -130,9 +144,14 @@ public class DialogueSystem : MonoBehaviour
     }
     void EndDialogue()
     {
+        isDialogueInProgress = false;
         dialoguePanel.SetActive(false);
-        currentDialogueLine = 0;
+        currentDialogueLine =  0;
         currentNameLine = 0;
+        questCompleted = true;
+        UpdateQuestStatus(questID);
+        DisableDialogueInput();
+
     }
 
     System.Collections.IEnumerator TypeLine(string line)
@@ -143,7 +162,7 @@ public class DialogueSystem : MonoBehaviour
         foreach (char c in line)
         {
             dialogueText.text += c;
-            yield return new WaitForSeconds(typingSpeed);
+            yield return new WaitForSeconds(typingDelay);
         }
         isTyping = false;
         hasStartedNextLine = false;

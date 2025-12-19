@@ -225,6 +225,10 @@ PrefabInstance:
       propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1990594193549166204, guid: 289e34102b96a4515a667a4f636007c0, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
+      objectReference: {fileID: 0}
     - target: {fileID: 4164625289371221798, guid: 289e34102b96a4515a667a4f636007c0, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -363,6 +367,10 @@ PrefabInstance:
       propertyPath: m_Material
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 5563910605632983845, guid: cd1842de1a6bd0e43a5af6221df5ef97, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
+      objectReference: {fileID: 0}
     - target: {fileID: 5631076121782828395, guid: cd1842de1a6bd0e43a5af6221df5ef97, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -421,7 +429,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947949665402866633, guid: cd1842de1a6bd0e43a5af6221df5ef97, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 405.35
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7947949665402866633, guid: cd1842de1a6bd0e43a5af6221df5ef97, type: 3}
       propertyPath: m_SizeDelta.y
@@ -553,6 +561,10 @@ PrefabInstance:
       propertyPath: m_Material
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 5563910605632983845, guid: cd1842de1a6bd0e43a5af6221df5ef97, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
+      objectReference: {fileID: 0}
     - target: {fileID: 5631076121782828395, guid: cd1842de1a6bd0e43a5af6221df5ef97, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -611,7 +623,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947949665402866633, guid: cd1842de1a6bd0e43a5af6221df5ef97, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 220.26
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7947949665402866633, guid: cd1842de1a6bd0e43a5af6221df5ef97, type: 3}
       propertyPath: m_SizeDelta.y

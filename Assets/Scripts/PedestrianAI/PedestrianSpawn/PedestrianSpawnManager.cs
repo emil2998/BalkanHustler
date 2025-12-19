@@ -72,7 +72,22 @@ public class PedestrianSpawnManager : MonoBehaviour
         // Pick a random spawn point
         PedestrianSpawn spawn = pedestrianSpawns[Random.Range(0, pedestrianSpawns.Count)];
 
-        GameObject spawnedPedestrian = Instantiate(pedestrianAI_prefab, spawn.transform.position, spawn.transform.rotation);
+        GameObject parentObject = GameObject.Find("PedestrianAI_Parent"); // replace with your object's name
+        if (parentObject == null)
+        {
+            Debug.LogWarning("Parent object not found, spawning at root.");
+        }
+        GameObject spawnedPedestrian;
+        if (parentObject != null)
+        {
+            spawnedPedestrian = Instantiate(pedestrianAI_prefab, spawn.transform.position, spawn.transform.rotation, parentObject.transform);
+
+        }
+        else
+        {
+            spawnedPedestrian = Instantiate(pedestrianAI_prefab, spawn.transform.position, spawn.transform.rotation);
+        }
+
 
         if (!spawnedPedestrian.TryGetComponent(out PedestrianAI spawnedPedestrianAI))
         {

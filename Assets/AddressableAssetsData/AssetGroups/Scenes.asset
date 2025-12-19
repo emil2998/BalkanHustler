@@ -39,6 +39,11 @@ MonoBehaviour:
     m_SerializedLabels:
     - gameplay
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eda032d97916f1a42a67b915f27e1523
+    m_Address: MainMenu_PC2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 0dcf62798ac407a43b6fa684578b2d51, type: 2}
   m_SchemaSet:
