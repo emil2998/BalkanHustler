@@ -150,6 +150,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
   maxHealth: 100
   healthImage: {fileID: 3714227641768715586}
+  healthCanvasGroup: {fileID: 7241143240258417744}
 --- !u!195 &3255775397098608430
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -160,13 +161,13 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 0.5
-  m_Speed: 7
-  m_Acceleration: 16
+  m_Speed: 5
+  m_Acceleration: 8
   avoidancePriority: 50
   m_AngularSpeed: 120
-  m_StoppingDistance: 0
+  m_StoppingDistance: 0.5
   m_AutoTraverseOffMeshLink: 1
-  m_AutoBraking: 1
+  m_AutoBraking: 0
   m_AutoRepath: 1
   m_Height: 3
   m_BaseOffset: 0
@@ -184,16 +185,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9545ef7af21a55844927ecdcb5e78e06, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestrianAI
-  currentNode: {fileID: 0}
-  normalSpeed: 7
-  panicSpeed: 18
-  panicDistance: 75
-  safeDistance: 150
-  repathInterval: 0.5
+  animator: {fileID: 1178308751907890611}
+  normalSpeed: 5
+  panicSpeed: 10
+  rotationSpeedMultiplier: 10
+  varianceSpeedMultiplier: 0.1
+  normalAcceleration: 8
+  panicAcceleration: 50
+  normalAngularSpeed: 120
+  panicAngularSpeed: 720
+  panicDistance: 15
+  safeDistance: 100
+  panicExitBuffer: 2
   panicCooldown: 1
-  panicCheckInterval: 0.3
-  fleeSamples: 16
-  playerAttacker: {fileID: 0}
+  showRadiusGizmos: 1
 --- !u!1 &5341993130222273595
 GameObject:
   m_ObjectHideFlags: 0
@@ -229,7 +234,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: -0.20000005, y: -0.19999999}
+  m_SizeDelta: {x: -0.09999989, y: -0.099999994}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6384217243133678837
 CanvasRenderer:
@@ -282,6 +287,7 @@ GameObject:
   - component: {fileID: 4263449131576430105}
   - component: {fileID: 2181986848639014428}
   - component: {fileID: 357907216214860662}
+  - component: {fileID: 7241143240258417744}
   m_Layer: 0
   m_Name: EnemyCanvas
   m_TagString: Untagged
@@ -296,7 +302,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9038421127457500370}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -307,7 +313,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 3.5}
-  m_SizeDelta: {x: 4, y: 0.5}
+  m_SizeDelta: {x: 4, y: 0.25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &6482750798412363665
 Canvas:
@@ -384,6 +390,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5643842574c91514da9c58dd26547847, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealthToCamera
+--- !u!225 &7241143240258417744
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9038421127457500370}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1001 &1178308751915274451
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -445,6 +463,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 77e9faacde0433743bfa9fab4585a2ab, type: 3}
+--- !u!95 &1178308751907890611 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 9500000, guid: 77e9faacde0433743bfa9fab4585a2ab, type: 3}
+  m_PrefabInstance: {fileID: 1178308751915274451}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1178308751915141715 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 77e9faacde0433743bfa9fab4585a2ab, type: 3}

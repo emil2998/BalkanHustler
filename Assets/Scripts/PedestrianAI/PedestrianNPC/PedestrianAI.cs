@@ -1,34 +1,50 @@
+using System;
 using UnityEngine;
 using UnityEngine.AI;
 
 [RequireComponent(typeof(NavMeshAgent))]
 public class PedestrianAI : MonoBehaviour
 {
-    [Header("Nodes")]
-    public PedestriansNode currentNode;
+    public PedestriansNode CurrentNode { get; private set; }
+    public Transform PlayerAttacker { get; private set; }
+
+    [SerializeField] private Animator animator;
 
     [Header("Movement")]
-    private NavMeshAgent agent;
+    [SerializeField] private float normalSpeed = 5f;
+    [SerializeField] private float panicSpeed = 15f;
+    [SerializeField] private float rotationSpeedMultiplier = 10f;
+    [Tooltip("Used as percetange how much will each AI be faster or slower from default speed. Example: 0.1 value sets normal speed in range of 10% less or more from default normal speed.")]
+    [SerializeField, Range(0.1f, 0.5f)] private float varianceSpeedMultiplier = 0.1f;
+    [SerializeField] private float normalAcceleration = 8f;
+    [SerializeField] private float panicAcceleration = 50f;
+    [SerializeField] private float normalAngularSpeed = 120f;
+    [SerializeField] private float panicAngularSpeed = 720f;
+
+
     private bool waiting = false;
-    public float normalSpeed = 7f;
-    public float panicSpeed = 18f;
+    Coroutine waitCoroutine;
 
     [Header("Panic Settings")]
-    public float panicDistance = 15f;       // How far to flee
-    public float safeDistance = 20f;        // Distance from player to exit panic
-    public float repathInterval = 0.5f;     // How often to recalc flee path
-    public float panicCooldown = 2f;        // Minimum time between panics
-    public float panicCheckInterval = 0.3f; // How often to check safe distance
-    public int fleeSamples = 8;             // Number of random directions to try for escaping obstacles
+    [Tooltip("How far will flee target calculated be from AI")]
+    [SerializeField] private float panicDistance = 15f;
+    [Tooltip("Distance from player needed to exit panic mode")]
+    [SerializeField] private float safeDistance = 20f;
+    [Tooltip("Buffer added on top of safe distance so player does not affect it too much if on border movign in and out.")]
+    [SerializeField] private float panicExitBuffer = 2f;
 
+    [Tooltip("Minimum time between panics")]
+    [SerializeField] private float panicCooldown = 2f;
+    [SerializeField] private bool showRadiusGizmos = true;
     private float lastPanicTime = -999f;
 
-    [Header("Threat")]
-    private Transform threat; // The player attacking
+    private NavMeshAgent agent;
+    private Transform threat; // The player attacking, currently is set at start as Player, but should be passed what entity damaged it on attack and that should be threat so that we can have them run away from other AI
     private Vector3 currentFleeTarget;
-    public Transform playerAttacker;
-
     private PedestrianState state = PedestrianState.Normal;
+    private PedestriansNode[] allNodes;
+
+    public event Action<PedestrianState> OnStateChanged;
 
     public enum PedestrianState
     {
@@ -39,7 +55,17 @@ public class PedestrianAI : MonoBehaviour
     #region Public Methods
     public void SetPlayer(Transform playerTransform)
     {
-        playerAttacker = playerTransform;
+        PlayerAttacker = playerTransform;
+    }
+
+    public void SetCurrentNode(PedestriansNode currentNode)
+    {
+        CurrentNode = currentNode;
+    }
+
+    public void SetAllNodes(PedestriansNode[] nodes)
+    {
+        allNodes = nodes;
     }
 
     public void OnAttacked()
@@ -50,7 +76,7 @@ public class PedestrianAI : MonoBehaviour
         if (Time.time - lastPanicTime < panicCooldown)
             return;
 
-        threat = playerAttacker;
+        threat = PlayerAttacker;
         lastPanicTime = Time.time;
         EnterPanicState();
     }
@@ -66,13 +92,16 @@ public class PedestrianAI : MonoBehaviour
 
     void Start()
     {
-        normalSpeed *= Random.Range(0.9f, 1.1f);
-        panicSpeed *= Random.Range(0.9f, 1.1f);
-
+        normalSpeed *= UnityEngine.Random.Range((1-varianceSpeedMultiplier), (1+varianceSpeedMultiplier));
+        panicSpeed *= UnityEngine.Random.Range((1 - varianceSpeedMultiplier), (1 + varianceSpeedMultiplier));
+        agent.acceleration = normalAcceleration;
+        agent.angularSpeed = normalAngularSpeed;
         agent.speed = normalSpeed;
 
-        if (currentNode != null)
-            agent.SetDestination(currentNode.transform.position);
+        if (CurrentNode != null)
+        {
+            agent.SetDestination(CurrentNode.transform.position);
+        }         
     }
 
     void Update()
@@ -86,12 +115,26 @@ public class PedestrianAI : MonoBehaviour
                 HandlePanic();
                 break;
         }
+       // RotateTowardsVelocity();
 
-        RotateTowardsVelocity();
+        UpdateAnimations();
+
+        if (waiting && agent.velocity.sqrMagnitude < 0.05f)
+        {
+            RotateTowardsNextNode();
+        }
+        else
+        {
+            RotateTowardsVelocity();
+        }
+
+
     }
 
     void OnDrawGizmosSelected()
     {
+        if (!showRadiusGizmos) return;
+
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(transform.position, safeDistance);
 
@@ -103,27 +146,37 @@ public class PedestrianAI : MonoBehaviour
     #region Movement
     void RotateTowardsVelocity()
     {
-        Vector3 vel = agent.velocity;
-        vel.y = 0;
+        Vector3 desiredVel = agent.desiredVelocity;
+        desiredVel.y = 0;
 
-        if (vel.sqrMagnitude > 0.01f)
-            transform.rotation = Quaternion.Slerp(transform.rotation, Quaternion.LookRotation(vel), Time.deltaTime * 10f);
+        if (desiredVel.sqrMagnitude > 0.01f)
+        {
+            transform.rotation = Quaternion.Slerp(transform.rotation, Quaternion.LookRotation(desiredVel), Time.deltaTime * rotationSpeedMultiplier);
+        }
     }
 
     void HandleNormal()
     {
-        if (!agent.pathPending && agent.remainingDistance < 0.2f)
+        if (!agent.pathPending && agent.remainingDistance <= agent.stoppingDistance)
             ArriveAtNode();
     }
 
     void ArriveAtNode()
     {
-        if (waiting) return;
+        if (waiting || state == PedestrianState.Panicking) return;
 
-        if (currentNode.isCrosswalk || currentNode.waitTime > 0)
+        //next node picked
+        if (CurrentNode.connections.Count > 0)
         {
+            nextNode = CurrentNode.connections[UnityEngine.Random.Range(0, CurrentNode.connections.Count)];
+        }
+
+        if (CurrentNode.isCrosswalk || CurrentNode.waitTime > 0)
+        {
+            agent.isStopped = true;
+            agent.ResetPath();
             waiting = true;
-            StartCoroutine(WaitAtNode(currentNode.waitTime));
+            waitCoroutine = StartCoroutine(WaitAtNode(CurrentNode.waitTime));
         }
         else
         {
@@ -135,34 +188,61 @@ public class PedestrianAI : MonoBehaviour
     {
         yield return new WaitForSeconds(time);
         waiting = false;
+        agent.isStopped = false;
         MoveToNextNode();
     }
 
+    private PedestriansNode nextNode;
+
     void MoveToNextNode()
     {
-        if (currentNode.connections.Count == 0)
+        if (CurrentNode.connections.Count == 0)
         {
+            agent.isStopped = true;
             Destroy(gameObject);
             return;
         }
 
-        PedestriansNode nextNode = currentNode.connections[Random.Range(0, currentNode.connections.Count)];
+        //nextNode = CurrentNode.connections[UnityEngine.Random.Range(0, CurrentNode.connections.Count)];
+        agent.velocity = Vector3.zero;
+        agent.ResetPath();
+        agent.isStopped = false;
         agent.SetDestination(nextNode.transform.position);
-        currentNode = nextNode;
+        CurrentNode = nextNode;
     }
+
+    void RotateTowardsNextNode()
+    {
+        if (nextNode == null) return;
+
+        Vector3 dir = nextNode.transform.position - transform.position;
+        dir.y = 0f;
+
+        if (dir.sqrMagnitude < 0.01f) return;
+
+        Quaternion targetRot = Quaternion.LookRotation(dir);
+        transform.rotation = Quaternion.Slerp(
+            transform.rotation,
+            targetRot,
+            Time.deltaTime * rotationSpeedMultiplier
+        );
+    }
+
 
     PedestriansNode FindClosestNode()
     {
-        PedestriansNode[] nodes = FindObjectsByType<PedestriansNode>(FindObjectsSortMode.None);
-        PedestriansNode closest = null;
-        float minDist = Mathf.Infinity;
+        if (allNodes == null || allNodes.Length == 0)
+            return null;
 
-        foreach (var node in nodes)
+        PedestriansNode closest = null;
+        float minDistance = float.MaxValue;
+
+        foreach (var node in allNodes)
         {
-            float d = Vector3.Distance(transform.position, node.transform.position);
-            if (d < minDist)
+            float distance = (node.transform.position - transform.position).sqrMagnitude;
+            if (distance < minDistance)
             {
-                minDist = d;
+                minDistance = distance;
                 closest = node;
             }
         }
@@ -174,10 +254,17 @@ public class PedestrianAI : MonoBehaviour
     void EnterPanicState()
     {
         state = PedestrianState.Panicking;
+        OnStateChanged?.Invoke(state);
         waiting = false;
-        StopAllCoroutines();
+        if(waitCoroutine != null)
+        {
+            StopCoroutine(waitCoroutine);
+        }
 
+        agent.velocity = Vector3.zero;
         agent.ResetPath();
+        agent.acceleration = panicAcceleration;
+        agent.angularSpeed = panicAngularSpeed;
         agent.speed = panicSpeed;
 
         // Calculate flee target once
@@ -203,7 +290,7 @@ public class PedestrianAI : MonoBehaviour
 
         // Stop panicking if far enough
         float dist = Vector3.Distance(transform.position, threat.position);
-        if (dist >= safeDistance)
+        if (dist >= safeDistance + panicExitBuffer)
         {
             ExitPanicState();
         }
@@ -215,7 +302,7 @@ public class PedestrianAI : MonoBehaviour
         // Move in the opposite direction of the threat, but only panicDistance away
         Vector3 fleeDir = (transform.position - threat.position).normalized;
         // Add small random variation
-        float angle = Random.Range(-30f, 30f);
+        float angle = UnityEngine.Random.Range(-30f, 30f);
         fleeDir = Quaternion.Euler(0, angle, 0) * fleeDir;
 
         Vector3 candidate = transform.position + fleeDir * panicDistance;
@@ -234,17 +321,46 @@ public class PedestrianAI : MonoBehaviour
     void ExitPanicState()
     {
         state = PedestrianState.Normal;
+        OnStateChanged?.Invoke(state);
+        agent.acceleration = normalAcceleration;
+        agent.angularSpeed = normalAngularSpeed;
         agent.speed = normalSpeed;
         threat = null;
 
-        if (currentNode == null)
+        if (CurrentNode == null)
         {
-            currentNode = FindClosestNode();
-            if (currentNode == null) return;
+            CurrentNode = FindClosestNode();
+            if (CurrentNode == null) return;
         }
 
-        if (currentNode != null)
-            agent.SetDestination(currentNode.transform.position);
+        if (CurrentNode != null)
+            agent.SetDestination(CurrentNode.transform.position);
     }
+    #endregion
+
+    #region Animations
+
+    private void UpdateAnimations()
+    {
+        float speed = agent.velocity.sqrMagnitude;
+
+        if (speed < 0.01f)
+        {
+            //idle
+            animator.SetFloat("Speed_f", 0f);
+        }
+        else if (state == PedestrianState.Panicking)
+        {
+            //run
+            animator.SetFloat("Speed_f", 1f);     
+        }
+        else if (state == PedestrianState.Normal)
+        {
+            //walk
+            animator.SetFloat("Speed_f", 0.4f);    
+        }
+    }
+
+
     #endregion
 }

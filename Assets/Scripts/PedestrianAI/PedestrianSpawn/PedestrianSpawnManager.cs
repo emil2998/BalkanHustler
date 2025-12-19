@@ -14,7 +14,7 @@ public class PedestrianSpawnManager : MonoBehaviour
     {
         InitializeSpawns();
         InitializeNodes();
-        Invoke(nameof(SpawnPedestrian), 5f);
+        InvokeRepeating(nameof(SpawnPedestrian), 2f, 5f);
     }
 
     private void InitializeSpawns()
@@ -73,9 +73,16 @@ public class PedestrianSpawnManager : MonoBehaviour
         PedestrianSpawn spawn = pedestrianSpawns[Random.Range(0, pedestrianSpawns.Count)];
 
         GameObject spawnedPedestrian = Instantiate(pedestrianAI_prefab, spawn.transform.position, spawn.transform.rotation);
-        PedestrianAI spawnedPedestrianAI = spawnedPedestrian.GetComponent<PedestrianAI>();
+
+        if (!spawnedPedestrian.TryGetComponent(out PedestrianAI spawnedPedestrianAI))
+        {
+            Debug.LogError("Pedestrian prefab is missing PedestrianAI component!", spawnedPedestrian);
+            Destroy(spawnedPedestrian);
+            return;
+        }
         PedestriansNode closestNode = GetClosestNode(spawnedPedestrian.transform.position);
-        spawnedPedestrianAI.currentNode = closestNode;
+        spawnedPedestrianAI.SetCurrentNode(closestNode);
+        spawnedPedestrianAI.SetAllNodes(allNodes);
         spawnedPedestrianAI.SetPlayer(player);
     }
 }

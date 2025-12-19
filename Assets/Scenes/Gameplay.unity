@@ -1289,6 +1289,51 @@ MonoBehaviour:
   m_Center: {x: 0, y: 0, z: 0}
   m_Area: 1
   m_AffectedAgents: ffffffff
+--- !u!1 &620531302
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 620531303}
+  - component: {fileID: 620531304}
+  m_Layer: 0
+  m_Name: Spawn_02
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &620531303
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 620531302}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -108.81, y: 3.97, z: -22.57}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 763019111}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &620531304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 620531302}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ff25d1fb6fbd848bff48187702cf35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PedestrianSpawn
+  gizmoSize: 0.5
 --- !u!1 &638309840
 GameObject:
   m_ObjectHideFlags: 0
@@ -1858,6 +1903,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 758667975}
+  - {fileID: 620531303}
   m_Father: {fileID: 1986908167}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &769615009
@@ -4792,7 +4838,7 @@ MonoBehaviour:
   connections:
   - {fileID: 2097406636}
   isCrosswalk: 0
-  waitTime: 0.1
+  waitTime: 0
   gizmoSize: 0.5
 --- !u!4 &1646957158
 Transform:
@@ -4803,7 +4849,7 @@ Transform:
   m_GameObject: {fileID: 1646957156}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -85.39, y: 2.6, z: -45.41}
+  m_LocalPosition: {x: -85.39, y: 2.6, z: -41.54}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4972,7 +5018,7 @@ MonoBehaviour:
   connections:
   - {fileID: 1977099283}
   isCrosswalk: 1
-  waitTime: 1
+  waitTime: 3
   gizmoSize: 0.5
 --- !u!4 &1739682882
 Transform:
@@ -4983,7 +5029,7 @@ Transform:
   m_GameObject: {fileID: 1739682880}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -79.51, y: 2.6, z: -22.84}
+  m_LocalPosition: {x: -80.85, y: 2.6, z: -22.84}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5542,7 +5588,7 @@ MonoBehaviour:
   connections:
   - {fileID: 1739682881}
   isCrosswalk: 0
-  waitTime: 0.1
+  waitTime: 0
   gizmoSize: 0.5
 --- !u!4 &1973417854
 Transform:
@@ -5640,7 +5686,7 @@ MonoBehaviour:
   connections:
   - {fileID: 1646957157}
   isCrosswalk: 1
-  waitTime: 0.5
+  waitTime: 0
   gizmoSize: 0.5
 --- !u!4 &1977099284
 Transform:
@@ -5651,7 +5697,7 @@ Transform:
   m_GameObject: {fileID: 1977099282}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -79.51, y: 2.6, z: -41.4}
+  m_LocalPosition: {x: -81.03, y: 2.6, z: -41.4}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5859,7 +5905,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
   connections: []
   isCrosswalk: 0
-  waitTime: 0.1
+  waitTime: 0
   gizmoSize: 0.5
 --- !u!4 &2097406637
 Transform:

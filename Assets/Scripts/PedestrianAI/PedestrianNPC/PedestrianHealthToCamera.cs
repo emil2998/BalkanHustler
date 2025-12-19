@@ -6,14 +6,15 @@ public class EnemyHealthToCamera : MonoBehaviour
 
     private void Awake()
     {
-        mainCamera = Camera.main;  // Cache main camera reference
+        mainCamera = Camera.main;
     }
 
     private void LateUpdate()
     {
         if (mainCamera == null) return;
 
-        // Make the canvas face the camera directly
-        transform.rotation = Quaternion.LookRotation(transform.position - mainCamera.transform.position);
+        Vector3 camEuler = mainCamera.transform.rotation.eulerAngles;
+        transform.rotation = Quaternion.Euler(camEuler.x,0f,0f);
+        // transform.rotation = Quaternion.LookRotation(transform.position - mainCamera.transform.position);
     }
 }

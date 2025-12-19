@@ -13,13 +13,58 @@ public class PedestrianHealth : MonoBehaviour, IHealth
     public Action OnDeath;
     private PedestrianAI pedestrianAI;
 
+    [SerializeField] private CanvasGroup healthCanvasGroup;
+
+
     private void Awake()
     {
         pedestrianAI = GetComponent<PedestrianAI>();
     }
+
+    private void OnEnable()
+    {    
+        pedestrianAI.OnStateChanged += HandleAIStateChanged;
+        HideHealthUI();
+    }
+
+    private void OnDestroy()
+    {
+        if (pedestrianAI != null)
+        {
+            pedestrianAI.OnStateChanged -= HandleAIStateChanged;
+        }
+    }
+
     void Start()
     {
         InitializeValues();
+    }
+
+
+    private void HandleAIStateChanged(PedestrianAI.PedestrianState state)
+    {
+        if (state == PedestrianAI.PedestrianState.Panicking)
+        {
+            ShowHealthUI();
+        }
+        else
+        {
+            HideHealthUI();
+        }
+    }
+
+    private void ShowHealthUI()
+    {
+        healthCanvasGroup.alpha = 1f;
+        healthCanvasGroup.blocksRaycasts = false;
+        healthCanvasGroup.interactable = false;
+    }
+
+    private void HideHealthUI()
+    {
+        healthCanvasGroup.alpha = 0f;
+        healthCanvasGroup.blocksRaycasts = false;
+        healthCanvasGroup.interactable = false;
     }
 
     private void InitializeValues()
