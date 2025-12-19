@@ -15,7 +15,7 @@ public class Loader : MonoBehaviour
     private string gameplay_Scene_Address = "Gameplay";
     private string mainMenu_UI_Scene_Address;
     private const string MAINMENU_UI_MOBILE_ADDRESS = "MainMenu_Mobile";
-    private const string MAINMENU_UI_PC_ADDRESS = "MainMenu_PC2";
+    private const string MAINMENU_UI_PC_ADDRESS = "MainMenuMobileTwo";
 
     private AsyncOperationHandle<SceneInstance> mainMenuHandle;
     private AsyncOperationHandle<SceneInstance> gameplayHandle;

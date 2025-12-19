@@ -2547,7 +2547,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &354926283
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6109,7 +6109,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &753759821
 RectTransform:
   m_ObjectHideFlags: 0
@@ -8642,7 +8642,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 2363023846
+    rgba: 3034112486
   m_fontColor: {r: 0.9019608, g: 0.88235295, b: 0.84705883, a: 0.7058824}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -18834,10 +18834,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46cf108c529898544b97dd38e5e47fa3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem
-  dialoguePanel: {fileID: 7630295927501519704}
-  dialogueText: {fileID: 7169338016470203196}
-  playerNameText: {fileID: 5874649951422570553}
-  ContinueText: {fileID: 7420886945311299073}
+  dialoguePanel: {fileID: 827270795}
+  dialogueText: {fileID: 1405372900}
+  playerNameText: {fileID: 759488335}
+  ContinueText: {fileID: 927227423}
   dialogueLines:
   - Excuse me... are you alright?
   - Alright? ALRIGHT?! My son... my boy... he's gone!
@@ -19168,10 +19168,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46cf108c529898544b97dd38e5e47fa3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem
-  dialoguePanel: {fileID: 7630295927501519704}
-  dialogueText: {fileID: 7169338016470203196}
-  playerNameText: {fileID: 5874649951422570553}
-  ContinueText: {fileID: 7420886945311299073}
+  dialoguePanel: {fileID: 827270795}
+  dialogueText: {fileID: 1405372900}
+  playerNameText: {fileID: 759488335}
+  ContinueText: {fileID: 927227423}
   dialogueLines:
   - Nemanja?
   - Whooo... are youuu?
@@ -20440,10 +20440,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46cf108c529898544b97dd38e5e47fa3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem
-  dialoguePanel: {fileID: 7630295927501519704}
-  dialogueText: {fileID: 7169338016470203196}
-  playerNameText: {fileID: 5874649951422570553}
-  ContinueText: {fileID: 7420886945311299073}
+  dialoguePanel: {fileID: 827270795}
+  dialogueText: {fileID: 1405372900}
+  playerNameText: {fileID: 759488335}
+  ContinueText: {fileID: 927227423}
   dialogueLines:
   - Wise choice, momce! I could tell you had good taste the moment you walked in.
   - "But burek without yogurt? That's a crime. Here, take some, it\u2019s on the

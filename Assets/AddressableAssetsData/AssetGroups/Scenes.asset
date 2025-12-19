@@ -27,6 +27,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - loader
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 736b6e35e66a80042a0b5855f841a6b9
+    m_Address: MainMenuMobileTwo
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mainmenu_mobile
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 76d187ae0cea2ac428797d14d4655500
     m_Address: MainMenu_PC
     m_ReadOnly: 0
