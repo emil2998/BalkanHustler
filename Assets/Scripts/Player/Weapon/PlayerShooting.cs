@@ -92,6 +92,7 @@ public class PlayerShooting : MonoBehaviour
             isShooting = true;
             SpawnBullet();
             animations.UpdateShooting(true);
+            //AudioManager.Instance.Play("Shoot", transform.position);
             cooldownActive = true;
             StartCoroutine(Cooldown(singleShootCooldown));
         }
