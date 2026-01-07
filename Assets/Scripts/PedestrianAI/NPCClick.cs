@@ -14,21 +14,21 @@ public class NPCClick : MonoBehaviour,
 #if UNITY_EDITOR
         if (EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android)
         {
-            raycaster.enabled = false;
+            raycaster.enabled = true;
         }
         else
         {
-            raycaster.enabled = true;
+            raycaster.enabled = false;
         }
 
 #else
         if (Application.platform == RuntimePlatform.Android)
         {
-           raycaster.enabled = false;
+           raycaster.enabled = true;
         }           
         else
         {
-           raycaster.enabled = true;
+           raycaster.enabled = false;
         }          
 #endif
 

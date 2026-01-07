@@ -14,7 +14,6 @@ public class QuestManager : MonoBehaviour
     [SerializeField] private GameObject questionMarkPrefab;
     private GameObject activeQuestionMark;
 
-
     void Awake()
     {
         if (Instance != null && Instance != this)
@@ -25,7 +24,6 @@ public class QuestManager : MonoBehaviour
         Instance = this;
     }
 
-
     private void OnEnable()
     {
         CurrentActiveQuestID = 1;
@@ -35,11 +33,7 @@ public class QuestManager : MonoBehaviour
 
         }
         QuestionMarkUpdate();
-
-
     }
-
-
 
     private void OnDisable()
     {

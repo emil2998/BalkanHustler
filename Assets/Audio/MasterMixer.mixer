@@ -1,5 +1,24 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!243 &-7797563706349784504
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SFX
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 1eb6395f9977d8a49976c49f4aa3d868
+  m_Children: []
+  m_Volume: adc57903bf5d38f4e97de50c67cfff09
+  m_Pitch: fe168a873891ae14a80a5436281ce262
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 9169160318319229083}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
 --- !u!241 &24100000
 AudioMixerController:
   m_ObjectHideFlags: 0
@@ -20,10 +39,13 @@ AudioMixerController:
     name: MasterVolume
   - guid: 8c3aac1ca43bd2e4e8479d0f17f61414
     name: MusicVolume
+  - guid: adc57903bf5d38f4e97de50c67cfff09
+    name: SFX_Volume
   m_AudioMixerGroupViews:
   - guids:
     - 92ccc0b381410364185163a32193d561
     - fef598e929d5754498e513e297e4739e
+    - 1eb6395f9977d8a49976c49f4aa3d868
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -37,6 +59,7 @@ AudioMixerGroupController:
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: 92ccc0b381410364185163a32193d561
   m_Children:
+  - {fileID: -7797563706349784504}
   - {fileID: 3192600456985822936}
   m_Volume: 78a41c5562c78f7499ca162d87fd1735
   m_Pitch: a381c306b0f0f064bab970458dbb19be
@@ -101,6 +124,20 @@ AudioMixerEffectController:
   m_EffectID: aa8211f95885c884d8245becf161d704
   m_EffectName: Attenuation
   m_MixLevel: ad943410a8ea4ae4384683721a9e33a8
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!244 &9169160318319229083
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: dd254712d7440954cafeb4e657fd3b89
+  m_EffectName: Attenuation
+  m_MixLevel: 60827cf9c365c7249aa73be8a63461f4
   m_Parameters: []
   m_SendTarget: {fileID: 0}
   m_EnableWetMix: 0

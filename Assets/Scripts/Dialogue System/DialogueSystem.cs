@@ -1,15 +1,30 @@
 using System;
+using System.Collections;
 using TMPro;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class DialogueSystem : MonoBehaviour
 {
-    [Header("UI")]
-    public GameObject dialoguePanel;
-    [SerializeField] private TextMeshProUGUI dialogueText;
-    [SerializeField] private TextMeshProUGUI playerNameText;
-    [SerializeField] private TextMeshProUGUI ContinueText;
+    [Header("UI_Mobile")]
+    [SerializeField] private GameObject dialoguePanelMobile;
+    [SerializeField] private TextMeshProUGUI dialogueTextMobile;
+    [SerializeField] private TextMeshProUGUI playerNameTextMobile;
+    [SerializeField] private TextMeshProUGUI continueTextMobile;
+
+    [Header("UI_PC")]
+    [SerializeField] private GameObject dialoguePanelPC;
+    [SerializeField] private TextMeshProUGUI dialogueTextPC;
+    [SerializeField] private TextMeshProUGUI playerNameTextPC;
+    [SerializeField] private TextMeshProUGUI continueTextPC;
+
+
+    private GameObject dialoguePanel;
+    private TextMeshProUGUI dialogueText;
+    private TextMeshProUGUI playerNameText;
+    private TextMeshProUGUI continueText;
+
 
     [Header("Dialogue Lines")]
     [TextArea(3, 10)]
@@ -23,7 +38,6 @@ public class DialogueSystem : MonoBehaviour
     private int currentDialogueLine = 0;
     private int currentNameLine = 0;
 
-
     private bool canStartDialogue;
 
     private bool isDialogueInProgress;
@@ -35,6 +49,41 @@ public class DialogueSystem : MonoBehaviour
     [SerializeField] private string dialogueInteractActionName = "Interact"; // The button to allow
 
 
+    private void Awake()
+    {
+#if UNITY_EDITOR
+        if (EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android)
+        {
+            dialoguePanel = dialoguePanelMobile;
+            dialogueText = dialogueTextMobile;
+            playerNameText = playerNameTextMobile;
+            continueText = continueTextMobile;
+        }
+        else
+        {
+            dialoguePanel = dialoguePanelPC;
+            dialogueText = dialogueTextPC;
+            playerNameText = playerNameTextPC;
+            continueText = continueTextPC;
+        }
+
+#else
+        if (Application.platform == RuntimePlatform.Android)
+        {
+            dialoguePanel = dialoguePanelMobile;
+            dialogueText = dialogueTextMobile;
+            playerNameText = playerNameTextMobile;
+            continueText = continueTextMobile;
+        }           
+        else
+        {
+            dialoguePanel = dialoguePanelPC;
+            dialogueText = dialogueTextPC;
+            playerNameText = playerNameTextPC;
+            continueText = continueTextPC;
+        }          
+#endif
+    }
     void Start()
     {
         questCompleted = false;
@@ -64,8 +113,6 @@ public class DialogueSystem : MonoBehaviour
         }
     }
 
-
-
     public void UpdateQuestStatus(int questCompleted)
     {
         OnQuestCompleted?.Invoke(questCompleted);
@@ -87,20 +134,15 @@ public class DialogueSystem : MonoBehaviour
         }
     }
 
-
     private void Update()
     {
-
-
         if (questCompleted)
-        {
-            
+        {         
             return;
         }
 
         if (QuestManager.Instance.WantToInteract && canStartDialogue && !isDialogueInProgress && QuestManager.Instance.CurrentActiveQuestID == questID)
         {
-
             StartDialogue();
         }
  
@@ -108,9 +150,9 @@ public class DialogueSystem : MonoBehaviour
         {
             hasStartedNextLine = true;
             NextLine();
-        }
-        
+        }    
     }
+
     void StartDialogue()
     {
         EnableDialogueInput();
@@ -151,10 +193,9 @@ public class DialogueSystem : MonoBehaviour
         questCompleted = true;
         UpdateQuestStatus(questID);
         DisableDialogueInput();
-
     }
 
-    System.Collections.IEnumerator TypeLine(string line)
+    IEnumerator TypeLine(string line)
     {
         isTyping = true;
         dialogueText.text = "";
