@@ -141,16 +141,16 @@ public class DialogueSystem : MonoBehaviour
             return;
         }
 
+        if(QuestManager.Instance.WantToInteract && canStartDialogue && isDialogueInProgress && !isTyping && !hasStartedNextLine)
+        {
+            hasStartedNextLine = true;
+            NextLine();
+        }    
         if (QuestManager.Instance.WantToInteract && canStartDialogue && !isDialogueInProgress && QuestManager.Instance.CurrentActiveQuestID == questID)
         {
             StartDialogue();
         }
  
-        if(QuestManager.Instance.WantToInteract && isDialogueInProgress && !isTyping && !hasStartedNextLine)
-        {
-            hasStartedNextLine = true;
-            NextLine();
-        }    
     }
 
     void StartDialogue()
@@ -191,6 +191,7 @@ public class DialogueSystem : MonoBehaviour
         currentDialogueLine =  0;
         currentNameLine = 0;
         questCompleted = true;
+        QuestManager.Instance.WantToInteract = false;
         UpdateQuestStatus(questID);
         DisableDialogueInput();
     }

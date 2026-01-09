@@ -1,18 +1,18 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.UIElements;
 
 public class QuestManager : MonoBehaviour
 {
     public static QuestManager Instance { get; private set; }
     [SerializeField] private MissionArrow missionArrow;
     [SerializeField] private DialogueSystem[] allDialogueNPC;
-    public bool WantToInteract { get; private set; }
+    public bool WantToInteract { get; set; }
     private int lastCompletedQuestID = 0;
     public int CurrentActiveQuestID { get; private set; }
 
     [SerializeField] private GameObject questionMarkPrefab;
     private GameObject activeQuestionMark;
+
 
     void Awake()
     {
@@ -74,11 +74,13 @@ public class QuestManager : MonoBehaviour
     public void OnInteractButtonInputDown()
     {
         WantToInteract = true;
+        Debug.Log("interact drugiu true");
     }
 
     public void OnInteractButtonInputUp()
     {
         WantToInteract = false;
+        Debug.Log("interact drugiu false");
     }
 
     private void QuestionMarkUpdate()
