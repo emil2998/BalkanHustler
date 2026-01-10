@@ -30,12 +30,23 @@ public class CarAI : MonoBehaviour
 
     private IntersectionTriggerController currentIntersection;
 
+    [Header("Failsafe")]
+    public float stuckTimeLimit = 15f;      // seconds before despawn
+    public float minMoveDistance = 0.05f;   // meters to count as movement
+
+    private Vector3 lastPosition;
+    private float stuckTimer;
+
+
     void Start()
     {
         currentSpeed = maxSpeed;
 
         rb = GetComponent<Rigidbody>();
         rb.isKinematic = true;
+
+        lastPosition = transform.position;
+        stuckTimer = 0f;
 
         ChooseNextConnection();
     }
@@ -44,7 +55,6 @@ public class CarAI : MonoBehaviour
     {
         if (currentConnection == null) return;
 
-        // Check obstacles / crosswalk / traffic lights
         bool shouldStop = false;
         float targetSpeed;
         if (maxSpeed <= currentConnection.speedLimit)
@@ -80,6 +90,8 @@ public class CarAI : MonoBehaviour
             shouldStop = true;
         }
 
+
+
         // Smooth braking
         if (shouldStop)
         {
@@ -91,7 +103,7 @@ public class CarAI : MonoBehaviour
 
             currentSpeed = Mathf.Lerp(currentSpeed, targetSpeed, 0.05f);
         }
-      
+
 
         t += Time.fixedDeltaTime * currentSpeed / GetCurrentLength();
         t = Mathf.Clamp01(t);
@@ -124,6 +136,48 @@ public class CarAI : MonoBehaviour
             currentNode = currentConnection.target;
             ChooseNextConnection();
         }
+
+        CheckIfStuck();
+    }
+
+    void OnDestroy()
+    {
+        // If car is inside an intersection, remove it
+        if (currentIntersection != null)
+        {
+            currentIntersection.Exit(this);
+            currentIntersection = null;
+        }
+    }
+
+
+    void CheckIfStuck()
+    {
+        float moved = Vector3.Distance(transform.position, lastPosition);
+
+        if (moved < minMoveDistance)
+        {
+            stuckTimer += Time.fixedDeltaTime;
+
+            if (stuckTimer >= stuckTimeLimit && passedTrafficLight && ObstacleAhead())
+            {
+                Despawn();
+            }
+        }
+        else
+        {
+            stuckTimer = 0f;
+            lastPosition = transform.position;
+        }
+
+        void Despawn()
+        {
+            // Optional: debug
+            Debug.LogWarning($"Despawning stuck car: {name}");
+
+            Destroy(gameObject);
+        }
+
     }
 
     bool ObstacleAhead()
@@ -155,7 +209,7 @@ public class CarAI : MonoBehaviour
             Vector3 rayOrigin = origin + transform.TransformDirection(offset);
             if (Physics.Raycast(rayOrigin, transform.forward, out RaycastHit hit, sensorLength))
             {
-                if(hit.collider.gameObject.TryGetComponent(out CrosswalkTrigger cw))
+                if (hit.collider.gameObject.TryGetComponent(out CrosswalkTrigger cw))
                 {
                     if (cw.HasPedestrians)
                     {
@@ -185,7 +239,7 @@ public class CarAI : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if(other.gameObject.TryGetComponent(out CrosswalkTrigger cw))
+        if (other.gameObject.TryGetComponent(out CrosswalkTrigger cw))
         {
             isInsideCrosswalk = true;
         }

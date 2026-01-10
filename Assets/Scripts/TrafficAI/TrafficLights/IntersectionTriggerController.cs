@@ -15,6 +15,12 @@ public class IntersectionTriggerController : MonoBehaviour
         carsInside.Remove(car);
     }
 
+    void LateUpdate()
+    {
+        carsInside.RemoveWhere(car => car == null);
+    }
+
+
     void OnDrawGizmos()
     {
         Gizmos.color = Color.cyan;
