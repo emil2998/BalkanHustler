@@ -27,6 +27,9 @@ public class CarAI : MonoBehaviour
 
     private bool passedTrafficLight;
     private bool isInsideCrosswalk = false;
+
+    private IntersectionTriggerController currentIntersection;
+
     void Start()
     {
         currentSpeed = maxSpeed;
@@ -71,7 +74,12 @@ public class CarAI : MonoBehaviour
             shouldStop = true;
         }
 
- 
+        //check for priority if other cars in intersection
+        if (HasPriorityConflict())
+        {
+            shouldStop = true;
+        }
+
         // Smooth braking
         if (shouldStop)
         {
@@ -181,6 +189,12 @@ public class CarAI : MonoBehaviour
         {
             isInsideCrosswalk = true;
         }
+
+        if (other.TryGetComponent(out IntersectionTriggerController intersection))
+        {
+            currentIntersection = intersection;
+            intersection.Enter(this);
+        }
     }
 
     private void OnTriggerExit(Collider other)
@@ -189,7 +203,33 @@ public class CarAI : MonoBehaviour
         {
             isInsideCrosswalk = false;
         }
+
+        if (other.TryGetComponent(out IntersectionTriggerController intersection))
+        {
+            intersection.Exit(this);
+            if (currentIntersection == intersection)
+                currentIntersection = null;
+        }
     }
+
+    bool HasPriorityConflict()
+    {
+        if (currentIntersection == null) return false;
+
+        foreach (var other in currentIntersection.carsInside)
+        {
+            if (other == this) continue;
+            if (other.currentConnection == null) continue;
+
+            // LEFT yields to STRAIGHT
+            if (currentConnection.turnType == TurnType.Left &&
+                other.currentConnection.turnType == TurnType.Straight)
+                return true;
+        }
+
+        return false;
+    }
+
     #region Movement
     void ChooseNextConnection()
     {

@@ -1,6 +1,15 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+
+public enum TurnType
+{
+    Straight,
+    Left,
+    Right
+}
+
+
 [System.Serializable]
 public class RoadConnection
 {
@@ -10,6 +19,7 @@ public class RoadConnection
     public TrafficLight trafficLight;
     public float stopCheckDistance = 0.2f; // normalized spline distance (0–1)
     public Transform[] controlPoints; // only used if curved
+    public TurnType turnType;
 }
 
 public class RoadNode : MonoBehaviour
