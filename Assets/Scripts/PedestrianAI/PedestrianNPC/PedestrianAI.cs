@@ -80,6 +80,9 @@ public class PedestrianAI : MonoBehaviour
         threat = PlayerAttacker;
         lastPanicTime = Time.time;
         EnterPanicState();
+        //report to police that player attacked civilian
+        WantedManager.Instance.ReportCrime(transform.position);
+
     }
     #endregion
 

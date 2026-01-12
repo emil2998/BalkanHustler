@@ -28,4 +28,10 @@ public class Bullet : MonoBehaviour
         }
         Destroy(gameObject);
     }
+
+    public void SetDamage(float dmg)
+    {
+        damage = dmg;
+    }
+
 }

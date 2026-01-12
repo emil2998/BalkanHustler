@@ -28,6 +28,7 @@ public class PlayerHealth : MonoBehaviour, IHealth
     {
         CurrentHealth = Mathf.Clamp(CurrentHealth - damage, 0, MaxHealth);
         OnHealthChanged?.Invoke();
+        Debug.Log(CurrentHealth);
         if (CurrentHealth <= 0)
         {
             Die();
