@@ -10,6 +10,7 @@ public class PlayerMoney : MonoBehaviour
     [Range(0f, 1f)] public float arrestLossPercent = 0.5f;
 
     public int CurrentMoney { get; private set; }
+
     public event Action<int> OnMoneyChanged;
 
     private void Awake()

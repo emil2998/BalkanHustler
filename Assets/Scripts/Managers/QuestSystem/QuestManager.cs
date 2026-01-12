@@ -1,19 +1,29 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class QuestManager : MonoBehaviour
 {
+    [Header("UI")]
+    [SerializeField] private TextMeshProUGUI nextMissionText; // Panel that shows next mission
+    [SerializeField] private GameObject nextMissionPanel;
     public static QuestManager Instance { get; private set; }
     [SerializeField] private MissionArrow missionArrow;
+
+    [Header("NPCs & Quests")]
     [SerializeField] private DialogueSystem[] allDialogueNPC;
-    public bool WantToInteract { get; set; }
     private int lastCompletedQuestID = 0;
     public int CurrentActiveQuestID { get; private set; }
 
+    [Header("Question Mark")]
     [SerializeField] private GameObject questionMarkPrefab;
     private GameObject activeQuestionMark;
 
+    [SerializeField] private PlayerMoney playerMoney;
+    public bool WantToInteract { get; set; }
 
+    [Header("Next Mission Messages")]
+    [TextArea][SerializeField] private string[] nextMissionMessages; // one message per quest
     void Awake()
     {
         if (Instance != null && Instance != this)
@@ -32,6 +42,7 @@ public class QuestManager : MonoBehaviour
             npc.OnQuestCompleted += MissionCompleted;
 
         }
+        UpdateNextMissionPanel();
         QuestionMarkUpdate();
     }
 
@@ -47,14 +58,22 @@ public class QuestManager : MonoBehaviour
     {
         if (questID > lastCompletedQuestID)
         {
+            MissionEndPanel panel = FindFirstObjectByType<MissionEndPanel>();
+            panel.ShowMissionEnd("Mission Completed!");
+            playerMoney.AddMoney(500);
             lastCompletedQuestID = questID;
             CurrentActiveQuestID = questID + 1;
             if (CurrentActiveQuestID >= 4)
             {
+                missionArrow.enabled = false;
+                activeQuestionMark.SetActive(false);
+                nextMissionPanel.SetActive(false); // hide mission hint
+
                 return;
             }
             missionArrow.arrowTarget = allDialogueNPC[questID].gameObject.transform;
             QuestionMarkUpdate();
+            UpdateNextMissionPanel();
         }
     }
 
@@ -74,13 +93,11 @@ public class QuestManager : MonoBehaviour
     public void OnInteractButtonInputDown()
     {
         WantToInteract = true;
-        Debug.Log("interact drugiu true");
     }
 
     public void OnInteractButtonInputUp()
     {
         WantToInteract = false;
-        Debug.Log("interact drugiu false");
     }
 
     private void QuestionMarkUpdate()
@@ -106,4 +123,25 @@ public class QuestManager : MonoBehaviour
             rotator.rotationSpeed = 100f;
         }
     }
+
+    /// <summary>
+    /// Updates the panel on the right side with the next mission message.
+    /// Hides it if there are no more quests.
+    /// </summary>
+    private void UpdateNextMissionPanel()
+    {
+        if (nextMissionText == null || nextMissionPanel == null) return;
+
+        if (CurrentActiveQuestID <= nextMissionMessages.Length)
+        {
+            nextMissionText.text = nextMissionMessages[CurrentActiveQuestID - 1];
+            nextMissionPanel.SetActive(true);
+        }
+        else
+        {
+            nextMissionText.text = "";
+            nextMissionPanel.SetActive(false);
+        }
+    }
+
 }

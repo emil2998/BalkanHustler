@@ -149,7 +149,7 @@ public class AudioManager : MonoBehaviour
     }
 
 
-    //AudioManager.Instance.Play("Gunshot", transform.position);
+    //AudioManager.Instance.PlaySound("Gunshot", transform.position);
 
 
     public float GetMasterVolume()

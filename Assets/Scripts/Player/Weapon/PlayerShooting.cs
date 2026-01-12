@@ -44,6 +44,7 @@ public class PlayerShooting : MonoBehaviour
         isGunFXActive = false;
         animations.UpdateAutomaticFire(true);
         gunFlashFX.SetActive(false);
+        AudioManager.Instance.PlaySound("Gunshot", transform.position);
     }
     private void HandleAimLimit(bool limitReached)
     {
