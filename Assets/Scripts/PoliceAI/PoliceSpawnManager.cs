@@ -30,7 +30,7 @@ public class PoliceSpawnManager : MonoBehaviour
             allNodes = FindObjectsByType<PedestriansNode>(FindObjectsSortMode.None);
 
      
-            SpawnReinforcements(5);
+            SpawnReinforcements(150);
         
     }
 

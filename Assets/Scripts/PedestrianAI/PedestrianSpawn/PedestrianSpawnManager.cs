@@ -14,7 +14,7 @@ public class PedestrianSpawnManager : MonoBehaviour
     {
         InitializeSpawns();
         InitializeNodes();
-        InvokeRepeating(nameof(SpawnPedestrian), 2f, 5f);
+        InvokeRepeating(nameof(SpawnPedestrian), 2f, 1f);
     }
 
     private void InitializeSpawns()
