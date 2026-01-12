@@ -1806,7 +1806,7 @@ Transform:
   m_GameObject: {fileID: 29608380}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -318.47, y: 0.04590988, z: 14.07}
+  m_LocalPosition: {x: -320.83, y: 0.04590988, z: 14.07}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6218,7 +6218,6 @@ Transform:
   - {fileID: 1858507769}
   - {fileID: 1606562120}
   - {fileID: 1136903840}
-  - {fileID: 137714895}
   m_Father: {fileID: 1634562071}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &94926516
@@ -7758,55 +7757,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
   connections:
   - {fileID: 901376020}
-  isCrosswalk: 0
-  waitTime: 0
-  gizmoSize: 0.5
---- !u!1 &137714894
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 137714895}
-  - component: {fileID: 137714896}
-  m_Layer: 0
-  m_Name: PedNode_Sidewalk_01 (114)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &137714895
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 137714894}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.73, y: 0, z: 41.96}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 94544058}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &137714896
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 137714894}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -9844,7 +9794,7 @@ Transform:
   m_GameObject: {fileID: 174227185}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.58, y: 0, z: 38.99}
+  m_LocalPosition: {x: 2.58, y: 0, z: 38.77}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13894,8 +13844,6 @@ Transform:
   - {fileID: 264697724}
   - {fileID: 1852520351}
   - {fileID: 1472628898}
-  - {fileID: 1065987809}
-  - {fileID: 1267026218}
   m_Father: {fileID: 1634562071}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &262209572
@@ -30210,7 +30158,6 @@ Transform:
   - {fileID: 590544462}
   - {fileID: 855980029}
   - {fileID: 2130258309}
-  - {fileID: 2051098300}
   m_Father: {fileID: 1634562071}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &551982251
@@ -51728,7 +51675,6 @@ Transform:
   - {fileID: 1513527264}
   - {fileID: 1927599851}
   - {fileID: 2089643751}
-  - {fileID: 958681362}
   m_Father: {fileID: 1634562071}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &950304787
@@ -51950,7 +51896,7 @@ Transform:
   m_GameObject: {fileID: 955821549}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -296.58, y: 2.6, z: -76.5}
+  m_LocalPosition: {x: -294.3, y: 2.6, z: -76.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -52018,55 +51964,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
   connections:
   - {fileID: 1046142028}
-  isCrosswalk: 0
-  waitTime: 0
-  gizmoSize: 0.5
---- !u!1 &958681361
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 958681362}
-  - component: {fileID: 958681363}
-  m_Layer: 0
-  m_Name: PedNode_Sidewalk_01 (906)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &958681362
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 958681361}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 207.14, y: 0, z: -158.14}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 948585795}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &958681363
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 958681361}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -57455,55 +57352,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1346508342}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1065987808
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1065987809}
-  - component: {fileID: 1065987810}
-  m_Layer: 0
-  m_Name: PedNode_Sidewalk_01 (150)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1065987809
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1065987808}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -31.8, y: 0, z: 77.78}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 261604444}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1065987810
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1065987808}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 1267026219}
-  isCrosswalk: 0
-  waitTime: 0
-  gizmoSize: 0.5
 --- !u!1 &1067134783
 GameObject:
   m_ObjectHideFlags: 0
@@ -61500,7 +61348,7 @@ Transform:
   m_GameObject: {fileID: 1136903839}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.71, y: 0, z: 44.18}
+  m_LocalPosition: {x: 3.71, y: 0, z: 42.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -61519,7 +61367,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
   connections:
-  - {fileID: 137714896}
+  - {fileID: 0}
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -67587,55 +67435,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
   connections:
   - {fileID: 528186436}
-  isCrosswalk: 0
-  waitTime: 0
-  gizmoSize: 0.5
---- !u!1 &1267026217
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1267026218}
-  - component: {fileID: 1267026219}
-  m_Layer: 0
-  m_Name: PedNode_Sidewalk_01 (151)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1267026218
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1267026217}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -37.2, y: 0, z: 77.78}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 261604444}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1267026219
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1267026217}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -78459,7 +78258,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
   connections:
-  - {fileID: 1065987810}
+  - {fileID: 0}
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -90483,7 +90282,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1697686272
 Transform:
   m_ObjectHideFlags: 0
@@ -99693,7 +99492,7 @@ Transform:
   m_GameObject: {fileID: 1889855485}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 64.32, y: 2.1999998, z: 9.42}
+  m_LocalPosition: {x: 64.32, y: 2.1999998, z: 10.52}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -105260,7 +105059,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1986908167
 Transform:
   m_ObjectHideFlags: 0
@@ -108534,55 +108333,6 @@ MonoBehaviour:
   redLight: {fileID: 34002671}
   yellowLight: {fileID: 1082633879}
   greenLight: {fileID: 154274582}
---- !u!1 &2051098299
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2051098300}
-  - component: {fileID: 2051098301}
-  m_Layer: 0
-  m_Name: PedNode_Sidewalk_01 (59)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2051098300
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2051098299}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -73.67, y: 0, z: -175.22}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 551253279}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2051098301
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2051098299}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
-  isCrosswalk: 0
-  waitTime: 0
-  gizmoSize: 0.5
 --- !u!1 &2056313557
 GameObject:
   m_ObjectHideFlags: 0
@@ -110401,7 +110151,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
   connections:
-  - {fileID: 958681363}
+  - {fileID: 0}
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -112549,7 +112299,7 @@ Transform:
   m_GameObject: {fileID: 2130258308}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -76.48, y: 0, z: -175.22}
+  m_LocalPosition: {x: -79.05, y: 0, z: -175.22}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -112568,7 +112318,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
   connections:
-  - {fileID: 2051098301}
+  - {fileID: 0}
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -113253,7 +113003,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7740502754377577711, guid: f709bff422a4c48fa9d184adf336fc02, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 9.9999695
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7740502754377577711, guid: f709bff422a4c48fa9d184adf336fc02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
