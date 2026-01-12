@@ -3,101 +3,136 @@ using UnityEngine;
 
 public class PedestrianSpawnManager : MonoBehaviour
 {
+    [Header("Prefabs")]
+    [SerializeField] private GameObject[] pedestrianPrefabs; // multiple looks
 
-    [SerializeField] private GameObject pedestrianAI_prefab;
+    [Header("Spawning")]
     [SerializeField] private GameObject spawnsParent;
     [SerializeField] private Transform player;
 
-    private List<PedestrianSpawn> pedestrianSpawns = new();
+    [Header("Population Control")]
+    [SerializeField] private int minPedestrians = 50;
+    [SerializeField] private int maxPedestrians = 75;
+    [SerializeField] private float spawnCheckInterval = 2f;
+
+    private readonly List<PedestrianSpawn> pedestrianSpawns = new();
+    private readonly List<GameObject> alivePedestrians = new();
+
     private PedestriansNode[] allNodes;
+    private PedestrianSpawn lastUsedSpawn;
+
     void Start()
     {
         InitializeSpawns();
         InitializeNodes();
-        InvokeRepeating(nameof(SpawnPedestrian), 2f, 1f);
+
+        InvokeRepeating(nameof(SpawnCheck), 1f, spawnCheckInterval);
+    }
+    void SpawnCheck()
+    {
+        CleanupDead();
+
+        if (alivePedestrians.Count >= minPedestrians)
+            return;
+
+        int toSpawn = Random.Range(
+            minPedestrians - alivePedestrians.Count,
+            (maxPedestrians - alivePedestrians.Count) + 1
+        );
+
+        for (int i = 0; i < toSpawn; i++)
+        {
+            if (alivePedestrians.Count >= maxPedestrians)
+                break;
+
+            SpawnPedestrian();
+        }
     }
 
-    private void InitializeSpawns()
+    void CleanupDead()
+    {
+        alivePedestrians.RemoveAll(p => p == null);
+    }
+
+    void InitializeSpawns()
     {
         pedestrianSpawns.Clear();
 
         if (spawnsParent == null)
         {
-            Debug.LogWarning("Spawns Parent is not assigned!");
+            Debug.LogWarning("Spawns Parent not assigned!");
             return;
         }
 
-        // Get all PedestrianSpawn components in children
         pedestrianSpawns.AddRange(spawnsParent.GetComponentsInChildren<PedestrianSpawn>());
-
-        if (pedestrianSpawns.Count == 0)
-        {
-            Debug.LogWarning("No PedestrianSpawn points found!");
-        }
     }
 
-    private void InitializeNodes()
+    void InitializeNodes()
     {
-        // Finds ALL nodes in the scene
         allNodes = FindObjectsByType<PedestriansNode>(FindObjectsSortMode.None);
-
-        if (allNodes.Length == 0)
-        {
-            Debug.LogWarning("No PedestriansNode found in scene!");
-        }
     }
 
-    private PedestriansNode GetClosestNode(Vector3 position)
+    PedestriansNode GetClosestNode(Vector3 position)
     {
-        PedestriansNode closestNode = null;
-        float closestDistance = float.MaxValue;
+        PedestriansNode closest = null;
+        float minDist = float.MaxValue;
 
         foreach (var node in allNodes)
         {
-            float dist = Vector3.SqrMagnitude(node.transform.position - position);
-
-            if (dist < closestDistance)
+            float d = (node.transform.position - position).sqrMagnitude;
+            if (d < minDist)
             {
-                closestDistance = dist;
-                closestNode = node;
+                minDist = d;
+                closest = node;
             }
         }
-        return closestNode;
+        return closest;
     }
 
-    private void SpawnPedestrian()
+    void SpawnPedestrian()
     {
-        if (pedestrianSpawns.Count == 0 || allNodes.Length == 0) return;
+        if (pedestrianSpawns.Count == 0 || pedestrianPrefabs.Length == 0)
+            return;
 
-        // Pick a random spawn point
-        PedestrianSpawn spawn = pedestrianSpawns[Random.Range(0, pedestrianSpawns.Count)];
+        PedestrianSpawn spawn = GetRandomSpawn();
+        GameObject prefab = pedestrianPrefabs[Random.Range(0, pedestrianPrefabs.Length)];
 
-        GameObject parentObject = GameObject.Find("PedestrianAI_Parent"); // replace with your object's name
-        if (parentObject == null)
+        Transform parent = GameObject.Find("PedestrianAI_Parent")?.transform;
+
+        GameObject ped = Instantiate(
+            prefab,
+            spawn.transform.position,
+            spawn.transform.rotation,
+            parent
+        );
+
+        if (!ped.TryGetComponent(out PedestrianAI ai))
         {
-            Debug.LogWarning("Parent object not found, spawning at root.");
-        }
-        GameObject spawnedPedestrian;
-        if (parentObject != null)
-        {
-            spawnedPedestrian = Instantiate(pedestrianAI_prefab, spawn.transform.position, spawn.transform.rotation, parentObject.transform);
-
-        }
-        else
-        {
-            spawnedPedestrian = Instantiate(pedestrianAI_prefab, spawn.transform.position, spawn.transform.rotation);
-        }
-
-
-        if (!spawnedPedestrian.TryGetComponent(out PedestrianAI spawnedPedestrianAI))
-        {
-            Debug.LogError("Pedestrian prefab is missing PedestrianAI component!", spawnedPedestrian);
-            Destroy(spawnedPedestrian);
+            Destroy(ped);
             return;
         }
-        PedestriansNode closestNode = GetClosestNode(spawnedPedestrian.transform.position);
-        spawnedPedestrianAI.SetCurrentNode(closestNode);
-        spawnedPedestrianAI.SetAllNodes(allNodes);
-        spawnedPedestrianAI.SetPlayer(player);
+
+        PedestriansNode node = GetClosestNode(ped.transform.position);
+        ai.SetCurrentNode(node);
+        ai.SetAllNodes(allNodes);
+        ai.SetPlayer(player);
+
+        alivePedestrians.Add(ped);
+        lastUsedSpawn = spawn;
+    }
+
+    PedestrianSpawn GetRandomSpawn()
+    {
+        if (pedestrianSpawns.Count == 1)
+            return pedestrianSpawns[0];
+
+        PedestrianSpawn spawn;
+        do
+        {
+            spawn = pedestrianSpawns[Random.Range(0, pedestrianSpawns.Count)];
+        }
+        while (spawn == lastUsedSpawn);
+
+        return spawn;
     }
 }

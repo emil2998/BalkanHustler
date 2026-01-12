@@ -16680,9 +16680,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c588b06e18f2eb45adb4aa2ee1c8bd1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestrianSpawnManager
-  pedestrianAI_prefab: {fileID: 4478880475305877019, guid: ecdc87624e847ee46a9dc564fa181820, type: 3}
+  pedestrianPrefabs:
+  - {fileID: 4478880475305877019, guid: ecdc87624e847ee46a9dc564fa181820, type: 3}
+  - {fileID: 4478880475305877019, guid: 537bdd6d896bc62468213be812e430bf, type: 3}
+  - {fileID: 4478880475305877019, guid: cff18028aa94f5b4b9af175d0ffea538, type: 3}
+  - {fileID: 4478880475305877019, guid: 48d4b98e593ef784ba2c6f9e6298eb23, type: 3}
+  - {fileID: 4478880475305877019, guid: b02313f51353e0a40b774d1405214c4f, type: 3}
+  - {fileID: 4478880475305877019, guid: fe663efef9859f14d8b1f0e76eb5490b, type: 3}
+  - {fileID: 4478880475305877019, guid: 95a1ca48949ae174c80fc2fd24ff6620, type: 3}
+  - {fileID: 4478880475305877019, guid: c7f672f865b5d9749a26dbde642ade20, type: 3}
+  - {fileID: 4478880475305877019, guid: be872c80f0b1b2b4fb7be1b03bd947f6, type: 3}
+  - {fileID: 4478880475305877019, guid: 3a7ed619f53cd704aa842436af5bb803, type: 3}
   spawnsParent: {fileID: 763019110}
   player: {fileID: 8685901397490921232}
+  minPedestrians: 40
+  maxPedestrians: 70
+  spawnCheckInterval: 10
 --- !u!1 &319976904
 GameObject:
   m_ObjectHideFlags: 0
@@ -77119,9 +77132,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e08ff6bcef3841849bc55b99e9085077, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PoliceSpawnManager
-  policePrefab: {fileID: 4478880475305877019, guid: deaab86618921894796c2aa188c33829, type: 3}
+  policePrefabs:
+  - {fileID: 4478880475305877019, guid: deaab86618921894796c2aa188c33829, type: 3}
+  - {fileID: 4478880475305877019, guid: 57b22c673b1fbcc46986ee28e21a44de, type: 3}
   spawnsParent: {fileID: 763019111}
   policeParent: {fileID: 1609677873}
+  minPolice: 15
+  maxPolice: 30
+  spawnCheckInterval: 10
+  crimeSpawnRadius: 100
+  crimeSpawnAttempts: 6
 --- !u!1 &1457925920
 GameObject:
   m_ObjectHideFlags: 0
@@ -90279,7 +90299,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1697686272
 Transform:
   m_ObjectHideFlags: 0
@@ -112993,7 +113013,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7740502754377577711, guid: f709bff422a4c48fa9d184adf336fc02, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 10
+      value: 9.999939
       objectReference: {fileID: 0}
     - target: {fileID: 7740502754377577711, guid: f709bff422a4c48fa9d184adf336fc02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -116773,8 +116793,8 @@ MonoBehaviour:
   thirstSlider: {fileID: 2138479393}
   hungerIcon: {fileID: 2138479392}
   thirstIcon: {fileID: 2138479391}
-  hungerDecayRate: 0.0025
-  thirstDecayRate: 0.005
+  hungerDecayRate: 0.0007
+  thirstDecayRate: 0.001
   fullColor: {r: 0.3, g: 0.8, b: 0.3, a: 1}
   emptyColor: {r: 0.8, g: 0.1, b: 0.1, a: 1}
   criticalThreshold: 0.2

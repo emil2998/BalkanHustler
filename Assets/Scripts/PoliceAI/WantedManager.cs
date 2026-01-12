@@ -32,6 +32,7 @@ public class WantedManager : MonoBehaviour
         OnCrimeReported?.Invoke(worldPosition);
     }
 
+
     public void ExtendWanted()
     {
         // Called to keep player wanted if police are actively chasing/attacking
@@ -53,7 +54,13 @@ public class WantedManager : MonoBehaviour
             // let the spawn manager decide to spawn reinforcements via event or direct reference
             // simple immediate reset here
             policeKilledCount = 0;
-            PoliceSpawnManager.Instance.SpawnReinforcements(3); // example
+
+            // 50% chance to spawn 1-3 reinforcements
+            if (UnityEngine.Random.value <= 0.5f)
+            {
+                int reinforceCount = UnityEngine.Random.Range(1, 4); // 1 to 3 cops
+                PoliceSpawnManager.Instance.SpawnReinforcementsNearCrime(reinforceCount);
+            }
         }
     }
 
