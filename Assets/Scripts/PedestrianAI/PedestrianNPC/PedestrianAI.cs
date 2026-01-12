@@ -7,7 +7,6 @@ public class PedestrianAI : MonoBehaviour
 {
     public PedestriansNode CurrentNode { get; private set; }
     public Transform PlayerAttacker { get; private set; }
-
     [SerializeField] private Animator animator;
 
     [Header("Movement")]
@@ -38,7 +37,7 @@ public class PedestrianAI : MonoBehaviour
     [SerializeField] private bool showRadiusGizmos = true;
     private float lastPanicTime = -999f;
 
-    private NavMeshAgent agent;
+    public NavMeshAgent agent;
     private Transform threat; // The player attacking, currently is set at start as Player, but should be passed what entity damaged it on attack and that should be threat so that we can have them run away from other AI
     private Vector3 currentFleeTarget;
     private PedestrianState state = PedestrianState.Normal;

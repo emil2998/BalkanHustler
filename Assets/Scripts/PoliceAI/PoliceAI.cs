@@ -25,7 +25,7 @@ public class PoliceAI : MonoBehaviour
     public Transform muzzle;                // muzzle position
     public float fixedBulletHeight = 1.2f;  // optional: keep bullets at this height
     public int damagePerShot = 10;          // set bullet damage dynamically
-
+    [SerializeField] private GameObject weaponRef;
 
     [Header("Search")]
     public float loseSightTime = 6f;        // how long to keep searching
@@ -60,6 +60,7 @@ public class PoliceAI : MonoBehaviour
 
     void OnEnable()
     {
+        weaponRef.SetActive(false);
         WantedManager.Instance.OnCrimeReported += OnCrimeReported;
     }
     void OnDisable()
@@ -262,6 +263,8 @@ public class PoliceAI : MonoBehaviour
             return;
         }
 
+        WantedManager.Instance.ExtendWanted();
+
         // Always move toward player
         agent.SetDestination(player.position);
 
@@ -304,6 +307,8 @@ public class PoliceAI : MonoBehaviour
             agent.isStopped = false;
             return;
         }
+
+        WantedManager.Instance.ExtendWanted();
 
         FaceTarget(player.position, 18f);
 
@@ -361,6 +366,7 @@ public class PoliceAI : MonoBehaviour
         if (bulletScript != null)
         {
             bulletScript.SetDamage(damagePerShot); // we can add a setter in Bullet
+            bulletScript.shooterType = "Police";
         }
     }
 
@@ -398,6 +404,7 @@ public class PoliceAI : MonoBehaviour
 
         // Report the crime immediately
         WantedManager.Instance.ReportCrime(transform.position);
+        WantedManager.Instance.ExtendWanted();
 
         // Start chasing the player directly
         lastKnownPos = player.position;
@@ -432,7 +439,6 @@ public class PoliceAI : MonoBehaviour
     public void NotifyKilled()
     {
         WantedManager.Instance.ReportPoliceKilled();
-        Destroy(gameObject);
     }
 
 
@@ -463,16 +469,22 @@ public class PoliceAI : MonoBehaviour
         if (speed < 0.01f)
         {
             //idle
+            weaponRef.SetActive(true);
+            animator.SetInteger("WeaponType_int", 1);
             animator.SetFloat("Speed_f", 0f);
         }
         else if (state == PoliceState.Chase)
         {
             //run   
+            weaponRef.SetActive(true);
+            animator.SetInteger("WeaponType_int", 1);
             animator.SetFloat("Speed_f", 1f);
         }
         else if (state == PoliceState.Patrol)
         {
             //walk
+            weaponRef.SetActive(false);
+            animator.SetInteger("WeaponType_int", 0);
             animator.SetFloat("Speed_f", 0.4f);
         }
     }

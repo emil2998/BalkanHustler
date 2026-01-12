@@ -89,6 +89,7 @@ GameObject:
   - component: {fileID: 7685763771829315991}
   - component: {fileID: 3255775397098608430}
   - component: {fileID: 7784126616989447852}
+  - component: {fileID: 836727942124617214}
   m_Layer: 10
   m_Name: Pedestrian
   m_TagString: PedestrianAI
@@ -151,6 +152,8 @@ MonoBehaviour:
   maxHealth: 100
   healthImage: {fileID: 3714227641768715586}
   healthCanvasGroup: {fileID: 7241143240258417744}
+  animator: {fileID: 1178308751907890611}
+  despawnDelay: 5
 --- !u!195 &3255775397098608430
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -199,6 +202,26 @@ MonoBehaviour:
   panicExitBuffer: 2
   panicCooldown: 1
   showRadiusGizmos: 1
+  agent: {fileID: 0}
+--- !u!114 &836727942124617214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4478880475305877019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e23da379f3dfee479b4c8b4f164bc04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LootDropper
+  moneyPickupPrefab: {fileID: 736749794212593933, guid: 637bedb58e3c3a8419144109cd498101, type: 3}
+  bonusDropChance: 1
+  healthPickupPrefab: {fileID: 736749794212593933, guid: 09a95e5b985d9684ea0e175170809e54, type: 3}
+  foodPickupPrefab: {fileID: 736749794212593933, guid: 9d20f54c4e17ca64b9c84f0b20c9bf34, type: 3}
+  waterPickupPrefab: {fileID: 736749794212593933, guid: dcc5413c2d2d18045b23641069c45362, type: 3}
+  spawnOffset: {x: 0, y: 0.3, z: 0}
+  randomScatterRadius: 3
 --- !u!1 &5341993130222273595
 GameObject:
   m_ObjectHideFlags: 0

@@ -8,21 +8,31 @@ public class PoliceHealth : MonoBehaviour, IHealth
     [SerializeField] private Image healthImage;
     public float MaxHealth { get; private set; }
     public float CurrentHealth { get; private set; }
-
+    public string ID { get; private set; }
     public Action OnHealthChanged;
     public Action OnDeath;
     private PoliceAI policeAI;
 
+    private LootDropper lootDropper;
+
+
+    [SerializeField] private Animator animator;
     [SerializeField] private CanvasGroup healthCanvasGroup;
 
+    [Header("Death Settings")]
+    public float despawnDelay = 5f;
 
+    private bool isDead = false;
     private void Awake()
     {
         policeAI = GetComponent<PoliceAI>();
+        lootDropper = GetComponent<LootDropper>();
+
     }
 
     private void OnEnable()
-    {    
+    {
+        ID = "PoliceHealth";
         policeAI.OnStateChanged += HandleAIStateChanged;
         HideHealthUI();
     }
@@ -79,6 +89,7 @@ public class PoliceHealth : MonoBehaviour, IHealth
 
     public void TakeDamage(float damage)
     {
+        if (isDead) return;
         CurrentHealth = Mathf.Clamp(CurrentHealth - damage, 0, MaxHealth);
         OnHealthChanged?.Invoke();
         policeAI.OnAttacked();
@@ -91,6 +102,7 @@ public class PoliceHealth : MonoBehaviour, IHealth
 
     public void Heal(float healAmount)
     {
+        if (isDead) return;
         CurrentHealth = Mathf.Clamp(CurrentHealth + healAmount, 0, MaxHealth);
         OnHealthChanged?.Invoke();
         RefreshHealthUI();
@@ -98,16 +110,51 @@ public class PoliceHealth : MonoBehaviour, IHealth
 
     public void Die()
     {
+        if (isDead) return;
+        isDead = true;
+
+        lootDropper.DropLoot();
+
+
+
+        // Disable AI and interaction
+        if (policeAI != null)
+        {
+            policeAI.enabled = false;
+            // optionally disable NavMeshAgent
+            if (policeAI.agent != null)
+                policeAI.agent.isStopped = true;
+        }
+
+        // Disable colliders so player can walk through or stop shooting
+        foreach (var col in GetComponentsInChildren<Collider>())
+        {
+            col.enabled = false;
+        }
+
+        HideHealthUI();
+
+
+        if (animator != null)
+        {
+            
+            animator.SetFloat("Speed_f", 0f);
+            animator.SetInteger("WeaponType_int", 0);
+            animator.SetInteger("DeathType_int", UnityEngine.Random.Range(1, 3));
+            animator.SetBool("Death_b", true);
+        }
 
         policeAI.NotifyKilled();
         OnDeath?.Invoke();
-        //TO DO WHEN DEAD
-        //temp destroy
-        Destroy(gameObject);
+ 
+        Destroy(gameObject, despawnDelay);
     }
 
     private void RefreshHealthUI()
     {
         healthImage.fillAmount = CurrentHealth / maxHealth;
     }
+
+
+
 }

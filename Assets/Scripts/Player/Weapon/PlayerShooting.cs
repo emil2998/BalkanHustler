@@ -133,6 +133,8 @@ public class PlayerShooting : MonoBehaviour
         forwardFlat.Normalize();
         Quaternion flatRotation = Quaternion.LookRotation(forwardFlat);
         spawnPos.y = fixedBulletHeight;
-        Instantiate(bulletPrefab, spawnPos, flatRotation);
+        GameObject bulletObj = Instantiate(bulletPrefab, spawnPos, flatRotation);
+        Bullet bullet = bulletObj.GetComponent<Bullet>();
+        bullet.shooterType = "Player";
     }
 }

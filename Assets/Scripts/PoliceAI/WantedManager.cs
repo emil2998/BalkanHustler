@@ -32,6 +32,12 @@ public class WantedManager : MonoBehaviour
         OnCrimeReported?.Invoke(worldPosition);
     }
 
+    public void ExtendWanted()
+    {
+        // Called to keep player wanted if police are actively chasing/attacking
+        lastCrimeTime = Time.time;
+    }
+
     public bool IsWanted()
     {
         return Time.time - lastCrimeTime <= wantedDuration;
@@ -47,7 +53,7 @@ public class WantedManager : MonoBehaviour
             // let the spawn manager decide to spawn reinforcements via event or direct reference
             // simple immediate reset here
             policeKilledCount = 0;
-            PoliceSpawnManager.Instance.SpawnReinforcements(2); // example
+            PoliceSpawnManager.Instance.SpawnReinforcements(3); // example
         }
     }
 
