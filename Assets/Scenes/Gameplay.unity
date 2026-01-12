@@ -3615,8 +3615,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -59866,8 +59865,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -61272,8 +61270,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -61366,8 +61363,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -64174,8 +64170,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -67335,8 +67330,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -68956,7 +68950,7 @@ Transform:
   m_GameObject: {fileID: 1290107196}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -89.92, y: 0.25, z: -154.65}
+  m_LocalPosition: {x: -90.23, y: 0.25, z: -162.01}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -72186,8 +72180,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -73362,8 +73355,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -78257,8 +78249,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -80007,7 +79998,7 @@ Transform:
   m_GameObject: {fileID: 1511587694}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -90.76, y: 0.25, z: -106.15}
+  m_LocalPosition: {x: -90.31, y: 0.25, z: -88.57}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -80025,7 +80016,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c2121a7459ba19047819411a5b131119, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
-  connections: []
+  connections:
+  - target: {fileID: 1290107198}
+    speedLimit: 15
+    curved: 0
+    trafficLight: {fileID: 0}
+    stopCheckDistance: 0
+    controlPoints: []
+    turnType: 0
   gizmoSize: 0.4
 --- !u!1 &1513366022
 GameObject:
@@ -87265,8 +87263,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -90282,7 +90279,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1697686272
 Transform:
   m_ObjectHideFlags: 0
@@ -94132,8 +94129,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -95047,8 +95043,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -103837,8 +103832,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -109629,8 +109623,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -110150,8 +110143,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -111964,8 +111956,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 1218204365}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -112317,8 +112308,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
