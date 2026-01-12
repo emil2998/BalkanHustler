@@ -7,7 +7,7 @@ public class PlayerHealth : MonoBehaviour, IHealth
 {
 
     [SerializeField] private float maxHealth = 100f;
-
+    [SerializeField] private GameObject deathPanel;
     public string ID {  get; private set; }
     public float MaxHealth { get; private set; }
     public float CurrentHealth { get; private set; }
@@ -27,7 +27,6 @@ public class PlayerHealth : MonoBehaviour, IHealth
     public Color fullHealthColor = Color.green;
     public Color midHealthColor = Color.yellow;
     public Color lowHealthColor = Color.red;
-
     private Coroutine flashCoroutine;
     void Start()
     {
@@ -68,6 +67,8 @@ public class PlayerHealth : MonoBehaviour, IHealth
         if (money != null)
             money.OnPlayerDeath();
 
+
+        deathPanel.SetActive(true);
         OnDeath?.Invoke();
     }
 

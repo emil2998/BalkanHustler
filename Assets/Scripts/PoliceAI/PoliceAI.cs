@@ -367,6 +367,7 @@ public class PoliceAI : MonoBehaviour
         {
             bulletScript.SetDamage(damagePerShot); // we can add a setter in Bullet
             bulletScript.shooterType = "Police";
+            AudioManager.Instance.PlaySound("Shoot", transform.position);
         }
     }
 

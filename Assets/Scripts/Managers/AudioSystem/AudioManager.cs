@@ -119,6 +119,7 @@ public class AudioManager : MonoBehaviour
 
     public void PlaySound(string soundName, Vector3 pos)
     {
+        Debug.Log("zvuk");
         Sound s = sounds.Find(x => x.name == soundName);
         if (s == null)
         {

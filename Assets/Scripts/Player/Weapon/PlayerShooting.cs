@@ -44,7 +44,7 @@ public class PlayerShooting : MonoBehaviour
         isGunFXActive = false;
         animations.UpdateAutomaticFire(true);
         gunFlashFX.SetActive(false);
-        AudioManager.Instance.PlaySound("Gunshot", transform.position);
+        
     }
     private void HandleAimLimit(bool limitReached)
     {
@@ -92,8 +92,8 @@ public class PlayerShooting : MonoBehaviour
         {
             isShooting = true;
             SpawnBullet();
+            
             animations.UpdateShooting(true);
-            //AudioManager.Instance.Play("Shoot", transform.position);
             cooldownActive = true;
             StartCoroutine(Cooldown(singleShootCooldown));
         }
@@ -104,6 +104,8 @@ public class PlayerShooting : MonoBehaviour
             SpawnBullet();
             animations.UpdateShooting(true);
             cooldownActive = true;
+            Debug.Log("posalji da pucam");
+            AudioManager.Instance.PlaySound("Shoot", transform.position);
             StartCoroutine(Cooldown(autoShootCooldown));
             if (!isGunFXActive)
             {
