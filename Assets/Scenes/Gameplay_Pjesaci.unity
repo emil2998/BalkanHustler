@@ -3328,8 +3328,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -51860,8 +51859,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -53033,8 +53031,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -53082,8 +53079,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -55792,8 +55788,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -58529,8 +58524,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -62856,8 +62850,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -63926,8 +63919,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -68067,8 +68059,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -75960,8 +75951,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -81750,8 +81740,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -82431,8 +82420,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -89668,8 +89656,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -94634,8 +94621,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -95155,8 +95141,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -96736,8 +96721,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 1218204365}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
@@ -97089,8 +97073,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5551680a1cb30d41a7098f703e53017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PedestriansNode
-  connections:
-  - {fileID: 0}
+  connections: []
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
