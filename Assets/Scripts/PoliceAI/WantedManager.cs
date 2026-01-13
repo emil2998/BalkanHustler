@@ -39,7 +39,6 @@ public class WantedManager : MonoBehaviour
 
     public void ReportCrime(Vector3 worldPosition)
     {
-        Debug.Log("ReportCrime called at time: " + Time.time);
         lastCrimeTime = Time.time;
         lastCrimePosition = worldPosition;
         wantedActive = true;

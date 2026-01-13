@@ -104,7 +104,6 @@ public class PlayerShooting : MonoBehaviour
             SpawnBullet();
             animations.UpdateShooting(true);
             cooldownActive = true;
-            Debug.Log("posalji da pucam");
             AudioManager.Instance.PlaySound("Shoot", transform.position);
             StartCoroutine(Cooldown(autoShootCooldown));
             if (!isGunFXActive)
