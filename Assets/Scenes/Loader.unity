@@ -223,7 +223,7 @@ MonoBehaviour:
   sounds:
   - name: Shoot
     clip: {fileID: 8300000, guid: 5796bf6917dd51941a49376944e07aea, type: 3}
-    volume: 0.5
+    volume: 0.3
     minPitch: 1
     maxPitch: 1
     is2D: 1

@@ -26,6 +26,7 @@ public class RoadNode : MonoBehaviour
 {
     public RoadConnection[] connections;
     public float gizmoSize = 0.4f;
+    public float lastOccupiedTime;
 
     private readonly float[] ts = { 1f / 4f, 0.5f, 3f / 4f };
 
