@@ -23,6 +23,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector3 lookDirection;
 
 
+    private AudioSource ass;
     private CharacterController characterController;
     private PlayerAnimation animations;
     private Camera mainCamera;
@@ -35,6 +36,7 @@ public class PlayerMovement : MonoBehaviour
         animations = GetComponent<PlayerAnimation>();
         characterController = GetComponent<CharacterController>();
         mainCamera = Camera.main;
+        ass = GetComponent<AudioSource>();
     }
 
     private void Start()
@@ -235,17 +237,34 @@ public class PlayerMovement : MonoBehaviour
         {
             animations.UpdateWalking(false);
             animations.UpdateRunning(false);
+            if (ass.isPlaying)
+            {
+                ass.Stop();
+            }
             return;
         }
         if (IsRunning)
         {
             animations.UpdateWalking(false);
             animations.UpdateRunning(true);
+            if (!ass.isPlaying) {
+                ass.loop = true;
+                ass.Play();
+            }
+
+            
         }
         else
         {
             animations.UpdateWalking(true);
             animations.UpdateRunning(false);
+            if (!ass.isPlaying)
+            {
+                ass.loop = true;
+                Debug.Log("hjodam");
+                ass.Play();
+            }
+
         }
      
     }

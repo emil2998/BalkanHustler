@@ -93,6 +93,7 @@ public class PoliceHealth : MonoBehaviour, IHealth
         CurrentHealth = Mathf.Clamp(CurrentHealth - damage, 0, MaxHealth);
         OnHealthChanged?.Invoke();
         policeAI.OnAttacked();
+        AudioManager.Instance.PlaySound("HitImpact", transform.position);
         RefreshHealthUI();
         if (CurrentHealth <= 0)
         {

@@ -75,6 +75,7 @@ public class PlayerHealth : MonoBehaviour, IHealth
         CurrentHealth = Mathf.Clamp(CurrentHealth - damage, 0, MaxHealth);
         OnHealthChanged?.Invoke();
         UpdateUI();
+        AudioManager.Instance.PlaySound("HitImpact", transform.position);
         if (CurrentHealth <= 0)
         {
             Die();

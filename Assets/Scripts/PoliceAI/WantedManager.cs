@@ -43,7 +43,8 @@ public class WantedManager : MonoBehaviour
         lastCrimeTime = Time.time;
         lastCrimePosition = worldPosition;
         wantedActive = true;
-
+        
+        AudioManager.Instance.PlaySound("PoliceSiren", transform.position);
         OnCrimeReported?.Invoke(worldPosition);
     }
 

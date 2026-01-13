@@ -60,6 +60,7 @@ public class QuestManager : MonoBehaviour
         {
             MissionEndPanel panel = FindFirstObjectByType<MissionEndPanel>();
             panel.ShowMissionEnd("Mission Completed!");
+            AudioManager.Instance.PlaySound("MissionCompleted", transform.position);
             playerMoney.AddMoney(500);
             lastCompletedQuestID = questID;
             CurrentActiveQuestID = questID + 1;

@@ -51,6 +51,15 @@ public class AudioManager : MonoBehaviour
         InitializeMusicSource();
         InitializeSFXPool();
     }
+    private void Update()
+    {
+        // Check if music finished
+        if (!musicSource.isPlaying && musicPlaylist.Count > 0)
+        {
+            PlayMusicPlaylist(currentTrack);
+            currentTrack = (currentTrack + 1) % musicPlaylist.Count;
+        }
+    }
 
     private void Start()
     {

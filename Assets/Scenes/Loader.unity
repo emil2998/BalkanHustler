@@ -215,16 +215,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   masterMixer: {fileID: 24100000, guid: 4697099249a627543be4d65fcfaa788a, type: 2}
   musicPlaylist:
-  - {fileID: 8300000, guid: 1bfda054f7947684ea1a7f350a50c993, type: 3}
-  - {fileID: 8300000, guid: 77a5edb073aa6514daa26c31e837d209, type: 3}
-  - {fileID: 8300000, guid: b8afc26c17137a64886dfe343e7b4f09, type: 3}
-  - {fileID: 8300000, guid: 12de973a12346df458b53f7d3d4e23b8, type: 3}
+  - {fileID: 8300000, guid: 3a03f37cc0161c54290f4b6c1fa0fbfc, type: 3}
+  - {fileID: 8300000, guid: fde0c82edbc62ea49b6edd6bb20bc2a0, type: 3}
   sounds:
   - name: Shoot
     clip: {fileID: 8300000, guid: 5796bf6917dd51941a49376944e07aea, type: 3}
-    volume: 0.3
+    volume: 0.1
     minPitch: 1
     maxPitch: 1
+    is2D: 1
+  - name: PoliceSiren
+    clip: {fileID: 8300000, guid: e72c6f0df21a60543846be658c65c855, type: 3}
+    volume: 0.5
+    minPitch: 1
+    maxPitch: 1
+    is2D: 1
+  - name: HitImpact
+    clip: {fileID: 8300000, guid: c946e6ee1dae8ce4096c6e0d0cf295d6, type: 3}
+    volume: 0.1
+    minPitch: 0.9
+    maxPitch: 1.1
+    is2D: 1
+  - name: MissionCompleted
+    clip: {fileID: 8300000, guid: d790f7884c977b54d9abc5a18417297d, type: 3}
+    volume: 1
+    minPitch: 0.9
+    maxPitch: 1.1
+    is2D: 1
+  - name: Pickup
+    clip: {fileID: 8300000, guid: a5f17b1baf64da54b9b5cb9a3bd2f1d1, type: 3}
+    volume: 1
+    minPitch: 0.9
+    maxPitch: 1.1
     is2D: 1
   sfxPoolSize: 5
 --- !u!1 &426357756

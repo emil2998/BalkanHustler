@@ -16,6 +16,7 @@ public class Pickup : MonoBehaviour
     {
         if (!other.CompareTag("Player")) return;
 
+        AudioManager.Instance.PlaySound("Pickup", transform.position);
         switch (type)
         {
             case PickupType.Health:

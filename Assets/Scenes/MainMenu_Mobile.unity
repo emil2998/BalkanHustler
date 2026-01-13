@@ -2873,7 +2873,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Music volume
+  m_text: 'Ambience volume
 
 '
   m_isRightToLeft: 0

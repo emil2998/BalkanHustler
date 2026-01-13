@@ -92,6 +92,7 @@ public class PedestrianHealth : MonoBehaviour, IHealth
         CurrentHealth = Mathf.Clamp(CurrentHealth - damage, 0, MaxHealth);
         OnHealthChanged?.Invoke();
         pedestrianAI.OnAttacked();
+        AudioManager.Instance.PlaySound("HitImpact", transform.position);
         RefreshHealthUI();
         if (CurrentHealth <= 0)
         {
