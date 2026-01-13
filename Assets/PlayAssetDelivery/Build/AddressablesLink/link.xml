@@ -51,6 +51,8 @@
     <type fullname="SimpleRotateCarnival" preserve="all" />
     <type fullname="TeaCupController" preserve="all" />
     <type fullname="TrafficLight" preserve="all" />
+    <type fullname="UIFlashPanel" preserve="all" />
+    <type fullname="UIWantedPanel" preserve="all" />
     <type fullname="WantedManager" preserve="all" />
     <type fullname="AudioManager/Sound" preserve="nothing" serialized="true" />
     <type fullname="RoadConnection" preserve="nothing" serialized="true" />
@@ -159,6 +161,7 @@
     <type fullname="UnityEngine.Audio.AudioMixerGroup" preserve="all" />
     <type fullname="UnityEngine.AudioClip" preserve="all" />
     <type fullname="UnityEngine.AudioListener" preserve="all" />
+    <type fullname="UnityEngine.AudioSource" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.BillboardRenderer" preserve="all" />
