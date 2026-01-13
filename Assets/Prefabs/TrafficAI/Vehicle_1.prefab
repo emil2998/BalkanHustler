@@ -212,7 +212,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 230e8c0e1c0c5b948a3e1765895e4183, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CarBrakeLights
-  car: {fileID: 0}
+  car: {fileID: 8631050751022463284}
   brakeLightRenderers:
   - {fileID: 4361605245312960386}
   - {fileID: 3109209590937751811}

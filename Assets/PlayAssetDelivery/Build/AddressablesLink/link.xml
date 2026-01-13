@@ -4,8 +4,11 @@
     <type fullname="AudioMenuUI" preserve="all" />
     <type fullname="Bullet" preserve="all" />
     <type fullname="CarAI" preserve="all" />
+    <type fullname="CarBrakeLights" preserve="all" />
+    <type fullname="CarIdleVibration" preserve="all" />
     <type fullname="CarouselController" preserve="all" />
     <type fullname="CarouselHorseController" preserve="all" />
+    <type fullname="CarSpawnManager" preserve="all" />
     <type fullname="ClownGameController" preserve="all" />
     <type fullname="CrosswalkTrigger" preserve="all" />
     <type fullname="CurveControlNodes" preserve="all" />
@@ -182,6 +185,10 @@
     <type fullname="UnityEngine.Events.ArgumentCache" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.RenderingLayerMask" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.ParticleSystem" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemRenderer" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.BoxCollider" preserve="all" />
