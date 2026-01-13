@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 //[ExecuteAlways]
@@ -25,6 +26,7 @@ public class SafeArea : MonoBehaviour
         originalOffsetMax = rectTransform.offsetMax;
 
         ApplySafeArea();
+
     }
 
     void Update()

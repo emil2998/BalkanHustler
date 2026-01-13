@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 public class PlayerHealth : MonoBehaviour, IHealth
@@ -28,12 +29,39 @@ public class PlayerHealth : MonoBehaviour, IHealth
     public Color midHealthColor = Color.yellow;
     public Color lowHealthColor = Color.red;
     private Coroutine flashCoroutine;
+
+    [SerializeField] private PlayerInput playerInput;
+    [SerializeField] private string dialogueInteractActionName = "Interact";
+    private void Awake()
+    {
+        playerInput = GetComponent<PlayerInput>();
+        EnableInput();
+    }
     void Start()
     {
         ID = "PlayerHealth";
         InitializeValues();
     }
+    public void DisableInput()
+    {
+        // Disable all action maps except Interact
+        foreach (var map in playerInput.actions.actionMaps)
+        {
+            map.Disable();
+        }
 
+        // Enable only the interact action
+        playerInput.actions[dialogueInteractActionName].Enable();
+    }
+
+    public void EnableInput()
+    {
+        // Re-enable all player action maps
+        foreach (var map in playerInput.actions.actionMaps)
+        {
+            map.Enable();
+        }
+    }
     private void InitializeValues()
     {
         MaxHealth = maxHealth;
@@ -67,7 +95,8 @@ public class PlayerHealth : MonoBehaviour, IHealth
         if (money != null)
             money.OnPlayerDeath();
 
-
+        DisableInput();
+        WantedManager.Instance.ClearWanted();
         deathPanel.SetActive(true);
         OnDeath?.Invoke();
     }

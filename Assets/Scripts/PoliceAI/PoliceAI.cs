@@ -62,11 +62,16 @@ public class PoliceAI : MonoBehaviour
     {
         weaponRef.SetActive(false);
         WantedManager.Instance.OnCrimeReported += OnCrimeReported;
+        WantedManager.Instance.OnWantedCleared += StopChase;
     }
     void OnDisable()
     {
         if (WantedManager.Instance != null)
+        {
+
             WantedManager.Instance.OnCrimeReported -= OnCrimeReported;
+        WantedManager.Instance.OnWantedCleared -= StopChase;
+        }
     }
 
     void FaceTarget(Vector3 target, float turnSpeed = 12f)
@@ -422,7 +427,7 @@ public class PoliceAI : MonoBehaviour
     void OnCrimeReported(Vector3 crimePosition)
     {
 
-
+        if (crimePosition == Vector3.zero) return;
         // If crime is far away we ignore
         if (Vector3.Distance(transform.position, crimePosition) > hearRadius) return;
 
@@ -442,6 +447,20 @@ public class PoliceAI : MonoBehaviour
         WantedManager.Instance.ReportPoliceKilled();
     }
 
+    void StopChase()
+    {
+        hasReportedThisChase = false;
+        agent.isStopped = false;
+        agent.speed = patrolSpeed;
+
+        state = PoliceState.Patrol;
+
+        if (CurrentNode == null)
+            CurrentNode = FindClosestNode();
+
+        if (CurrentNode != null)
+            agent.SetDestination(CurrentNode.transform.position);
+    }
 
     void OnDrawGizmos()
     {
