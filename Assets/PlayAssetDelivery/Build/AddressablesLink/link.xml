@@ -3,34 +3,54 @@
     <type fullname="AudioManager" preserve="all" />
     <type fullname="AudioMenuUI" preserve="all" />
     <type fullname="Bullet" preserve="all" />
+    <type fullname="CarAI" preserve="all" />
     <type fullname="CarouselController" preserve="all" />
     <type fullname="CarouselHorseController" preserve="all" />
     <type fullname="ClownGameController" preserve="all" />
+    <type fullname="CrosswalkTrigger" preserve="all" />
+    <type fullname="CurveControlNodes" preserve="all" />
     <type fullname="DialogueSystem" preserve="all" />
     <type fullname="EnemyHealthToCamera" preserve="all" />
     <type fullname="FerrisWheelController" preserve="all" />
     <type fullname="GameManager" preserve="all" />
+    <type fullname="HungerThirstSystem" preserve="all" />
     <type fullname="InGameUIManager" preserve="all" />
+    <type fullname="IntersectionTrafficController" preserve="all" />
+    <type fullname="IntersectionTriggerController" preserve="all" />
     <type fullname="Loader" preserve="all" />
+    <type fullname="LootDropper" preserve="all" />
     <type fullname="MainMenuManager" preserve="all" />
     <type fullname="MissionArrow" preserve="all" />
+    <type fullname="MissionEndPanel" preserve="all" />
+    <type fullname="MissionPoliceSpawner" preserve="all" />
+    <type fullname="MoneyUI" preserve="all" />
     <type fullname="NPCClick" preserve="all" />
     <type fullname="PedestrianAI" preserve="all" />
     <type fullname="PedestrianHealth" preserve="all" />
     <type fullname="PedestriansNode" preserve="all" />
     <type fullname="PedestrianSpawn" preserve="all" />
     <type fullname="PedestrianSpawnManager" preserve="all" />
+    <type fullname="Pickup" preserve="all" />
     <type fullname="PlayerAnimation" preserve="all" />
     <type fullname="PlayerHealth" preserve="all" />
+    <type fullname="PlayerMoney" preserve="all" />
     <type fullname="PlayerMovement" preserve="all" />
     <type fullname="PlayerShooting" preserve="all" />
+    <type fullname="PlayerVitalsManager" preserve="all" />
+    <type fullname="PoliceAI" preserve="all" />
+    <type fullname="PoliceHealth" preserve="all" />
+    <type fullname="PoliceSpawnManager" preserve="all" />
     <type fullname="QuestManager" preserve="all" />
+    <type fullname="RoadNode" preserve="all" />
     <type fullname="Rotator" preserve="all" />
     <type fullname="SafeArea" preserve="all" />
     <type fullname="SaveManager" preserve="all" />
     <type fullname="SimpleRotateCarnival" preserve="all" />
     <type fullname="TeaCupController" preserve="all" />
+    <type fullname="TrafficLight" preserve="all" />
+    <type fullname="WantedManager" preserve="all" />
     <type fullname="AudioManager/Sound" preserve="nothing" serialized="true" />
+    <type fullname="RoadConnection" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
@@ -109,6 +129,7 @@
     <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
     <type fullname="TMPro.GlyphAnchorPoint" preserve="nothing" serialized="true" />
     <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.LigatureSubstitutionRecord" preserve="nothing" serialized="true" />
     <type fullname="TMPro.MarkPositionAdjustment" preserve="nothing" serialized="true" />
     <type fullname="TMPro.MarkToBaseAdjustmentRecord" preserve="nothing" serialized="true" />
     <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
@@ -179,8 +200,11 @@
     <type fullname="UnityEngine.EventSystems.PhysicsRaycaster" preserve="all" />
     <type fullname="UnityEngine.UI.Button" preserve="all" />
     <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
     <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
     <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
     <type fullname="UnityEngine.UI.Slider" preserve="all" />
     <type fullname="UnityEngine.UI.Toggle" preserve="all" />
     <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />

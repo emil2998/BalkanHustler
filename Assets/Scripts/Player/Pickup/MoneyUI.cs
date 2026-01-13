@@ -9,7 +9,6 @@ public class MoneyUI : MonoBehaviour
 
     [Header("Slot Machine Effect")]
     [SerializeField] private float rollDuration = 0.5f; // duration of the roll
-    [SerializeField] private int digitsPerSecond = 30;  // speed of the number rolling
 
     private Coroutine rollCoroutine;
 
