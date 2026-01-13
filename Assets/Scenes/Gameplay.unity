@@ -402,6 +402,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2912243
 GameObject:
   m_ObjectHideFlags: 0
@@ -1082,6 +1083,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &12401109
 GameObject:
   m_ObjectHideFlags: 0
@@ -1128,6 +1130,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &13001883
 GameObject:
   m_ObjectHideFlags: 0
@@ -1181,6 +1184,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &16053795
 GameObject:
   m_ObjectHideFlags: 0
@@ -1408,6 +1412,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &17946167
 Transform:
   m_ObjectHideFlags: 0
@@ -1461,6 +1466,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &20231440
 Transform:
   m_ObjectHideFlags: 0
@@ -1967,6 +1973,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &27154137
 GameObject:
   m_ObjectHideFlags: 0
@@ -2394,6 +2401,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &34002671
 GameObject:
   m_ObjectHideFlags: 0
@@ -2537,6 +2545,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &35796231
 GameObject:
   m_ObjectHideFlags: 0
@@ -2832,6 +2841,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &38650541
 Transform:
   m_ObjectHideFlags: 0
@@ -3274,6 +3284,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &42013478
 Transform:
   m_ObjectHideFlags: 0
@@ -3859,6 +3870,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1001 &50865114
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4402,6 +4414,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &60961838
 GameObject:
   m_ObjectHideFlags: 0
@@ -4455,6 +4468,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1001 &60969863
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5027,6 +5041,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &66282129
 Transform:
   m_ObjectHideFlags: 0
@@ -5514,6 +5529,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &71010092
 GameObject:
   m_ObjectHideFlags: 0
@@ -5567,6 +5583,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &71342196
 GameObject:
   m_ObjectHideFlags: 0
@@ -5621,6 +5638,7 @@ MonoBehaviour:
     - {fileID: 134248867}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &72329809
 GameObject:
   m_ObjectHideFlags: 0
@@ -5674,6 +5692,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &72545451
 GameObject:
   m_ObjectHideFlags: 0
@@ -5814,6 +5833,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &77672112
 GameObject:
   m_ObjectHideFlags: 0
@@ -6036,6 +6056,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &80698010
 Transform:
   m_ObjectHideFlags: 0
@@ -6444,6 +6465,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &84928343
 GameObject:
   m_ObjectHideFlags: 0
@@ -6550,6 +6572,7 @@ MonoBehaviour:
     - {fileID: 1898515716}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &85980581
 Transform:
   m_ObjectHideFlags: 0
@@ -6626,6 +6649,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &86978558
 Transform:
   m_ObjectHideFlags: 0
@@ -6908,6 +6932,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &89329449
 Transform:
   m_ObjectHideFlags: 0
@@ -7025,6 +7050,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &92145677
 GameObject:
   m_ObjectHideFlags: 0
@@ -7123,114 +7149,6 @@ MonoBehaviour:
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
---- !u!1 &94078925
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 94078929}
-  - component: {fileID: 94078928}
-  - component: {fileID: 94078927}
-  - component: {fileID: 94078926}
-  m_Layer: 9
-  m_Name: Vehicle (7)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &94078926
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 94078925}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11208af23a3aaaa4e9e9d41b790e2475, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CarAI
-  currentNode: {fileID: 0}
-  maxSpeed: 20
-  rotationSpeed: 10
-  brakeDistance: 2
-  sensorLength: 5
-  obstacleMask:
-    serializedVersion: 2
-    m_Bits: 512
-  widthBetweenRays: 1.5
-  heightOffset: 1.5
-  forwardOffset: 3
-  stuckTimeLimit: 30
-  minMoveDistance: 0.05
---- !u!54 &94078927
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 94078925}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 1
-  m_Constraints: 0
-  m_CollisionDetection: 1
---- !u!65 &94078928
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 94078925}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.6773975, y: 2.0007632, z: 5.740068}
-  m_Center: {x: -0.0033991337, y: 1.3859066, z: 7.206543e-18}
---- !u!4 &94078929
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 94078925}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -98.94, y: 0.25, z: -111.58}
-  m_LocalScale: {x: 1.3999999, y: 1.4, z: 1.3999999}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1421177415}
-  m_Father: {fileID: 689248760}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &94261697
 GameObject:
   m_ObjectHideFlags: 0
@@ -7690,6 +7608,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &99879534
 Transform:
   m_ObjectHideFlags: 0
@@ -7751,6 +7670,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!114 &102363026 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8967606319028854920, guid: f709bff422a4c48fa9d184adf336fc02, type: 3}
@@ -7815,6 +7735,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &105726670
 GameObject:
   m_ObjectHideFlags: 0
@@ -7868,6 +7789,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &106071424
 GameObject:
   m_ObjectHideFlags: 0
@@ -8139,6 +8061,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &111814839
 Transform:
   m_ObjectHideFlags: 0
@@ -8252,6 +8175,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &115106055
 GameObject:
   m_ObjectHideFlags: 0
@@ -8645,6 +8569,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &125539524
 GameObject:
   m_ObjectHideFlags: 0
@@ -8698,6 +8623,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &125637553
 GameObject:
   m_ObjectHideFlags: 0
@@ -8744,6 +8670,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &125648985
 GameObject:
   m_ObjectHideFlags: 0
@@ -8790,6 +8717,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &126223591
 GameObject:
   m_ObjectHideFlags: 0
@@ -8926,6 +8854,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &128533922
 Transform:
   m_ObjectHideFlags: 0
@@ -9289,6 +9218,7 @@ MonoBehaviour:
     - {fileID: 397300544}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &132953102
 Transform:
   m_ObjectHideFlags: 0
@@ -9357,6 +9287,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &134248866
 GameObject:
   m_ObjectHideFlags: 0
@@ -9837,6 +9768,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &145713110
 Transform:
   m_ObjectHideFlags: 0
@@ -10690,6 +10622,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &158851135
 GameObject:
   m_ObjectHideFlags: 0
@@ -10770,6 +10703,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &159677374
 Transform:
   m_ObjectHideFlags: 0
@@ -11412,6 +11346,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &169762319
 GameObject:
   m_ObjectHideFlags: 0
@@ -12795,6 +12730,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &192922445
 GameObject:
   m_ObjectHideFlags: 0
@@ -13034,6 +12970,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &199084280
 GameObject:
   m_ObjectHideFlags: 0
@@ -13087,6 +13024,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &200003911
 GameObject:
   m_ObjectHideFlags: 0
@@ -13133,6 +13071,7 @@ MonoBehaviour:
     - {fileID: 848382805}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &200003913
 Transform:
   m_ObjectHideFlags: 0
@@ -13919,6 +13858,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &211820270
 GameObject:
   m_ObjectHideFlags: 0
@@ -14334,6 +14274,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &220012946
 GameObject:
   m_ObjectHideFlags: 0
@@ -14406,6 +14347,7 @@ MonoBehaviour:
     - {fileID: 605183694}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &223448934
 GameObject:
   m_ObjectHideFlags: 0
@@ -14799,6 +14741,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &228747416
 GameObject:
   m_ObjectHideFlags: 0
@@ -14856,6 +14799,7 @@ MonoBehaviour:
     - {fileID: 539624172}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &228747418
 Transform:
   m_ObjectHideFlags: 0
@@ -15019,6 +14963,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &231408701
 GameObject:
   m_ObjectHideFlags: 0
@@ -15603,6 +15548,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &241440246
 GameObject:
   m_ObjectHideFlags: 0
@@ -15698,6 +15644,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &243503150
 GameObject:
   m_ObjectHideFlags: 0
@@ -16011,6 +15958,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &249792906
 Transform:
   m_ObjectHideFlags: 0
@@ -16642,6 +16590,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &262209574
 Transform:
   m_ObjectHideFlags: 0
@@ -17040,6 +16989,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &269837256
 GameObject:
   m_ObjectHideFlags: 0
@@ -17830,6 +17780,7 @@ MonoBehaviour:
     - {fileID: 2013816182}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &282357887
 Transform:
   m_ObjectHideFlags: 0
@@ -17922,6 +17873,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &285899809
 GameObject:
   m_ObjectHideFlags: 0
@@ -18289,6 +18241,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &291634160
 Transform:
   m_ObjectHideFlags: 0
@@ -18587,6 +18540,7 @@ MonoBehaviour:
     - {fileID: 604688163}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &295929560
 GameObject:
   m_ObjectHideFlags: 0
@@ -18689,6 +18643,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &297245883
 GameObject:
   m_ObjectHideFlags: 0
@@ -18746,6 +18701,7 @@ MonoBehaviour:
     - {fileID: 2108516666}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &297245885
 Transform:
   m_ObjectHideFlags: 0
@@ -19010,6 +18966,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1001 &304798885
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19259,6 +19216,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &308335163
 Transform:
   m_ObjectHideFlags: 0
@@ -19955,96 +19913,6 @@ MonoBehaviour:
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
---- !u!1 &323087382
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 323087383}
-  - component: {fileID: 323087385}
-  - component: {fileID: 323087384}
-  m_Layer: 0
-  m_Name: Mesh
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &323087383
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 323087382}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: -4.74}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 671728790}
-  m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
---- !u!23 &323087384
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 323087382}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: fdb3852b228f54c49aed37d67f375b87, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &323087385
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 323087382}
-  m_Mesh: {fileID: 4300000, guid: e261dafcf1ed2f240b6d67bb7edd437e, type: 3}
 --- !u!1 &324472323
 GameObject:
   m_ObjectHideFlags: 0
@@ -20544,6 +20412,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &331588683
 GameObject:
   m_ObjectHideFlags: 0
@@ -20642,96 +20511,6 @@ MonoBehaviour:
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
---- !u!1 &331683531
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 331683532}
-  - component: {fileID: 331683534}
-  - component: {fileID: 331683533}
-  m_Layer: 0
-  m_Name: Mesh
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &331683532
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 331683531}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 712757451}
-  m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
---- !u!23 &331683533
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 331683531}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: fdb3852b228f54c49aed37d67f375b87, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &331683534
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 331683531}
-  m_Mesh: {fileID: 4300000, guid: e261dafcf1ed2f240b6d67bb7edd437e, type: 3}
 --- !u!1 &331720763
 GameObject:
   m_ObjectHideFlags: 0
@@ -20834,6 +20613,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &332706881
 GameObject:
   m_ObjectHideFlags: 0
@@ -20974,6 +20754,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &334359875
 GameObject:
   m_ObjectHideFlags: 0
@@ -21254,6 +21035,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &336884555
 Transform:
   m_ObjectHideFlags: 0
@@ -21323,6 +21105,7 @@ MonoBehaviour:
     - {fileID: 1753318716}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &338205034
 GameObject:
   m_ObjectHideFlags: 0
@@ -21569,6 +21352,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &341616203
 GameObject:
   m_ObjectHideFlags: 0
@@ -21939,6 +21723,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &344186157
 Transform:
   m_ObjectHideFlags: 0
@@ -22101,6 +21886,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &346823648
 GameObject:
   m_ObjectHideFlags: 0
@@ -22901,6 +22687,7 @@ MonoBehaviour:
     - {fileID: 1335164827}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &355608091
 Transform:
   m_ObjectHideFlags: 0
@@ -23146,6 +22933,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &358735854
 Transform:
   m_ObjectHideFlags: 0
@@ -23500,6 +23288,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &363054388
 GameObject:
   m_ObjectHideFlags: 0
@@ -23980,6 +23769,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &370912416
 Transform:
   m_ObjectHideFlags: 0
@@ -24452,6 +24242,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &377803602
 Transform:
   m_ObjectHideFlags: 0
@@ -25256,6 +25047,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &387494912
 GameObject:
   m_ObjectHideFlags: 0
@@ -26516,6 +26308,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &413228077
 Transform:
   m_ObjectHideFlags: 0
@@ -26731,6 +26524,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &422520943
 GameObject:
   m_ObjectHideFlags: 0
@@ -27156,6 +26950,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &429963669
 GameObject:
   m_ObjectHideFlags: 0
@@ -27401,6 +27196,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &436238279
 GameObject:
   m_ObjectHideFlags: 0
@@ -27538,7 +27334,7 @@ Transform:
   m_GameObject: {fileID: 437227341}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -45.13, y: 3.97, z: -63.08}
+  m_LocalPosition: {x: -43.61, y: 3.97, z: -63.08}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -27791,114 +27587,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 5, y: 5, z: 14}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!1 &440833018
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 440833022}
-  - component: {fileID: 440833021}
-  - component: {fileID: 440833020}
-  - component: {fileID: 440833019}
-  m_Layer: 9
-  m_Name: Vehicle (5)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &440833019
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 440833018}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11208af23a3aaaa4e9e9d41b790e2475, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CarAI
-  currentNode: {fileID: 0}
-  maxSpeed: 20
-  rotationSpeed: 10
-  brakeDistance: 2
-  sensorLength: 5
-  obstacleMask:
-    serializedVersion: 2
-    m_Bits: 512
-  widthBetweenRays: 1.5
-  heightOffset: 1.5
-  forwardOffset: 3
-  stuckTimeLimit: 30
-  minMoveDistance: 0.05
---- !u!54 &440833020
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 440833018}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 1
-  m_Constraints: 0
-  m_CollisionDetection: 1
---- !u!65 &440833021
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 440833018}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.6773975, y: 2.0007632, z: 5.740068}
-  m_Center: {x: -0.0033991337, y: 1.3859066, z: 7.206543e-18}
---- !u!4 &440833022
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 440833018}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -98.02, y: 0.25, z: -59.91}
-  m_LocalScale: {x: 1.3999999, y: 1.4, z: 1.3999999}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1543559742}
-  m_Father: {fileID: 689248760}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &440953493
 GameObject:
   m_ObjectHideFlags: 0
@@ -28024,6 +27712,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &444165628
 Transform:
   m_ObjectHideFlags: 0
@@ -28586,6 +28275,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &457759687
 Transform:
   m_ObjectHideFlags: 0
@@ -28980,6 +28670,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &468046463
 Transform:
   m_ObjectHideFlags: 0
@@ -29360,6 +29051,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &475062028
 GameObject:
   m_ObjectHideFlags: 0
@@ -29487,6 +29179,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &478790715
 Transform:
   m_ObjectHideFlags: 0
@@ -30011,6 +29704,7 @@ MonoBehaviour:
     - {fileID: 807514697}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &487215512
 GameObject:
   m_ObjectHideFlags: 0
@@ -30260,6 +29954,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &493989952
 GameObject:
   m_ObjectHideFlags: 0
@@ -30306,6 +30001,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &494458951
 GameObject:
   m_ObjectHideFlags: 0
@@ -30513,6 +30209,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &496499767
 Transform:
   m_ObjectHideFlags: 0
@@ -30819,6 +30516,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &502575152
 GameObject:
   m_ObjectHideFlags: 0
@@ -30914,6 +30612,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &504557651
 GameObject:
   m_ObjectHideFlags: 0
@@ -31638,6 +31337,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &509529030
 GameObject:
   m_ObjectHideFlags: 0
@@ -31966,6 +31666,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &513004194
 Transform:
   m_ObjectHideFlags: 0
@@ -32079,6 +31780,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &514211994
 GameObject:
   m_ObjectHideFlags: 0
@@ -32227,6 +31929,7 @@ MonoBehaviour:
     - {fileID: 1247324445}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &518575148
 GameObject:
   m_ObjectHideFlags: 0
@@ -32530,6 +32233,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &521313890
 GameObject:
   m_ObjectHideFlags: 0
@@ -32694,6 +32398,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &524022219
 GameObject:
   m_ObjectHideFlags: 0
@@ -33161,6 +32866,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &527689210
 Transform:
   m_ObjectHideFlags: 0
@@ -33320,6 +33026,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &529056020
 GameObject:
   m_ObjectHideFlags: 0
@@ -33726,6 +33433,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &531761046
 Transform:
   m_ObjectHideFlags: 0
@@ -33795,6 +33503,7 @@ MonoBehaviour:
     - {fileID: 853068418}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &533067209
 GameObject:
   m_ObjectHideFlags: 0
@@ -34040,6 +33749,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &539624171
 GameObject:
   m_ObjectHideFlags: 0
@@ -34183,6 +33893,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &540361594
 GameObject:
   m_ObjectHideFlags: 0
@@ -35079,6 +34790,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &555708810
 GameObject:
   m_ObjectHideFlags: 0
@@ -35432,6 +35144,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &564009277
 Transform:
   m_ObjectHideFlags: 0
@@ -35549,6 +35262,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &565044313
 GameObject:
   m_ObjectHideFlags: 0
@@ -35702,6 +35416,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &566872364
 GameObject:
   m_ObjectHideFlags: 0
@@ -35748,6 +35463,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &567009411
 GameObject:
   m_ObjectHideFlags: 0
@@ -35805,6 +35521,7 @@ MonoBehaviour:
     - {fileID: 1627586783}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &567009413
 Transform:
   m_ObjectHideFlags: 0
@@ -36323,6 +36040,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &577795062
 Transform:
   m_ObjectHideFlags: 0
@@ -36630,6 +36348,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &582351785
 GameObject:
   m_ObjectHideFlags: 0
@@ -36915,6 +36634,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &585283659
 GameObject:
   m_ObjectHideFlags: 0
@@ -37017,6 +36737,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &586884084
 GameObject:
   m_ObjectHideFlags: 0
@@ -37288,6 +37009,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &593692534
 Transform:
   m_ObjectHideFlags: 0
@@ -37356,6 +37078,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &595653245
 GameObject:
   m_ObjectHideFlags: 0
@@ -38450,6 +38173,7 @@ MonoBehaviour:
     - {fileID: 726460999}
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &607273897
 GameObject:
   m_ObjectHideFlags: 0
@@ -38729,6 +38453,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &610697588
 Transform:
   m_ObjectHideFlags: 0
@@ -39756,6 +39481,7 @@ MonoBehaviour:
     - {fileID: 899400298}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &630445405
 Transform:
   m_ObjectHideFlags: 0
@@ -40684,6 +40410,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &647861843
 GameObject:
   m_ObjectHideFlags: 0
@@ -40869,6 +40596,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &649346918
 Transform:
   m_ObjectHideFlags: 0
@@ -41013,6 +40741,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &649941891
 Transform:
   m_ObjectHideFlags: 0
@@ -41074,6 +40803,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &650363531
 GameObject:
   m_ObjectHideFlags: 0
@@ -41223,6 +40953,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &650899503
 Transform:
   m_ObjectHideFlags: 0
@@ -41269,6 +41000,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &651713632
 Transform:
   m_ObjectHideFlags: 0
@@ -41593,6 +41325,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &655000817
 GameObject:
   m_ObjectHideFlags: 0
@@ -41827,6 +41560,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &655732908
 GameObject:
   m_ObjectHideFlags: 0
@@ -42377,6 +42111,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &664837279
 Transform:
   m_ObjectHideFlags: 0
@@ -42449,6 +42184,7 @@ MonoBehaviour:
     - {fileID: 1829507097}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &665754290
 Transform:
   m_ObjectHideFlags: 0
@@ -42612,6 +42348,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &669669405
 GameObject:
   m_ObjectHideFlags: 0
@@ -42665,114 +42402,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
---- !u!1 &671728786
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 671728790}
-  - component: {fileID: 671728789}
-  - component: {fileID: 671728788}
-  - component: {fileID: 671728787}
-  m_Layer: 9
-  m_Name: Vehicle (4)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &671728787
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 671728786}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11208af23a3aaaa4e9e9d41b790e2475, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CarAI
-  currentNode: {fileID: 0}
-  maxSpeed: 20
-  rotationSpeed: 10
-  brakeDistance: 2
-  sensorLength: 5
-  obstacleMask:
-    serializedVersion: 2
-    m_Bits: 512
-  widthBetweenRays: 1.5
-  heightOffset: 1.5
-  forwardOffset: 3
-  stuckTimeLimit: 30
-  minMoveDistance: 0.05
---- !u!54 &671728788
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 671728786}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 1
-  m_Constraints: 0
-  m_CollisionDetection: 1
---- !u!65 &671728789
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 671728786}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.6773975, y: 2.0007632, z: 5.740068}
-  m_Center: {x: -0.0033991337, y: 1.3859066, z: 7.206543e-18}
---- !u!4 &671728790
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 671728786}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -47.13, y: 0.25, z: -132.49}
-  m_LocalScale: {x: 1.3999999, y: 1.4, z: 1.3999999}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 323087383}
-  m_Father: {fileID: 689248760}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+  lastOccupiedTime: 0
 --- !u!1001 &675448100
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -43227,6 +42857,7 @@ MonoBehaviour:
     - {fileID: 1157313869}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &682002309
 GameObject:
   m_ObjectHideFlags: 0
@@ -43333,6 +42964,7 @@ MonoBehaviour:
     - {fileID: 529926163}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &682475986
 Transform:
   m_ObjectHideFlags: 0
@@ -43480,6 +43112,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &687169592
 Transform:
   m_ObjectHideFlags: 0
@@ -43541,6 +43174,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &688449303
 GameObject:
   m_ObjectHideFlags: 0
@@ -43643,6 +43277,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &689043015
 GameObject:
   m_ObjectHideFlags: 0
@@ -43707,7 +43342,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &689248760
 Transform:
   m_ObjectHideFlags: 0
@@ -43720,15 +43355,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 7354654569443707121}
-  - {fileID: 1925664575}
-  - {fileID: 2039979734}
-  - {fileID: 94078929}
-  - {fileID: 1026974923}
-  - {fileID: 671728790}
-  - {fileID: 440833022}
-  - {fileID: 712757451}
+  m_Children: []
   m_Father: {fileID: 1270986785}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &690369957
@@ -43784,6 +43411,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &692016015
 GameObject:
   m_ObjectHideFlags: 0
@@ -43960,6 +43588,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &692719706
 Transform:
   m_ObjectHideFlags: 0
@@ -44405,6 +44034,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &701540198
 Transform:
   m_ObjectHideFlags: 0
@@ -44955,114 +44585,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 712610415}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &712757447
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 712757451}
-  - component: {fileID: 712757450}
-  - component: {fileID: 712757449}
-  - component: {fileID: 712757448}
-  m_Layer: 9
-  m_Name: Vehicle (2)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &712757448
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 712757447}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11208af23a3aaaa4e9e9d41b790e2475, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CarAI
-  currentNode: {fileID: 0}
-  maxSpeed: 20
-  rotationSpeed: 10
-  brakeDistance: 2
-  sensorLength: 5
-  obstacleMask:
-    serializedVersion: 2
-    m_Bits: 512
-  widthBetweenRays: 1.5
-  heightOffset: 1.5
-  forwardOffset: 3
-  stuckTimeLimit: 30
-  minMoveDistance: 0.05
---- !u!54 &712757449
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 712757447}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 1
-  m_Constraints: 0
-  m_CollisionDetection: 1
---- !u!65 &712757450
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 712757447}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.6773975, y: 2.0007632, z: 5.740068}
-  m_Center: {x: -0.0033991337, y: 1.3859066, z: 7.206543e-18}
---- !u!4 &712757451
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 712757447}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -89.37, y: 0.25, z: -206.89}
-  m_LocalScale: {x: 1.3999999, y: 1.4, z: 1.3999999}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 331683532}
-  m_Father: {fileID: 689248760}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &713631537
 GameObject:
   m_ObjectHideFlags: 0
@@ -45728,6 +45250,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &722493776
 Transform:
   m_ObjectHideFlags: 0
@@ -46754,6 +46277,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &734910663
 GameObject:
   m_ObjectHideFlags: 0
@@ -47035,6 +46559,7 @@ MonoBehaviour:
     - {fileID: 575795821}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &740593692
 GameObject:
   m_ObjectHideFlags: 0
@@ -47804,6 +47329,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &755782560
 Transform:
   m_ObjectHideFlags: 0
@@ -48141,6 +47667,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &763019110
 GameObject:
   m_ObjectHideFlags: 0
@@ -48681,6 +48208,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &769615009
 GameObject:
   m_ObjectHideFlags: 0
@@ -48787,6 +48315,7 @@ MonoBehaviour:
     - {fileID: 356474981}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &771194212
 Transform:
   m_ObjectHideFlags: 0
@@ -48889,6 +48418,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &771891861
 Transform:
   m_ObjectHideFlags: 0
@@ -49920,6 +49450,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &789320578
 GameObject:
   m_ObjectHideFlags: 0
@@ -50161,6 +49692,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &793079170
 GameObject:
   m_ObjectHideFlags: 0
@@ -50199,6 +49731,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &793079172
 Transform:
   m_ObjectHideFlags: 0
@@ -50267,6 +49800,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1001 &794622628
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -51289,6 +50823,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &795987450
 Transform:
   m_ObjectHideFlags: 0
@@ -51746,6 +51281,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &805523674
 GameObject:
   m_ObjectHideFlags: 0
@@ -51942,6 +51478,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &806720171
 GameObject:
   m_ObjectHideFlags: 0
@@ -52168,6 +51705,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &810882934
 Transform:
   m_ObjectHideFlags: 0
@@ -52365,6 +51903,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &811708902
 Transform:
   m_ObjectHideFlags: 0
@@ -52763,6 +52302,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &826856841
 GameObject:
   m_ObjectHideFlags: 0
@@ -53084,6 +52624,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &830062581
 GameObject:
   m_ObjectHideFlags: 0
@@ -53284,6 +52825,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &837804318
 GameObject:
   m_ObjectHideFlags: 0
@@ -53450,6 +52992,7 @@ MonoBehaviour:
     - {fileID: 2041834762}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &840130362
 GameObject:
   m_ObjectHideFlags: 0
@@ -53594,6 +53137,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &848382804
 GameObject:
   m_ObjectHideFlags: 0
@@ -54028,6 +53572,7 @@ MonoBehaviour:
     - {fileID: 174668348}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &853819273
 Transform:
   m_ObjectHideFlags: 0
@@ -54138,6 +53683,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &857200257
 GameObject:
   m_ObjectHideFlags: 0
@@ -54191,6 +53737,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &857900958
 GameObject:
   m_ObjectHideFlags: 0
@@ -54244,6 +53791,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &858245556
 GameObject:
   m_ObjectHideFlags: 0
@@ -54538,6 +54086,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &866765355
 GameObject:
   m_ObjectHideFlags: 0
@@ -54784,6 +54333,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &869214364
 GameObject:
   m_ObjectHideFlags: 0
@@ -55056,6 +54606,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &873485645
 Transform:
   m_ObjectHideFlags: 0
@@ -55309,6 +54860,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &876693962
 GameObject:
   m_ObjectHideFlags: 0
@@ -55710,6 +55262,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &887286912
 GameObject:
   m_ObjectHideFlags: 0
@@ -55812,6 +55365,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &888684395
 GameObject:
   m_ObjectHideFlags: 0
@@ -56012,6 +55566,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &891140353
 GameObject:
   m_ObjectHideFlags: 0
@@ -56155,96 +55710,6 @@ MonoBehaviour:
   m_Center: {x: 0, y: 0, z: 0}
   m_Area: 1
   m_AffectedAgents: 00000000
---- !u!1 &894211290
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 894211291}
-  - component: {fileID: 894211293}
-  - component: {fileID: 894211292}
-  m_Layer: 0
-  m_Name: Mesh
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &894211291
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 894211290}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2039979734}
-  m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
---- !u!23 &894211292
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 894211290}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: fdb3852b228f54c49aed37d67f375b87, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &894211293
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 894211290}
-  m_Mesh: {fileID: 4300000, guid: e261dafcf1ed2f240b6d67bb7edd437e, type: 3}
 --- !u!1 &895222333
 GameObject:
   m_ObjectHideFlags: 0
@@ -56298,6 +55763,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &895226082
 GameObject:
   m_ObjectHideFlags: 0
@@ -56618,6 +56084,7 @@ MonoBehaviour:
     - {fileID: 254729710}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &901376018
 GameObject:
   m_ObjectHideFlags: 0
@@ -56818,6 +56285,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &903641233
 GameObject:
   m_ObjectHideFlags: 0
@@ -57157,6 +56625,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &906433643
 GameObject:
   m_ObjectHideFlags: 0
@@ -57537,6 +57006,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &912642338
 GameObject:
   m_ObjectHideFlags: 0
@@ -57590,6 +57060,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &912928057
 GameObject:
   m_ObjectHideFlags: 0
@@ -57681,6 +57152,7 @@ MonoBehaviour:
     - {fileID: 918942074}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &914307876
 Transform:
   m_ObjectHideFlags: 0
@@ -57890,6 +57362,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &916644065
 GameObject:
   m_ObjectHideFlags: 0
@@ -58624,6 +58097,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &926750249
 Transform:
   m_ObjectHideFlags: 0
@@ -59258,6 +58732,7 @@ MonoBehaviour:
     - {fileID: 1827019784}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &934423137
 Transform:
   m_ObjectHideFlags: 0
@@ -59533,6 +59008,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &939382077
 GameObject:
   m_ObjectHideFlags: 0
@@ -59966,6 +59442,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &946204700
 GameObject:
   m_ObjectHideFlags: 0
@@ -60019,6 +59496,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &946624516
 GameObject:
   m_ObjectHideFlags: 0
@@ -60411,6 +59889,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &952546899
 GameObject:
   m_ObjectHideFlags: 0
@@ -60668,6 +60147,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &955821549
 GameObject:
   m_ObjectHideFlags: 0
@@ -61059,6 +60539,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &963159958
 GameObject:
   m_ObjectHideFlags: 0
@@ -61112,6 +60593,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &968229124
 GameObject:
   m_ObjectHideFlags: 0
@@ -61263,6 +60745,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &971731674
 GameObject:
   m_ObjectHideFlags: 0
@@ -61365,6 +60848,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &972039551
 GameObject:
   m_ObjectHideFlags: 0
@@ -62203,6 +61687,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &992752459
 GameObject:
   m_ObjectHideFlags: 0
@@ -62305,6 +61790,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &995242345
 GameObject:
   m_ObjectHideFlags: 0
@@ -62441,6 +61927,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &996984182
 GameObject:
   m_ObjectHideFlags: 0
@@ -62690,6 +62177,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1002892870
 GameObject:
   m_ObjectHideFlags: 0
@@ -62736,6 +62224,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1003027731
 GameObject:
   m_ObjectHideFlags: 0
@@ -62937,6 +62426,7 @@ MonoBehaviour:
     - {fileID: 1140916239}
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1006080365
 GameObject:
   m_ObjectHideFlags: 0
@@ -62976,6 +62466,7 @@ MonoBehaviour:
     - {fileID: 1658929536}
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1006080367
 Transform:
   m_ObjectHideFlags: 0
@@ -63044,6 +62535,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1006858510
 GameObject:
   m_ObjectHideFlags: 0
@@ -63287,6 +62779,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1009612720
 GameObject:
   m_ObjectHideFlags: 0
@@ -63525,6 +63018,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1012878271
 GameObject:
   m_ObjectHideFlags: 0
@@ -63627,6 +63121,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1013625782
 GameObject:
   m_ObjectHideFlags: 0
@@ -63673,6 +63168,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1015321812
 GameObject:
   m_ObjectHideFlags: 0
@@ -63937,6 +63433,7 @@ MonoBehaviour:
     - {fileID: 83090841}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1019600444
 GameObject:
   m_ObjectHideFlags: 0
@@ -64039,6 +63536,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1022061641
 GameObject:
   m_ObjectHideFlags: 0
@@ -64406,114 +63904,6 @@ MonoBehaviour:
   isCrosswalk: 0
   waitTime: 0
   gizmoSize: 0.5
---- !u!1 &1026974919
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1026974923}
-  - component: {fileID: 1026974922}
-  - component: {fileID: 1026974921}
-  - component: {fileID: 1026974920}
-  m_Layer: 9
-  m_Name: Vehicle (3)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1026974920
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1026974919}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11208af23a3aaaa4e9e9d41b790e2475, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CarAI
-  currentNode: {fileID: 0}
-  maxSpeed: 20
-  rotationSpeed: 10
-  brakeDistance: 2
-  sensorLength: 5
-  obstacleMask:
-    serializedVersion: 2
-    m_Bits: 512
-  widthBetweenRays: 1.5
-  heightOffset: 1.5
-  forwardOffset: 3
-  stuckTimeLimit: 30
-  minMoveDistance: 0.05
---- !u!54 &1026974921
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1026974919}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 1
-  m_Constraints: 0
-  m_CollisionDetection: 1
---- !u!65 &1026974922
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1026974919}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.6773975, y: 2.0007632, z: 5.740068}
-  m_Center: {x: -0.0033991337, y: 1.3859066, z: 7.206543e-18}
---- !u!4 &1026974923
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1026974919}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -71.88, y: 0.25, z: -132.35}
-  m_LocalScale: {x: 1.3999999, y: 1.4, z: 1.3999999}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1740472431}
-  m_Father: {fileID: 689248760}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &1027582512
 GameObject:
   m_ObjectHideFlags: 0
@@ -64764,6 +64154,7 @@ MonoBehaviour:
     - {fileID: 550117010}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1028293672
 Transform:
   m_ObjectHideFlags: 0
@@ -65179,6 +64570,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1034204150
 GameObject:
   m_ObjectHideFlags: 0
@@ -65375,6 +64767,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1039295505
 GameObject:
   m_ObjectHideFlags: 0
@@ -66123,6 +65516,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1048578963
 GameObject:
   m_ObjectHideFlags: 0
@@ -67540,6 +66934,7 @@ MonoBehaviour:
     - {fileID: 506113612}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1064673041
 Transform:
   m_ObjectHideFlags: 0
@@ -68983,6 +68378,7 @@ MonoBehaviour:
     - {fileID: 485010369}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1085679744
 Transform:
   m_ObjectHideFlags: 0
@@ -69078,6 +68474,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1086818997
 Transform:
   m_ObjectHideFlags: 0
@@ -69244,6 +68641,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1087601853
 GameObject:
   m_ObjectHideFlags: 0
@@ -69918,6 +69316,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1094779447
 GameObject:
   m_ObjectHideFlags: 0
@@ -70285,6 +69684,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1104462288
 GameObject:
   m_ObjectHideFlags: 0
@@ -70542,6 +69942,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1108718278
 GameObject:
   m_ObjectHideFlags: 0
@@ -70979,6 +70380,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1118006717
 GameObject:
   m_ObjectHideFlags: 0
@@ -71741,6 +71143,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1127981200
 Transform:
   m_ObjectHideFlags: 0
@@ -72232,6 +71635,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1144922147
 GameObject:
   m_ObjectHideFlags: 0
@@ -72263,6 +71667,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1144922149
 Transform:
   m_ObjectHideFlags: 0
@@ -72512,6 +71917,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1149612920
 GameObject:
   m_ObjectHideFlags: 0
@@ -72595,6 +72001,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1150149104
 Transform:
   m_ObjectHideFlags: 0
@@ -72648,6 +72055,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1151820280
 Transform:
   m_ObjectHideFlags: 0
@@ -72716,6 +72124,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1152911508
 GameObject:
   m_ObjectHideFlags: 0
@@ -73396,6 +72805,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1164109344
 GameObject:
   m_ObjectHideFlags: 0
@@ -73623,6 +73033,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1166275753
 Transform:
   m_ObjectHideFlags: 0
@@ -73883,6 +73294,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1175313868
 GameObject:
   m_ObjectHideFlags: 0
@@ -74628,6 +74040,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1188074966
 GameObject:
   m_ObjectHideFlags: 0
@@ -74874,6 +74287,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1191039441
 GameObject:
   m_ObjectHideFlags: 0
@@ -74927,6 +74341,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1191586575
 GameObject:
   m_ObjectHideFlags: 0
@@ -75140,6 +74555,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1195022680
 GameObject:
   m_ObjectHideFlags: 0
@@ -75427,6 +74843,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1199214249
 GameObject:
   m_ObjectHideFlags: 0
@@ -75465,6 +74882,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1199214251
 Transform:
   m_ObjectHideFlags: 0
@@ -75885,6 +75303,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1205801371
 GameObject:
   m_ObjectHideFlags: 0
@@ -76115,6 +75534,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1208926504
 Transform:
   m_ObjectHideFlags: 0
@@ -76217,6 +75637,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1209286931
 Transform:
   m_ObjectHideFlags: 0
@@ -76671,6 +76092,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1216806754
 GameObject:
   m_ObjectHideFlags: 0
@@ -76751,6 +76173,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1217072593
 Transform:
   m_ObjectHideFlags: 0
@@ -76955,6 +76378,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1220405229
 GameObject:
   m_ObjectHideFlags: 0
@@ -77243,6 +76667,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1227895909
 GameObject:
   m_ObjectHideFlags: 0
@@ -77296,6 +76721,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1228134081
 GameObject:
   m_ObjectHideFlags: 0
@@ -77400,6 +76826,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1230113150
 GameObject:
   m_ObjectHideFlags: 0
@@ -79161,6 +78588,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1260579197
 Transform:
   m_ObjectHideFlags: 0
@@ -79425,6 +78853,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1265256138
 GameObject:
   m_ObjectHideFlags: 0
@@ -79722,6 +79151,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1269387529
 GameObject:
   m_ObjectHideFlags: 0
@@ -79849,6 +79279,7 @@ Transform:
   - {fileID: 1478931673}
   - {fileID: 1807523481}
   - {fileID: 689248760}
+  - {fileID: 1608175749}
   m_Father: {fileID: 531661829}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1271504116
@@ -79905,6 +79336,7 @@ MonoBehaviour:
     - {fileID: 141582700}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1271802960
 GameObject:
   m_ObjectHideFlags: 0
@@ -80040,96 +79472,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControlNodes
   gizmoSize: 0.4
---- !u!1 &1272204789
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1272204790}
-  - component: {fileID: 1272204792}
-  - component: {fileID: 1272204791}
-  m_Layer: 0
-  m_Name: Mesh
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1272204790
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1272204789}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1925664575}
-  m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
---- !u!23 &1272204791
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1272204789}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: fdb3852b228f54c49aed37d67f375b87, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1272204792
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1272204789}
-  m_Mesh: {fileID: 4300000, guid: e261dafcf1ed2f240b6d67bb7edd437e, type: 3}
 --- !u!1 &1272648634
 GameObject:
   m_ObjectHideFlags: 0
@@ -80285,6 +79627,7 @@ MonoBehaviour:
     - {fileID: 253750342}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1273242942
 Transform:
   m_ObjectHideFlags: 0
@@ -80783,6 +80126,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1281126695
 GameObject:
   m_ObjectHideFlags: 0
@@ -81155,6 +80499,7 @@ MonoBehaviour:
     - {fileID: 1078342221}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1283243075
 Transform:
   m_ObjectHideFlags: 0
@@ -81310,6 +80655,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1287090626
 GameObject:
   m_ObjectHideFlags: 0
@@ -81555,6 +80901,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1290457410
 GameObject:
   m_ObjectHideFlags: 0
@@ -81593,6 +80940,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1290457412
 Transform:
   m_ObjectHideFlags: 0
@@ -82091,6 +81439,7 @@ MonoBehaviour:
     - {fileID: 1542871916}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1297398401
 Transform:
   m_ObjectHideFlags: 0
@@ -82144,6 +81493,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1297582193
 Transform:
   m_ObjectHideFlags: 0
@@ -82744,6 +82094,7 @@ MonoBehaviour:
     - {fileID: 1035357569}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1309063247
 Transform:
   m_ObjectHideFlags: 0
@@ -84756,6 +84107,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1343605449
 Transform:
   m_ObjectHideFlags: 0
@@ -84888,6 +84240,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1345737639
 GameObject:
   m_ObjectHideFlags: 0
@@ -85130,6 +84483,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1348631995
 GameObject:
   m_ObjectHideFlags: 0
@@ -85231,6 +84585,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1351656472
 GameObject:
   m_ObjectHideFlags: 0
@@ -85425,6 +84780,7 @@ MonoBehaviour:
     - {fileID: 1205801372}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1352899291
 Transform:
   m_ObjectHideFlags: 0
@@ -85603,6 +84959,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1359388110
 Transform:
   m_ObjectHideFlags: 0
@@ -85960,6 +85317,7 @@ MonoBehaviour:
     - {fileID: 1901522796}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1366749183
 GameObject:
   m_ObjectHideFlags: 0
@@ -86120,6 +85478,7 @@ MonoBehaviour:
     - {fileID: 2113887306}
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1369819336
 GameObject:
   m_ObjectHideFlags: 0
@@ -86271,6 +85630,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1373604238
 GameObject:
   m_ObjectHideFlags: 0
@@ -86581,6 +85941,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1380757941
 GameObject:
   m_ObjectHideFlags: 0
@@ -86634,6 +85995,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1382311453
 GameObject:
   m_ObjectHideFlags: 0
@@ -86672,6 +86034,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1382311455
 Transform:
   m_ObjectHideFlags: 0
@@ -86936,6 +86299,7 @@ MonoBehaviour:
     - {fileID: 2058030746}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1385075289
 Transform:
   m_ObjectHideFlags: 0
@@ -87098,6 +86462,7 @@ MonoBehaviour:
     - {fileID: 821765838}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1386889788
 Transform:
   m_ObjectHideFlags: 0
@@ -87215,6 +86580,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1389922039
 GameObject:
   m_ObjectHideFlags: 0
@@ -88086,6 +87452,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1406913435
 Transform:
   m_ObjectHideFlags: 0
@@ -88358,6 +87725,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1411855432
 Transform:
   m_ObjectHideFlags: 0
@@ -88708,6 +88076,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1416607190
 GameObject:
   m_ObjectHideFlags: 0
@@ -88765,6 +88134,7 @@ MonoBehaviour:
     - {fileID: 1760724403}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1416607192
 Transform:
   m_ObjectHideFlags: 0
@@ -88976,6 +88346,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1420992493
 GameObject:
   m_ObjectHideFlags: 0
@@ -89021,96 +88392,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControlNodes
   gizmoSize: 0.4
---- !u!1 &1421177414
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1421177415}
-  - component: {fileID: 1421177417}
-  - component: {fileID: 1421177416}
-  m_Layer: 0
-  m_Name: Mesh
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1421177415
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1421177414}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 94078929}
-  m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
---- !u!23 &1421177416
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1421177414}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: fdb3852b228f54c49aed37d67f375b87, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1421177417
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1421177414}
-  m_Mesh: {fileID: 4300000, guid: e261dafcf1ed2f240b6d67bb7edd437e, type: 3}
 --- !u!1 &1421448183
 GameObject:
   m_ObjectHideFlags: 0
@@ -89243,6 +88524,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1426966689
 Transform:
   m_ObjectHideFlags: 0
@@ -89536,6 +88818,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1431323168
 GameObject:
   m_ObjectHideFlags: 0
@@ -89973,6 +89256,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1438497476
 GameObject:
   m_ObjectHideFlags: 0
@@ -90248,6 +89532,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1443870849
 Transform:
   m_ObjectHideFlags: 0
@@ -90708,6 +89993,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1450172122
 GameObject:
   m_ObjectHideFlags: 0
@@ -91048,6 +90334,7 @@ MonoBehaviour:
     - {fileID: 1781829399}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1456145248
 Transform:
   m_ObjectHideFlags: 0
@@ -91109,6 +90396,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1457227579
 GameObject:
   m_ObjectHideFlags: 0
@@ -91201,6 +90489,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1457925922
 Transform:
   m_ObjectHideFlags: 0
@@ -91654,6 +90943,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1001 &1463012002
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -92057,6 +91347,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1466915149
 GameObject:
   m_ObjectHideFlags: 0
@@ -92105,6 +91396,7 @@ MonoBehaviour:
     - {fileID: 2014836112}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1466915151
 Transform:
   m_ObjectHideFlags: 0
@@ -92173,6 +91465,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1468296189
 GameObject:
   m_ObjectHideFlags: 0
@@ -92452,6 +91745,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1472001164
 Transform:
   m_ObjectHideFlags: 0
@@ -92989,6 +92283,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1480525560
 GameObject:
   m_ObjectHideFlags: 0
@@ -93042,6 +92337,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1482132099
 GameObject:
   m_ObjectHideFlags: 0
@@ -93080,6 +92376,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1482132101
 Transform:
   m_ObjectHideFlags: 0
@@ -93148,6 +92445,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1483828163
 GameObject:
   m_ObjectHideFlags: 0
@@ -93478,6 +92776,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1489585097
 GameObject:
   m_ObjectHideFlags: 0
@@ -93629,6 +92928,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1494463134
 GameObject:
   m_ObjectHideFlags: 0
@@ -93821,6 +93121,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1496103325
 Transform:
   m_ObjectHideFlags: 0
@@ -94032,6 +93333,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1499060687
 GameObject:
   m_ObjectHideFlags: 0
@@ -94429,6 +93731,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1506405305
 Transform:
   m_ObjectHideFlags: 0
@@ -94695,6 +93998,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1511743296
 GameObject:
   m_ObjectHideFlags: 0
@@ -94921,6 +94225,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1514367948
 Transform:
   m_ObjectHideFlags: 0
@@ -95669,6 +94974,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1531916480
 GameObject:
   m_ObjectHideFlags: 0
@@ -95722,6 +95028,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1533481654
 GameObject:
   m_ObjectHideFlags: 0
@@ -95814,6 +95121,7 @@ MonoBehaviour:
     - {fileID: 350283326}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1536784646
 Transform:
   m_ObjectHideFlags: 0
@@ -96187,6 +95495,7 @@ MonoBehaviour:
     - {fileID: 511581399}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1542594060
 GameObject:
   m_ObjectHideFlags: 0
@@ -96249,6 +95558,7 @@ MonoBehaviour:
     - {fileID: 726611467}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1542869227
 GameObject:
   m_ObjectHideFlags: 0
@@ -96478,96 +95788,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1543388618}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1543559741
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1543559742}
-  - component: {fileID: 1543559744}
-  - component: {fileID: 1543559743}
-  m_Layer: 0
-  m_Name: Mesh
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1543559742
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1543559741}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 440833022}
-  m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
---- !u!23 &1543559743
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1543559741}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: fdb3852b228f54c49aed37d67f375b87, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1543559744
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1543559741}
-  m_Mesh: {fileID: 4300000, guid: e261dafcf1ed2f240b6d67bb7edd437e, type: 3}
 --- !u!1 &1543635776
 GameObject:
   m_ObjectHideFlags: 0
@@ -96670,6 +95890,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1545340186
 GameObject:
   m_ObjectHideFlags: 0
@@ -96891,6 +96112,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1547892527
 Transform:
   m_ObjectHideFlags: 0
@@ -97110,6 +96332,7 @@ MonoBehaviour:
     - {fileID: 1081356342}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1552507567
 Transform:
   m_ObjectHideFlags: 0
@@ -97179,6 +96402,7 @@ MonoBehaviour:
     - {fileID: 1934708527}
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1554462760
 GameObject:
   m_ObjectHideFlags: 0
@@ -97599,6 +96823,7 @@ MonoBehaviour:
     - {fileID: 2124127376}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1557850323
 Transform:
   m_ObjectHideFlags: 0
@@ -97716,6 +96941,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1561157327
 GameObject:
   m_ObjectHideFlags: 0
@@ -97908,6 +97134,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1563344446
 GameObject:
   m_ObjectHideFlags: 0
@@ -97961,6 +97188,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1564030357
 GameObject:
   m_ObjectHideFlags: 0
@@ -98090,6 +97318,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1567657387
 Transform:
   m_ObjectHideFlags: 0
@@ -98256,6 +97485,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1572703617
 GameObject:
   m_ObjectHideFlags: 0
@@ -98287,6 +97517,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1572703619
 Transform:
   m_ObjectHideFlags: 0
@@ -99066,6 +98297,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1584781788
 GameObject:
   m_ObjectHideFlags: 0
@@ -99436,6 +98668,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1588371935
 GameObject:
   m_ObjectHideFlags: 0
@@ -99538,6 +98771,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1590315508
 GameObject:
   m_ObjectHideFlags: 0
@@ -99735,6 +98969,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1593638886
 GameObject:
   m_ObjectHideFlags: 0
@@ -100677,6 +99912,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1604951460
 GameObject:
   m_ObjectHideFlags: 0
@@ -100914,7 +100150,8 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
---- !u!1 &1607974645
+  lastOccupiedTime: 0
+--- !u!1 &1608175748
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -100922,88 +100159,71 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1607974646}
-  - component: {fileID: 1607974648}
-  - component: {fileID: 1607974647}
+  - component: {fileID: 1608175749}
+  - component: {fileID: 1608175750}
   m_Layer: 0
-  m_Name: Mesh
+  m_Name: CarSpawnManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1607974646
+--- !u!4 &1608175749
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1607974645}
+  m_GameObject: {fileID: 1608175748}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -1, z: 0, w: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 7354654569443707121}
-  m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
---- !u!23 &1607974647
-MeshRenderer:
+  m_Father: {fileID: 1270986785}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1608175750
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1607974645}
+  m_GameObject: {fileID: 1608175748}
   m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: fdb3852b228f54c49aed37d67f375b87, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1607974648
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1607974645}
-  m_Mesh: {fileID: 4300000, guid: e261dafcf1ed2f240b6d67bb7edd437e, type: 3}
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5a072f153545f147a22d88a4243e4fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CarSpawnManager
+  carPrefabs:
+  - {fileID: 4340338379881265540, guid: b97105128dd1fb04282e283a958ff961, type: 3}
+  - {fileID: 4340338379881265540, guid: 41f1249a3669d304db6df92eec329bbf, type: 3}
+  - {fileID: 4340338379881265540, guid: 093cd8a9e8d7bbc43bf5d65553912433, type: 3}
+  - {fileID: 4340338379881265540, guid: 7c7df3653f8d6d14f98a45b1b70b9c8d, type: 3}
+  - {fileID: 4340338379881265540, guid: 2fe9489885b39754d91a43f2df4534b4, type: 3}
+  - {fileID: 4340338379881265540, guid: 5dad71806db377a4bbf04545efde57a3, type: 3}
+  - {fileID: 4340338379881265540, guid: ed595fea804c5cd4286e3bbf2d25bc9d, type: 3}
+  - {fileID: 4340338379881265540, guid: e5827198544a95f4682f08b1fba0c78d, type: 3}
+  - {fileID: 4340338379881265540, guid: ccfd8eebfcbd6fd48addd4df8e7ae23e, type: 3}
+  - {fileID: 4340338379881265540, guid: ae4fe770b25ff6a428cc934a9ccd517f, type: 3}
+  spawnNodeParents:
+  - {fileID: 786725344}
+  - {fileID: 1033468996}
+  - {fileID: 1556482955}
+  - {fileID: 1929087943}
+  - {fileID: 1061863468}
+  - {fileID: 452346054}
+  - {fileID: 150920502}
+  - {fileID: 1346508342}
+  - {fileID: 666246614}
+  - {fileID: 2135003709}
+  minCars: 40
+  maxCars: 60
+  minDistanceFromCars: 10
+  nodeCooldown: 3
+  spawnAttempts: 10
+  spawnCheckInterval: 1
+  carsParent: {fileID: 689248760}
 --- !u!1 &1608513967
 GameObject:
   m_ObjectHideFlags: 0
@@ -101399,6 +100619,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1611185935
 Transform:
   m_ObjectHideFlags: 0
@@ -101558,6 +100779,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1615797344
 GameObject:
   m_ObjectHideFlags: 0
@@ -101947,6 +101169,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1619112840
 GameObject:
   m_ObjectHideFlags: 0
@@ -102095,6 +101318,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1620283205
 GameObject:
   m_ObjectHideFlags: 0
@@ -102232,6 +101456,7 @@ MonoBehaviour:
     - {fileID: 805523675}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1622236914
 Transform:
   m_ObjectHideFlags: 0
@@ -102734,6 +101959,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1633999889
 GameObject:
   m_ObjectHideFlags: 0
@@ -103336,6 +102562,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1644452647
 GameObject:
   m_ObjectHideFlags: 0
@@ -104359,6 +103586,7 @@ MonoBehaviour:
     - {fileID: 1926307353}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1658140017
 Transform:
   m_ObjectHideFlags: 0
@@ -104555,6 +103783,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1660094099
 Transform:
   m_ObjectHideFlags: 0
@@ -105114,6 +104343,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1665761119
 GameObject:
   m_ObjectHideFlags: 0
@@ -105457,6 +104687,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1676288000
 GameObject:
   m_ObjectHideFlags: 0
@@ -105868,6 +105099,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1684168621
 GameObject:
   m_ObjectHideFlags: 0
@@ -105959,6 +105191,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1686041570
 GameObject:
   m_ObjectHideFlags: 0
@@ -106152,6 +105385,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1689487371
 GameObject:
   m_ObjectHideFlags: 0
@@ -107201,6 +106435,7 @@ MonoBehaviour:
     - {fileID: 1961218487}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1705549099
 Transform:
   m_ObjectHideFlags: 0
@@ -107447,6 +106682,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1709769620
 Transform:
   m_ObjectHideFlags: 0
@@ -107515,6 +106751,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1710738918
 GameObject:
   m_ObjectHideFlags: 0
@@ -107602,6 +106839,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1711657885
 Transform:
   m_ObjectHideFlags: 0
@@ -108183,6 +107421,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1719918409
 Transform:
   m_ObjectHideFlags: 0
@@ -108349,6 +107588,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1724211735
 GameObject:
   m_ObjectHideFlags: 0
@@ -108485,6 +107725,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1727719727
 GameObject:
   m_ObjectHideFlags: 0
@@ -108870,6 +108111,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1735927302
 GameObject:
   m_ObjectHideFlags: 0
@@ -109051,6 +108293,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1739682880
 GameObject:
   m_ObjectHideFlags: 0
@@ -109100,96 +108343,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1441966914}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1740472430
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1740472431}
-  - component: {fileID: 1740472433}
-  - component: {fileID: 1740472432}
-  m_Layer: 0
-  m_Name: Mesh
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1740472431
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1740472430}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1026974923}
-  m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
---- !u!23 &1740472432
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1740472430}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: fdb3852b228f54c49aed37d67f375b87, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1740472433
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1740472430}
-  m_Mesh: {fileID: 4300000, guid: e261dafcf1ed2f240b6d67bb7edd437e, type: 3}
 --- !u!1001 &1741126533
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -109298,6 +108451,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1741565006
 GameObject:
   m_ObjectHideFlags: 0
@@ -109442,6 +108596,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1744612775
 GameObject:
   m_ObjectHideFlags: 0
@@ -109970,6 +109125,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1749616784
 GameObject:
   m_ObjectHideFlags: 0
@@ -110249,6 +109405,7 @@ MonoBehaviour:
     - {fileID: 346413284}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1754700394
 Transform:
   m_ObjectHideFlags: 0
@@ -110417,6 +109574,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1757552088
 GameObject:
   m_ObjectHideFlags: 0
@@ -110521,6 +109679,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1758191482
 GameObject:
   m_ObjectHideFlags: 0
@@ -110832,6 +109991,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1762195212
 GameObject:
   m_ObjectHideFlags: 0
@@ -111032,6 +110192,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1764799750
 GameObject:
   m_ObjectHideFlags: 0
@@ -111341,6 +110502,7 @@ MonoBehaviour:
     - {fileID: 368525103}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1769436824
 GameObject:
   m_ObjectHideFlags: 0
@@ -111394,6 +110556,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1770286873
 GameObject:
   m_ObjectHideFlags: 0
@@ -111620,6 +110783,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1772344504
 Transform:
   m_ObjectHideFlags: 0
@@ -111933,6 +111097,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1776241147
 GameObject:
   m_ObjectHideFlags: 0
@@ -112031,6 +111196,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1777021399
 GameObject:
   m_ObjectHideFlags: 0
@@ -112077,6 +111243,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1778123106
 GameObject:
   m_ObjectHideFlags: 0
@@ -112272,6 +111439,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1781543040
 GameObject:
   m_ObjectHideFlags: 0
@@ -112491,6 +111659,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1786167356
 Transform:
   m_ObjectHideFlags: 0
@@ -112705,6 +111874,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1787363371
 GameObject:
   m_ObjectHideFlags: 0
@@ -112887,6 +112057,7 @@ MonoBehaviour:
     - {fileID: 280079936}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1791656467
 Transform:
   m_ObjectHideFlags: 0
@@ -112955,6 +112126,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1793469903
 GameObject:
   m_ObjectHideFlags: 0
@@ -113008,6 +112180,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1795247592
 GameObject:
   m_ObjectHideFlags: 0
@@ -113541,6 +112714,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1799264549
 Transform:
   m_ObjectHideFlags: 0
@@ -113636,6 +112810,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1802408406
 Transform:
   m_ObjectHideFlags: 0
@@ -113704,6 +112879,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1803454029
 GameObject:
   m_ObjectHideFlags: 0
@@ -113791,6 +112967,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1803744023
 Transform:
   m_ObjectHideFlags: 0
@@ -114376,6 +113553,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1812819349
 GameObject:
   m_ObjectHideFlags: 0
@@ -114653,6 +113831,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1818118016
 GameObject:
   m_ObjectHideFlags: 0
@@ -114759,6 +113938,7 @@ MonoBehaviour:
     - {fileID: 1964350897}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1818218359
 Transform:
   m_ObjectHideFlags: 0
@@ -114862,6 +114042,7 @@ MonoBehaviour:
     - {fileID: 8508063}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1818645757
 Transform:
   m_ObjectHideFlags: 0
@@ -115351,6 +114532,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1001 &1834544111
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -115658,6 +114840,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1839092244
 GameObject:
   m_ObjectHideFlags: 0
@@ -115779,6 +114962,7 @@ MonoBehaviour:
     - {fileID: 346823649}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1001 &1840457901
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -116317,6 +115501,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1852520350
 GameObject:
   m_ObjectHideFlags: 0
@@ -116859,6 +116044,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1864669553
 GameObject:
   m_ObjectHideFlags: 0
@@ -116931,6 +116117,7 @@ MonoBehaviour:
     - {fileID: 796119043}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1865585443
 GameObject:
   m_ObjectHideFlags: 0
@@ -117018,6 +116205,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1866053217
 Transform:
   m_ObjectHideFlags: 0
@@ -117229,6 +116417,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1873695038
 GameObject:
   m_ObjectHideFlags: 0
@@ -117467,6 +116656,7 @@ MonoBehaviour:
     - {fileID: 351637407}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1876500893
 Transform:
   m_ObjectHideFlags: 0
@@ -117815,6 +117005,7 @@ MonoBehaviour:
     - {fileID: 1842876775}
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1884509992
 Transform:
   m_ObjectHideFlags: 0
@@ -118026,6 +117217,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1886620246
 GameObject:
   m_ObjectHideFlags: 0
@@ -118845,6 +118037,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1898156877
 Transform:
   m_ObjectHideFlags: 0
@@ -118959,6 +118152,7 @@ MonoBehaviour:
     - {fileID: 1796527966}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1900577123
 GameObject:
   m_ObjectHideFlags: 0
@@ -119111,6 +118305,7 @@ MonoBehaviour:
     - {fileID: 895400910}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1901137725
 GameObject:
   m_ObjectHideFlags: 0
@@ -119149,6 +118344,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1901137727
 Transform:
   m_ObjectHideFlags: 0
@@ -119210,6 +118406,7 @@ MonoBehaviour:
     - {fileID: 794647207}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1901261909
 Transform:
   m_ObjectHideFlags: 0
@@ -119726,6 +118923,7 @@ MonoBehaviour:
     - {fileID: 1179135031}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1909064567
 Transform:
   m_ObjectHideFlags: 0
@@ -120223,6 +119421,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1914899320
 GameObject:
   m_ObjectHideFlags: 0
@@ -120325,6 +119524,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1915741152
 GameObject:
   m_ObjectHideFlags: 0
@@ -120431,6 +119631,7 @@ MonoBehaviour:
     - {fileID: 433328317}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1916740403
 Transform:
   m_ObjectHideFlags: 0
@@ -120495,6 +119696,7 @@ MonoBehaviour:
     - {fileID: 766524200}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1916896752
 Transform:
   m_ObjectHideFlags: 0
@@ -121038,114 +120240,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 5, y: 5, z: 14}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!1 &1925664571
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1925664575}
-  - component: {fileID: 1925664574}
-  - component: {fileID: 1925664573}
-  - component: {fileID: 1925664572}
-  m_Layer: 9
-  m_Name: Vehicle (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1925664572
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1925664571}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11208af23a3aaaa4e9e9d41b790e2475, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CarAI
-  currentNode: {fileID: 0}
-  maxSpeed: 20
-  rotationSpeed: 10
-  brakeDistance: 2
-  sensorLength: 5
-  obstacleMask:
-    serializedVersion: 2
-    m_Bits: 512
-  widthBetweenRays: 1.5
-  heightOffset: 1.5
-  forwardOffset: 3
-  stuckTimeLimit: 30
-  minMoveDistance: 0.05
---- !u!54 &1925664573
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1925664571}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 1
-  m_Constraints: 0
-  m_CollisionDetection: 1
---- !u!65 &1925664574
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1925664571}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.6773975, y: 2.0007632, z: 5.740068}
-  m_Center: {x: -0.0033991337, y: 1.3859066, z: 7.206543e-18}
---- !u!4 &1925664575
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1925664571}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -117.64, y: 0.25, z: -136.35}
-  m_LocalScale: {x: 1.3999999, y: 1.4, z: 1.3999999}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1272204790}
-  m_Father: {fileID: 689248760}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &1926307352
 GameObject:
   m_ObjectHideFlags: 0
@@ -121286,6 +120380,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1928118047
 GameObject:
   m_ObjectHideFlags: 0
@@ -121952,6 +121047,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1936910995
 GameObject:
   m_ObjectHideFlags: 0
@@ -122001,6 +121097,7 @@ MonoBehaviour:
     - {fileID: 715058914}
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1936910997
 Transform:
   m_ObjectHideFlags: 0
@@ -122069,6 +121166,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1938789058
 GameObject:
   m_ObjectHideFlags: 0
@@ -122658,6 +121756,7 @@ MonoBehaviour:
     - {fileID: 930484111}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1947402371
 GameObject:
   m_ObjectHideFlags: 0
@@ -123164,6 +122263,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1956204220
 GameObject:
   m_ObjectHideFlags: 0
@@ -123217,6 +122317,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1956790191
 GameObject:
   m_ObjectHideFlags: 0
@@ -123378,6 +122479,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1960585155
 GameObject:
   m_ObjectHideFlags: 0
@@ -123574,6 +122676,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1964185557
 GameObject:
   m_ObjectHideFlags: 0
@@ -124261,6 +123364,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1971862355
 GameObject:
   m_ObjectHideFlags: 0
@@ -124605,6 +123709,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1976124223
 GameObject:
   m_ObjectHideFlags: 0
@@ -124818,6 +123923,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1978209497
 Transform:
   m_ObjectHideFlags: 0
@@ -124928,6 +124034,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1981391983
 GameObject:
   m_ObjectHideFlags: 0
@@ -125524,6 +124631,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1993024302
 Transform:
   m_ObjectHideFlags: 0
@@ -125879,6 +124987,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &1997468968
 GameObject:
   m_ObjectHideFlags: 0
@@ -125966,6 +125075,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &1997578273
 Transform:
   m_ObjectHideFlags: 0
@@ -126194,6 +125304,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2004989370
 GameObject:
   m_ObjectHideFlags: 0
@@ -126285,6 +125396,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2006754551
 GameObject:
   m_ObjectHideFlags: 0
@@ -126935,6 +126047,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2015920309
 GameObject:
   m_ObjectHideFlags: 0
@@ -127037,6 +126150,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2016680797
 GameObject:
   m_ObjectHideFlags: 0
@@ -127165,6 +126279,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &2017675810
 Transform:
   m_ObjectHideFlags: 0
@@ -127323,6 +126438,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2019694459
 GameObject:
   m_ObjectHideFlags: 0
@@ -127798,6 +126914,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2026370315
 GameObject:
   m_ObjectHideFlags: 0
@@ -127998,6 +127115,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2030533219
 GameObject:
   m_ObjectHideFlags: 0
@@ -128100,6 +127218,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2032144496
 GameObject:
   m_ObjectHideFlags: 0
@@ -128244,6 +127363,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2034384647
 GameObject:
   m_ObjectHideFlags: 0
@@ -128471,6 +127591,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &2039889178
 Transform:
   m_ObjectHideFlags: 0
@@ -128548,114 +127669,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 6ba46939937005546ac9609fee2d79b3, type: 3}
   m_PrefabInstance: {fileID: 2039900010}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &2039979730
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2039979734}
-  - component: {fileID: 2039979733}
-  - component: {fileID: 2039979732}
-  - component: {fileID: 2039979731}
-  m_Layer: 9
-  m_Name: Vehicle (6)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &2039979731
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2039979730}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11208af23a3aaaa4e9e9d41b790e2475, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CarAI
-  currentNode: {fileID: 0}
-  maxSpeed: 20
-  rotationSpeed: 10
-  brakeDistance: 2
-  sensorLength: 5
-  obstacleMask:
-    serializedVersion: 2
-    m_Bits: 512
-  widthBetweenRays: 1.5
-  heightOffset: 1.5
-  forwardOffset: 3
-  stuckTimeLimit: 30
-  minMoveDistance: 0.05
---- !u!54 &2039979732
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2039979730}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 1
-  m_Constraints: 0
-  m_CollisionDetection: 1
---- !u!65 &2039979733
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2039979730}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.6773975, y: 2.0007632, z: 5.740068}
-  m_Center: {x: -0.0033991337, y: 1.3859066, z: 7.206543e-18}
---- !u!4 &2039979734
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2039979730}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -89.38, y: 0.25, z: -153.82}
-  m_LocalScale: {x: 1.3999999, y: 1.4, z: 1.3999999}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 894211291}
-  m_Father: {fileID: 689248760}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &2041732930
 GameObject:
   m_ObjectHideFlags: 0
@@ -128848,6 +127861,7 @@ MonoBehaviour:
     - {fileID: 1249603958}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &2042860093
 Transform:
   m_ObjectHideFlags: 0
@@ -128984,6 +127998,7 @@ MonoBehaviour:
     - {fileID: 1832288697}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2044078398
 GameObject:
   m_ObjectHideFlags: 0
@@ -129037,6 +128052,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2045020105
 GameObject:
   m_ObjectHideFlags: 0
@@ -129239,6 +128255,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2056313557
 GameObject:
   m_ObjectHideFlags: 0
@@ -129599,6 +128616,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &2059859420
 Transform:
   m_ObjectHideFlags: 0
@@ -129668,6 +128686,7 @@ MonoBehaviour:
     - {fileID: 1323113516}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2061655128
 GameObject:
   m_ObjectHideFlags: 0
@@ -129868,6 +128887,7 @@ MonoBehaviour:
     - {fileID: 424516086}
     turnType: 1
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &2067239198
 Transform:
   m_ObjectHideFlags: 0
@@ -130430,6 +129450,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2077603370
 GameObject:
   m_ObjectHideFlags: 0
@@ -130927,6 +129948,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &2082855476
 Transform:
   m_ObjectHideFlags: 0
@@ -131341,6 +130363,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2091657141
 GameObject:
   m_ObjectHideFlags: 0
@@ -132220,6 +131243,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2111085058
 GameObject:
   m_ObjectHideFlags: 0
@@ -132917,6 +131941,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2121804732
 GameObject:
   m_ObjectHideFlags: 0
@@ -133257,6 +132282,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2126900281
 GameObject:
   m_ObjectHideFlags: 0
@@ -133801,6 +132827,7 @@ MonoBehaviour:
     - {fileID: 1304271377}
     turnType: 2
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2135003708
 GameObject:
   m_ObjectHideFlags: 0
@@ -134716,6 +133743,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RoadNode
   connections: []
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!1 &2141657761
 GameObject:
   m_ObjectHideFlags: 0
@@ -134898,6 +133926,7 @@ MonoBehaviour:
     controlPoints: []
     turnType: 0
   gizmoSize: 0.4
+  lastOccupiedTime: 0
 --- !u!4 &2142968119
 Transform:
   m_ObjectHideFlags: 0
@@ -136826,7 +135855,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   maxHealth: 100
-  deathPanel: {fileID: 0}
+  deathPanel: {fileID: 1097296039}
   criticalThreshold: 25
   flashSpeed: 4
   healthSlider: {fileID: 102363026}
@@ -137629,114 +136658,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2184281135764840604}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &7354654569443546321
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 7354654569443707121}
-  - component: {fileID: 7354654569443707123}
-  - component: {fileID: 7354654569443707122}
-  - component: {fileID: 7354654569443707124}
-  m_Layer: 9
-  m_Name: Vehicle
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &7354654569443707121
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7354654569443546321}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -159.73, y: 0.25, z: -136.28}
-  m_LocalScale: {x: 1.3999999, y: 1.4, z: 1.3999999}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1607974646}
-  m_Father: {fileID: 689248760}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
---- !u!54 &7354654569443707122
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7354654569443546321}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 1
-  m_Constraints: 0
-  m_CollisionDetection: 1
---- !u!65 &7354654569443707123
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7354654569443546321}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.6773975, y: 2.0007632, z: 5.740068}
-  m_Center: {x: -0.0033991337, y: 1.3859066, z: 7.206543e-18}
---- !u!114 &7354654569443707124
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7354654569443546321}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11208af23a3aaaa4e9e9d41b790e2475, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CarAI
-  currentNode: {fileID: 0}
-  maxSpeed: 20
-  rotationSpeed: 10
-  brakeDistance: 2
-  sensorLength: 5
-  obstacleMask:
-    serializedVersion: 2
-    m_Bits: 512
-  widthBetweenRays: 1.5
-  heightOffset: 1.5
-  forwardOffset: 3
-  stuckTimeLimit: 30
-  minMoveDistance: 0.05
 --- !u!4 &7358436159325461058
 Transform:
   m_ObjectHideFlags: 0

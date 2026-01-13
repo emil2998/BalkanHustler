@@ -9,6 +9,7 @@ public class CarAI : MonoBehaviour
     public float rotationSpeed = 8f;
     private float currentSpeed;
     public float brakeDistance = 2f;   // distance at which to start slowing
+    public bool IsBraking { get; private set; }
 
     Rigidbody rb;
 
@@ -16,6 +17,7 @@ public class CarAI : MonoBehaviour
     float t;
 
     List<Vector3> splinePoints = new();
+    public float CurrentSpeed => currentSpeed;
 
 
     [Header("Sensors")]
@@ -91,7 +93,7 @@ public class CarAI : MonoBehaviour
         }
 
 
-
+        float prevSpeed = currentSpeed;
         // Smooth braking
         if (shouldStop)
         {
@@ -103,7 +105,7 @@ public class CarAI : MonoBehaviour
 
             currentSpeed = Mathf.Lerp(currentSpeed, targetSpeed, 0.05f);
         }
-
+        IsBraking = currentSpeed < prevSpeed - 0.01f;
 
         t += Time.fixedDeltaTime * currentSpeed / GetCurrentLength();
         t = Mathf.Clamp01(t);
@@ -133,6 +135,7 @@ public class CarAI : MonoBehaviour
 
         if (t >= 1f)
         {
+            currentNode.lastOccupiedTime = Time.time;
             currentNode = currentConnection.target;
             ChooseNextConnection();
         }
