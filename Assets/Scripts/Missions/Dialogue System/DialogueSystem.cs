@@ -145,7 +145,9 @@ public class DialogueSystem : MonoBehaviour
         {
             hasStartedNextLine = true;
             NextLine();
-        }    
+        }
+  
+        
         if (QuestManager.Instance.WantToInteract && canStartDialogue && !isDialogueInProgress && QuestManager.Instance.CurrentActiveQuestID == questID && !WantedManager.Instance.IsWanted())
         {
             StartDialogue();
