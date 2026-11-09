@@ -1,7 +1,10 @@
 fileFormatVersion: 2
 guid: 4d3190219b5b3614188781bd404fcd24
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: -4845148594234621126
+    second: Screenshot 2025-12-19 035044_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -134,7 +137,29 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: Screenshot 2025-12-19 035044_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1769
+        height: 837
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3389a4360392ccb0800000000000000
+      internalID: -4845148594234621126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
