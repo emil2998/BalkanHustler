@@ -116,6 +116,13 @@ public class PlayerMovement : MonoBehaviour
 
         if (isMouse)
         {
+            
+            // Reject invalid screen positions
+            if (float.IsNaN(lookInput.x) || float.IsNaN(lookInput.y) ||
+                float.IsInfinity(lookInput.x) || float.IsInfinity(lookInput.y))
+            {
+                return;
+            }
             // Mouse: convert screen position to world
             Ray ray = mainCamera.ScreenPointToRay(lookInput);
             Plane groundPlane = new(Vector3.up, Vector3.zero);
@@ -261,12 +268,9 @@ public class PlayerMovement : MonoBehaviour
             if (!ass.isPlaying)
             {
                 ass.loop = true;
-                Debug.Log("hjodam");
                 ass.Play();
             }
-
         }
-     
     }
 
 
