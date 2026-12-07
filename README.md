@@ -10,10 +10,31 @@ Explore the city, interact with NPCs, complete missions, and attract police atte
 
 ## Screenshots
 
-<img width="2218" height="1128" alt="Road network" src="https://github.com/user-attachments/assets/dffffb49-90a0-40af-957e-b36f0e4fa5aa" />
-<img width="2428" height="1134" alt="Mission" src="https://github.com/user-attachments/assets/f0fa44af-3f93-4872-b080-74fc28059c66" />
-<img width="2428" height="1135" alt="Wanted" src="https://github.com/user-attachments/assets/2f37cfaa-afbb-4b76-8e96-cc68e323e7b2" />
-
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/user-attachments/assets/dffffb49-90a0-40af-957e-b36f0e4fa5aa">
+        <img src="https://github.com/user-attachments/assets/dffffb49-90a0-40af-957e-b36f0e4fa5aa" width="400" alt="Road network">
+      </a>
+      <br>
+      <b>Road Network</b>
+    </td>
+    <td align="center">
+      <a href="https://github.com/user-attachments/assets/f0fa44af-3f93-4872-b080-74fc28059c66">
+        <img src="https://github.com/user-attachments/assets/f0fa44af-3f93-4872-b080-74fc28059c66" width="400" alt="Mission">
+      </a>
+      <br>
+      <b>Mission System</b>
+    </td>
+    <td align="center">
+      <a href="https://github.com/user-attachments/assets/2f37cfaa-afbb-4b76-8e96-cc68e323e7b2">
+        <img src="https://github.com/user-attachments/assets/2f37cfaa-afbb-4b76-8e96-cc68e323e7b2" width="400" alt="Wanted">
+      </a>
+      <br>
+      <b>Wanted System</b>
+    </td>
+  </tr>
+</table>
 
 ## Technical Features
 
