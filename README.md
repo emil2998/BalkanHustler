@@ -1,65 +1,53 @@
 # Balkan Hustler
 
-Balkan Hustler is a top-down isometric action game inspired by classic GTA titles. Developed in Unity 6 as the final project of a six-month Unity game development education program at PISMO – Novska.
+Balkan Hustler is a top-down isometric action game inspired by classic GTA titles, developed in Unity 6 as the final project of a six-month game development education program at PISMO – Novska.
 
-Explore the city, interact with NPCs, complete missions, and attract police attention by committing crimes. The project focuses on gameplay programming and city simulation, featuring police AI, a wanted system, pedestrian behavior, and an autonomous traffic simulation.
-
-## Screenshots
-
-<!-- Add 3–4 representative gameplay screenshots here -->
-
-![Gameplay Screenshot](IMAGES/gameplay-1.png)
-
-![Gameplay Screenshot](IMAGES/gameplay-2.png)
-
-![Gameplay Screenshot](IMAGES/gameplay-3.png)
+Explore the city, interact with NPCs, complete missions, and attract police attention by committing crimes. The project focuses on gameplay programming and city simulation, with particular emphasis on police AI, autonomous traffic, and pedestrian behavior.
 
 ## Gameplay Video
 
 [Watch the Gameplay Video on YouTube](YOUTUBE_VIDEO_URL)
 
-## Features & Technical Implementation
+## Screenshots
+
+<!-- Add 3–4 screenshots showing gameplay and technical features -->
+
+## Technical Features
 
 ### Police AI & Wanted System
 
-- Centralized wanted system with crime reporting, configurable wanted duration, and automatic wanted-state clearing.
-- Five-state police AI: Patrol, Move to Crime, Chase, Shooting, and Search.
-- Police detection using configurable hearing radius, visual detection radius, field of view, and line-of-sight checks.
-- Police investigate reported crime locations and pursue the player when detected.
-- Search behavior when police lose sight of the player.
-- Police combat behavior with ranged shooting.
-- Randomized police reinforcements triggered by police kills.
+- Developed a centralized wanted system with crime reporting, configurable wanted duration, and automatic wanted-state clearing.
+- Implemented a five-state police AI: Patrol, Move to Crime, Chase, Shooting, and Search.
+- Added police detection using configurable hearing radius, visual detection radius, field of view, and line-of-sight checks.
+- Implemented crime investigation, player pursuit, ranged combat, and searching around the player's last known position.
+- Added randomized police reinforcements triggered by police kills.
 
 ### Autonomous Traffic Simulation
 
-- Configurable, node-based road network system built directly into the Unity Editor.
-- Road connections with configurable speed limits, turn directions, curved paths, and optional traffic-light references.
-- Curved vehicle navigation using control points and Catmull–Rom spline interpolation.
-- Autonomous vehicle movement with route selection, acceleration, deceleration, and rotation.
-- Vehicle spawning using configurable spawn nodes and distance checks.
-- Traffic-light coordination with alternating signal groups, configurable green and yellow durations, and all-red intervals.
-- Intersection detection and vehicle priority handling, including left-turning vehicles yielding to vehicles going straight.
-- Obstacle detection using forward raycasts.
-- Pedestrian-aware crosswalk behavior, making vehicles stop while pedestrians are crossing, even when the traffic light is green.
-- Functional brake lights and speed-dependent idle vibration.
-- Stuck-vehicle detection and automatic despawning.
+- Developed a configurable, node-based road network system directly integrated into the Unity Editor.
+- Implemented road connections with configurable speed limits, turn directions, curved paths, and optional traffic-light references.
+- Developed curved vehicle navigation using control points and Catmull–Rom spline interpolation.
+- Implemented autonomous vehicle movement, including route selection, acceleration, deceleration, and rotation.
+- Developed vehicle spawning using configurable spawn nodes and distance checks.
+- Implemented traffic-light coordination with alternating signal groups, configurable green and yellow durations, and all-red intervals.
+- Added intersection detection and vehicle priority handling, including left-turning vehicles yielding to vehicles going straight.
+- Implemented obstacle detection and pedestrian-aware crosswalk behavior, making vehicles stop while pedestrians are crossing, even when the traffic light is green.
+- Added functional brake lights, speed-dependent idle vibration, and automatic despawning of stuck vehicles.
 
 ### Pedestrian AI
 
-- Node-based pedestrian navigation using Unity NavMesh Agents.
-- Configurable pedestrian routes with randomized next-node selection.
-- Waiting behavior at designated nodes and crosswalks.
-- Panic behavior allowing pedestrians to flee when attacked.
-- Crime reporting integrated with the wanted system.
-- Animation state handling for idle, walking, and running.
+- Developed node-based pedestrian navigation using Unity NavMesh Agents.
+- Implemented configurable pedestrian routes with randomized next-node selection and waiting behavior at designated nodes.
+- Added panic behavior, allowing pedestrians to flee when attacked and report crimes to the wanted system.
+- Integrated pedestrian movement with idle, walking, and running animations.
 
-### Gameplay Systems
+### Other Gameplay Systems
 
-- Shooting mechanics and weapon interactions.
-- NPC health, damage, death, and pickup-drop systems.
-- Mission and objective systems.
-- NPC dialogue interactions.
-- Customized game UI using Unity's UI systems.
+- Implemented shooting mechanics and weapon interactions.
+- Developed NPC health, damage, death, and pickup-drop systems.
+- Implemented mission and objective systems.
+- Developed NPC dialogue interactions.
+- Created and customized most of the game's UI using Unity's UI systems.
 
 ## Technologies & Tools
 
@@ -75,7 +63,7 @@ Explore the city, interact with NPCs, complete missions, and attract police atte
 
 ## Play the Game
 
-[Download and play the Android build on itch.io](ITCHIO_PAGE_URL)
+[Download the Android build on itch.io](ITCHIO_PAGE_URL)
 
 ## Contributors
 
