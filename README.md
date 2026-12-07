@@ -6,11 +6,14 @@ Explore the city, interact with NPCs, complete missions, and attract police atte
 
 ## Gameplay Video
 
-[Watch the Gameplay Video on YouTube](YOUTUBE_VIDEO_URL)
+[Watch the Gameplay Video on YouTube](https://youtu.be/6DSje-YzO4k)
 
 ## Screenshots
 
-<!-- Add 3–4 screenshots showing gameplay and technical features -->
+<img width="2218" height="1128" alt="Road network" src="https://github.com/user-attachments/assets/dffffb49-90a0-40af-957e-b36f0e4fa5aa" />
+<img width="2428" height="1134" alt="Mission" src="https://github.com/user-attachments/assets/f0fa44af-3f93-4872-b080-74fc28059c66" />
+<img width="2428" height="1135" alt="Wanted" src="https://github.com/user-attachments/assets/2f37cfaa-afbb-4b76-8e96-cc68e323e7b2" />
+
 
 ## Technical Features
 
