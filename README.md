@@ -85,9 +85,9 @@ Explore the city, interact with NPCs, complete missions, and attract police atte
 - **PC:** Unfinished development build.
 - **Status:** Prototype. Core gameplay systems are implemented, but the project requires further development and polish.
 
-## Play the Game
+## Download & Play
 
-[Download the Android build on itch.io](ITCHIO_PAGE_URL)
+**Android Build:** [Download APK](https://github.com/emil2998/BalkanHustler/releases)
 
 ## Contributors
 
